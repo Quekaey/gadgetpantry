@@ -9,7 +9,7 @@ export const SITE = {
     'Hand-picked kitchen gadgets, cooking tools and gift ideas for home cooks - curated roundups updated every week.',
   amazonTag: 'quekaey-20',                    // your Amazon Associates tracking ID
   amazonDomain: 'www.amazon.com',
-  pinterestUrl: 'https://www.pinterest.com/thegadgetpantry/',
+  pinterestUrl: 'https://www.pinterest.com/thegadgetpantry1/',
   pinterestVerify: 'e765a934e31eec37d763593113ac1d13',                        // the code from Pinterest "Claim website" (meta tag content="...")
   contactEmail: 'hello@thegadgetpantry.com',
 };
