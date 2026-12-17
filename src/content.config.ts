@@ -15,6 +15,7 @@ const products = defineCollection({
     image: z.string().optional(),     // your own photo in /public/images, or a SiteStripe image URL
     emoji: z.string().default('🍽️'),
     badge: z.string().optional(),     // e.g. "Best seller", "Under $15"
+    board: z.string().optional(),     // Pinterest board override (default: category board)
   }).refine((p) => p.asin || p.search, { message: 'Each product needs an asin or a search phrase' }),
 });
 
@@ -26,6 +27,7 @@ const posts = defineCollection({
     category: z.enum(categories),
     date: z.coerce.date(),
     products: z.array(z.string()),    // product ids from products.json, in display order
+    board: z.string().optional(),     // Pinterest board override (default: category board)
     pinTitle: z.string().optional(),  // short text for the generated pin image
     featured: z.boolean().default(false),
   }),

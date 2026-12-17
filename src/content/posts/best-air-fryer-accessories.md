@@ -5,6 +5,7 @@ category: small-appliances
 date: 2026-12-16
 pinTitle: "Air Fryer Accessories You Need"
 featured: true
+board: "Air Fryer Accessories & Tips"
 products:
   - air-fryer-liners
   - air-fryer-paper

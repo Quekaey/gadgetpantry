@@ -20,6 +20,7 @@ fs.mkdirSync(path.join(root, 'pins'), { recursive: true });
 const products = JSON.parse(fs.readFileSync(path.join(root, 'src/data/products.json'), 'utf8'));
 const byId = Object.fromEntries(products.map((p) => [p.id, p]));
 const catName = (slug) => CATEGORIES.find((c) => c.slug === slug)?.name ?? slug;
+const boardFor = (item) => item.board ?? CATEGORIES.find((c) => c.slug === item.category)?.board ?? catName(item.category);
 const domain = SITE.url.replace(/^https?:\/\//, '').replace(/\/$/, '');
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -109,13 +110,13 @@ for (const f of postFiles) {
   const slug = f.replace(/\.md$/, '');
   const fm = parse(fs.readFileSync(path.join(postsDir, f), 'utf8').split(/^---\s*$/m)[1]);
   await render(postPin(fm), path.join(outPosts, `${slug}.png`));
-  csvRows.push([fm.title.slice(0, 100), media(`pins/${slug}.png`), catName(fm.category), '',
+  csvRows.push([fm.title.slice(0, 100), media(`pins/${slug}.png`), boardFor(fm), '',
     `${fm.description} #affiliate`, `${SITE.url.replace(/\/$/, '')}/posts/${slug}/`, '', catName(fm.category)]);
   console.log('post pin   ', slug);
 }
 for (const p of products) {
   await render(productPin(p), path.join(outProducts, `${p.id}.png`));
-  csvRows.push([plain(p.name).slice(0, 100), media(`pins/products/${p.id}.png`), catName(p.category), '',
+  csvRows.push([plain(p.name).slice(0, 100), media(`pins/products/${p.id}.png`), boardFor(p), '',
     `${p.blurb} #affiliate #ad`, amazonUrl(p), '', catName(p.category)]);
 }
 console.log('product pins', products.length);

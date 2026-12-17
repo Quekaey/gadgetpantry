@@ -90,7 +90,8 @@
     "category": "small-appliances",
     "emoji": "🧺",
     "blurb": "Keeps the basket clean - just rinse or put in the dishwasher.",
-    "search": "reusable silicone air fryer liners"
+    "search": "reusable silicone air fryer liners",
+    "board": "Air Fryer Accessories & Tips"
   },
   {
     "id": "air-fryer-paper",
@@ -98,7 +99,8 @@
     "category": "small-appliances",
     "emoji": "📄",
     "blurb": "Non-stick parchment bowls for zero-cleanup cooking.",
-    "search": "disposable air fryer paper liners"
+    "search": "disposable air fryer paper liners",
+    "board": "Air Fryer Accessories & Tips"
   },
   {
     "id": "air-fryer-rack",
@@ -106,7 +108,8 @@
     "category": "small-appliances",
     "emoji": "🍢",
     "blurb": "Doubles your cooking space and makes kebabs easy.",
-    "search": "air fryer rack skewer set"
+    "search": "air fryer rack skewer set",
+    "board": "Air Fryer Accessories & Tips"
   },
   {
     "id": "air-fryer-tongs",
@@ -114,7 +117,8 @@
     "category": "gadgets",
     "emoji": "🥢",
     "blurb": "Grab food without scratching the non-stick basket.",
-    "search": "silicone tipped kitchen tongs"
+    "search": "silicone tipped kitchen tongs",
+    "board": "Air Fryer Accessories & Tips"
   },
   {
     "id": "air-fryer-cheatsheet",
@@ -123,7 +127,8 @@
     "emoji": "🧲",
     "blurb": "A fridge magnet with times and temperatures for common foods.",
     "search": "air fryer cooking times magnet cheat sheet",
-    "badge": "Under $15"
+    "badge": "Under $15",
+    "board": "Air Fryer Accessories & Tips"
   },
   {
     "id": "air-fryer-cake-pan",
@@ -131,7 +136,8 @@
     "category": "bakeware",
     "emoji": "🍕",
     "blurb": "Bake mini cakes, brownies and pizzas right in the air fryer.",
-    "search": "air fryer cake pan pizza pan accessories"
+    "search": "air fryer cake pan pizza pan accessories",
+    "board": "Air Fryer Accessories & Tips"
   },
   {
     "id": "air-fryer-cookbook",
@@ -139,7 +145,8 @@
     "category": "gifts",
     "emoji": "📘",
     "blurb": "Hundreds of quick recipes to get more from your air fryer.",
-    "search": "air fryer cookbook for beginners"
+    "search": "air fryer cookbook for beginners",
+    "board": "Air Fryer Accessories & Tips"
   },
   {
     "id": "air-fryer",
@@ -147,7 +154,8 @@
     "category": "small-appliances",
     "emoji": "🔥",
     "blurb": "Cook a main and a side at the same time, both done together.",
-    "search": "dual basket air fryer"
+    "search": "dual basket air fryer",
+    "board": "Air Fryer Accessories & Tips"
   },
   {
     "id": "oven-mitts",

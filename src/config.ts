@@ -14,13 +14,14 @@ export const SITE = {
   contactEmail: 'hello@thegadgetpantry.com',
 };
 
+// `board` = the exact Pinterest board name pins of this category go to (bulk CSV).
 export const CATEGORIES = [
-  { slug: 'small-appliances', name: 'Small Appliances', emoji: '🍳', blurb: 'Air fryers, blenders, coffee makers and countertop helpers.' },
-  { slug: 'gadgets', name: 'Kitchen Gadgets', emoji: '🔪', blurb: 'Small tools that make prep faster and more fun.' },
-  { slug: 'cookware', name: 'Cookware', emoji: '🥘', blurb: 'Pans, pots and skillets for everyday cooking.' },
-  { slug: 'bakeware', name: 'Bakeware', emoji: '🧁', blurb: 'Everything for bread, cookies and cakes.' },
-  { slug: 'organization', name: 'Kitchen Organization', emoji: '🗄️', blurb: 'Storage and organizers for a tidy kitchen.' },
-  { slug: 'gifts', name: 'Gifts for Cooks', emoji: '🎁', blurb: 'Gift ideas the home cook in your life will actually use.' },
+  { slug: 'small-appliances', board: 'Small Kitchen Appliances', name: 'Small Appliances', emoji: '🍳', blurb: 'Air fryers, blenders, coffee makers and countertop helpers.' },
+  { slug: 'gadgets', board: 'Kitchen Gadgets You Need', name: 'Kitchen Gadgets', emoji: '🔪', blurb: 'Small tools that make prep faster and more fun.' },
+  { slug: 'cookware', board: 'Cookware & Cast Iron', name: 'Cookware', emoji: '🥘', blurb: 'Pans, pots and skillets for everyday cooking.' },
+  { slug: 'bakeware', board: 'Baking Tools & Bakeware', name: 'Bakeware', emoji: '🧁', blurb: 'Everything for bread, cookies and cakes.' },
+  { slug: 'organization', board: 'Kitchen Organization Ideas', name: 'Kitchen Organization', emoji: '🗄️', blurb: 'Storage and organizers for a tidy kitchen.' },
+  { slug: 'gifts', board: 'Gifts for Home Cooks', name: 'Gifts for Cooks', emoji: '🎁', blurb: 'Gift ideas the home cook in your life will actually use.' },
 ] as const;
 
 export type CategorySlug = (typeof CATEGORIES)[number]['slug'];

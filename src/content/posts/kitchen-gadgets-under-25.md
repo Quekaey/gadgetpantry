@@ -5,6 +5,7 @@ category: gadgets
 date: 2026-12-17
 pinTitle: "10 Kitchen Gadgets Under $25"
 featured: true
+board: "Kitchen Finds Under $25"
 products:
   - herb-scissors
   - instant-read-thermometer
