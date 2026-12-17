@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import Disclosure from '../../components/Disclosure.astro';
+import { getCollection } from 'astro:content';
+import { CATEGORIES } from '../../config';
+
+export function getStaticPaths() {
+  return CATEGORIES.map((c) => ({ params: { slug: c.slug }, props: { cat: c } }));
+}
+const { cat } = Astro.props;
+const posts = (await getCollection('posts', (p) => p.data.category === cat.slug)).sort((a, b) => +b.data.date - +a.data.date);
+const products = await getCollection('products', (p) => p.data.category === cat.slug);
+---
+<Base title={cat.name} description={cat.blurb}>
+  <section class="hero">
+    <span class="eyebrow">Category</span>
+    <h1>{cat.emoji} {cat.name}</h1>
+    <p>{cat.blurb}</p>
+  </section>
+  {posts.length > 0 && (
+    <section>
+      <h2>Guides</h2>
+      <div class="post-grid">{posts.map((post) => <PostCard post={post} />)}</div>
+    </section>
+  )}
+  {products.length > 0 && (
+    <section class="article" style="padding-top:0">
+      <h2>Our picks</h2>
+      <Disclosure compact />
+      <div class="product-list">{products.map((p) => <ProductCard product={p} />)}</div>
+    </section>
+  )}
+  {posts.length === 0 && products.length === 0 && <p>New picks coming soon.</p>}
+</Base>

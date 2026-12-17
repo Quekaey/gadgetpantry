@@ -1,0 +1,7 @@
+---
+import { DISCLOSURE } from '../config';
+const { compact = false } = Astro.props;
+---
+<p class:list={['disclosure', { compact }]}>
+  {compact ? 'This post contains affiliate links. As an Amazon Associate I earn from qualifying purchases.' : DISCLOSURE}
+</p>

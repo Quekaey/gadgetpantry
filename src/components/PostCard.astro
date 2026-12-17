@@ -1,0 +1,7 @@
+---
+const { post } = Astro.props;
+---
+<a class="post-card" href={`/posts/${post.id}/`}>
+  <img src={`/pins/${post.id}.png`} alt={post.data.title} loading="lazy" width="1000" height="1500" />
+  <span class="post-card-title">{post.data.title}</span>
+</a>

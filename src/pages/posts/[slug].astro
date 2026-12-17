@@ -1,0 +1,44 @@
+---
+import Base from '../../layouts/Base.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import Disclosure from '../../components/Disclosure.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getCollection, getEntries, render } from 'astro:content';
+import { CATEGORIES } from '../../config';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts');
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post, all: posts } }));
+}
+const { post, all } = Astro.props;
+const { Content } = await render(post);
+const products = await getEntries(post.data.products.map((id: string) => ({ collection: 'products' as const, id })));
+const missing = post.data.products.filter((_: string, i: number) => !products[i]);
+if (missing.length) throw new Error(`Post "${post.id}" lists unknown product ids: ${missing.join(', ')}`);
+const cat = CATEGORIES.find((c) => c.slug === post.data.category)!;
+const related = all.filter((p: any) => p.id !== post.id).slice(0, 4);
+const pin = `/pins/${post.id}.png`;
+const dateStr = post.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+---
+<Base title={post.data.title} description={post.data.description} image={pin}>
+  <article class="article">
+    <header class="article-head">
+      <a class="eyebrow" href={`/category/${cat.slug}/`}>{cat.name}</a>
+      <h1>{post.data.title}</h1>
+      <p class="article-meta">Updated {dateStr}</p>
+      <img class="article-pin" src={pin} alt={post.data.title} width="1000" height="1500" data-pin-description={post.data.description} />
+    </header>
+    <Disclosure compact />
+    <div class="prose"><Content /></div>
+    <div class="product-list">
+      {products.map((p, i) => <ProductCard product={p} rank={i + 1} />)}
+    </div>
+    <p class="muted">Prices and availability change often. Check Amazon for the current price.</p>
+  </article>
+  {related.length > 0 && (
+    <section>
+      <h2>More guides you'll like</h2>
+      <div class="post-grid">{related.map((p: any) => <PostCard post={p} />)}</div>
+    </section>
+  )}
+</Base>

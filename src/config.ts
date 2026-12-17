@@ -1,0 +1,36 @@
+// ======================================================================
+//  EDIT THIS FILE FIRST - every page reads its settings from here.
+// ======================================================================
+export const SITE = {
+  name: 'The Gadget Pantry',             // your brand name
+  tagline: 'Clever kitchen gadgets & cooking tools worth buying',
+  url: 'https://thegadgetpantry.com',         // your domain (also set in astro.config.mjs)
+  description:
+    'Hand-picked kitchen gadgets, cooking tools and gift ideas for home cooks - curated roundups updated every week.',
+  amazonTag: 'quekaey-20',                    // your Amazon Associates tracking ID
+  amazonDomain: 'www.amazon.com',
+  pinterestUrl: 'https://www.pinterest.com/thegadgetpantry/',
+  pinterestVerify: '',                        // the code from Pinterest "Claim website" (meta tag content="...")
+  contactEmail: 'hello@thegadgetpantry.com',
+};
+
+export const CATEGORIES = [
+  { slug: 'small-appliances', name: 'Small Appliances', emoji: '🍳', blurb: 'Air fryers, blenders, coffee makers and countertop helpers.' },
+  { slug: 'gadgets', name: 'Kitchen Gadgets', emoji: '🔪', blurb: 'Small tools that make prep faster and more fun.' },
+  { slug: 'cookware', name: 'Cookware', emoji: '🥘', blurb: 'Pans, pots and skillets for everyday cooking.' },
+  { slug: 'bakeware', name: 'Bakeware', emoji: '🧁', blurb: 'Everything for bread, cookies and cakes.' },
+  { slug: 'organization', name: 'Kitchen Organization', emoji: '🗄️', blurb: 'Storage and organizers for a tidy kitchen.' },
+  { slug: 'gifts', name: 'Gifts for Cooks', emoji: '🎁', blurb: 'Gift ideas the home cook in your life will actually use.' },
+] as const;
+
+export type CategorySlug = (typeof CATEGORIES)[number]['slug'];
+
+export const DISCLOSURE =
+  'As an Amazon Associate I earn from qualifying purchases. Some links on this site are affiliate links - if you buy through them I may earn a small commission at no extra cost to you.';
+
+/** Build an Amazon affiliate URL from an ASIN (preferred) or a search phrase. */
+export function amazonUrl(p: { asin?: string; search?: string }): string {
+  const tag = encodeURIComponent(SITE.amazonTag);
+  if (p.asin) return `https://${SITE.amazonDomain}/dp/${p.asin}?tag=${tag}`;
+  return `https://${SITE.amazonDomain}/s?k=${encodeURIComponent(p.search ?? '')}&tag=${tag}`;
+}

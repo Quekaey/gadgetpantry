@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config';
+---
+<Base title="About" description={`About ${SITE.name}: how we choose the kitchen products we recommend.`}>
+  <div class="page">
+    <h1>About {SITE.name}</h1>
+    <p>{SITE.name} is a small site for home cooks who want kitchen tools that work, not more clutter. Every week we publish roundups of gadgets, cookware and gift ideas, and share our favorites on <a href={SITE.pinterestUrl} target="_blank" rel="noopener">Pinterest</a>.</p>
+    <h2>How we choose products</h2>
+    <ul>
+      <li>It solves a real, everyday kitchen problem.</li>
+      <li>It has strong, consistent reviews from real buyers.</li>
+      <li>It's good value for its price range.</li>
+      <li>It's easy to clean and store.</li>
+    </ul>
+    <h2>How this site earns money</h2>
+    <p>When you buy through links on this site, we may earn an affiliate commission at no extra cost to you. This never changes which products we recommend. See our <a href="/privacy/">disclosure & privacy page</a>.</p>
+  </div>
+</Base>

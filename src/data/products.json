@@ -1,0 +1,249 @@
+[
+  {
+    "id": "herb-scissors",
+    "name": "5-Blade Herb Scissors",
+    "category": "gadgets",
+    "emoji": "🌿",
+    "blurb": "Mince basil, chives and parsley in seconds - no chopping board needed.",
+    "search": "5 blade herb scissors",
+    "badge": "Under $15"
+  },
+  {
+    "id": "silicone-stretch-lids",
+    "name": "Silicone Stretch Lids (Set)",
+    "category": "organization",
+    "emoji": "🥣",
+    "blurb": "Reusable lids that stretch over bowls, cans and half-cut fruit. Goodbye plastic wrap.",
+    "search": "silicone stretch lids set"
+  },
+  {
+    "id": "instant-read-thermometer",
+    "name": "Instant-Read Meat Thermometer",
+    "category": "gadgets",
+    "emoji": "🌡️",
+    "blurb": "Perfect steak, chicken and bread every time. Reads in a few seconds.",
+    "search": "instant read meat thermometer digital",
+    "badge": "Best seller"
+  },
+  {
+    "id": "garlic-press",
+    "name": "Stainless Steel Garlic Press",
+    "category": "gadgets",
+    "emoji": "🧄",
+    "blurb": "Crushes unpeeled cloves and cleans up in a rinse.",
+    "search": "stainless steel garlic press"
+  },
+  {
+    "id": "oil-sprayer",
+    "name": "Glass Olive Oil Sprayer",
+    "category": "gadgets",
+    "emoji": "💧",
+    "blurb": "Mist oil evenly on salads, pans and air fryer baskets - use far less oil.",
+    "search": "glass olive oil sprayer bottle",
+    "badge": "Under $15"
+  },
+  {
+    "id": "mandoline-slicer",
+    "name": "Adjustable Mandoline Slicer",
+    "category": "gadgets",
+    "emoji": "🥒",
+    "blurb": "Even, paper-thin slices for gratins, salads and chips. Choose one with a hand guard.",
+    "search": "adjustable mandoline slicer with hand guard"
+  },
+  {
+    "id": "clip-strainer",
+    "name": "Clip-On Pot Strainer",
+    "category": "gadgets",
+    "emoji": "🍝",
+    "blurb": "Snaps onto any pot so you can drain pasta without a colander.",
+    "search": "clip on pot strainer silicone",
+    "badge": "Under $15"
+  },
+  {
+    "id": "jar-opener",
+    "name": "Under-Cabinet Jar Opener",
+    "category": "gadgets",
+    "emoji": "🥫",
+    "blurb": "Mounts under a cabinet and opens stubborn lids with one hand.",
+    "search": "under cabinet jar opener"
+  },
+  {
+    "id": "bench-scraper",
+    "name": "Stainless Bench Scraper",
+    "category": "bakeware",
+    "emoji": "🍞",
+    "blurb": "Scoop chopped veg, divide dough and clean the counter with one tool.",
+    "search": "stainless steel bench scraper"
+  },
+  {
+    "id": "digital-scale",
+    "name": "Digital Kitchen Scale",
+    "category": "gadgets",
+    "emoji": "⚖️",
+    "blurb": "Weigh ingredients in grams or ounces for better baking results.",
+    "search": "digital kitchen scale grams ounces",
+    "badge": "Best seller"
+  },
+  {
+    "id": "air-fryer-liners",
+    "name": "Reusable Silicone Air Fryer Liners",
+    "category": "small-appliances",
+    "emoji": "🧺",
+    "blurb": "Keeps the basket clean - just rinse or put in the dishwasher.",
+    "search": "reusable silicone air fryer liners"
+  },
+  {
+    "id": "air-fryer-paper",
+    "name": "Disposable Air Fryer Paper Liners",
+    "category": "small-appliances",
+    "emoji": "📄",
+    "blurb": "Non-stick parchment bowls for zero-cleanup cooking.",
+    "search": "disposable air fryer paper liners"
+  },
+  {
+    "id": "air-fryer-rack",
+    "name": "Air Fryer Rack & Skewer Set",
+    "category": "small-appliances",
+    "emoji": "🍢",
+    "blurb": "Doubles your cooking space and makes kebabs easy.",
+    "search": "air fryer rack skewer set"
+  },
+  {
+    "id": "air-fryer-tongs",
+    "name": "Silicone-Tipped Kitchen Tongs",
+    "category": "gadgets",
+    "emoji": "🥢",
+    "blurb": "Grab food without scratching the non-stick basket.",
+    "search": "silicone tipped kitchen tongs"
+  },
+  {
+    "id": "air-fryer-cheatsheet",
+    "name": "Air Fryer Cooking Times Magnet",
+    "category": "small-appliances",
+    "emoji": "🧲",
+    "blurb": "A fridge magnet with times and temperatures for common foods.",
+    "search": "air fryer cooking times magnet cheat sheet",
+    "badge": "Under $15"
+  },
+  {
+    "id": "air-fryer-cake-pan",
+    "name": "Air Fryer Cake & Pizza Pan",
+    "category": "bakeware",
+    "emoji": "🍕",
+    "blurb": "Bake mini cakes, brownies and pizzas right in the air fryer.",
+    "search": "air fryer cake pan pizza pan accessories"
+  },
+  {
+    "id": "air-fryer-cookbook",
+    "name": "Air Fryer Cookbook for Beginners",
+    "category": "gifts",
+    "emoji": "📘",
+    "blurb": "Hundreds of quick recipes to get more from your air fryer.",
+    "search": "air fryer cookbook for beginners"
+  },
+  {
+    "id": "air-fryer",
+    "name": "Dual-Basket Air Fryer",
+    "category": "small-appliances",
+    "emoji": "🔥",
+    "blurb": "Cook a main and a side at the same time, both done together.",
+    "search": "dual basket air fryer"
+  },
+  {
+    "id": "oven-mitts",
+    "name": "Silicone Oven Mitts",
+    "category": "gifts",
+    "emoji": "🧤",
+    "blurb": "Heat-resistant and grippy - safer than fabric mitts for hot baskets.",
+    "search": "silicone oven mitts heat resistant"
+  },
+  {
+    "id": "misto-brush",
+    "name": "Silicone Basting Brush Set",
+    "category": "bakeware",
+    "emoji": "🖌️",
+    "blurb": "Brush marinades and butter without shedding bristles.",
+    "search": "silicone basting brush set"
+  },
+  {
+    "id": "cast-iron-skillet",
+    "name": "Pre-Seasoned Cast Iron Skillet",
+    "category": "cookware",
+    "emoji": "🍳",
+    "blurb": "Lasts a lifetime and only gets better with use. A classic gift.",
+    "search": "pre seasoned cast iron skillet 12 inch",
+    "badge": "Best seller"
+  },
+  {
+    "id": "dutch-oven",
+    "name": "Enameled Cast Iron Dutch Oven",
+    "category": "cookware",
+    "emoji": "🍲",
+    "blurb": "Soups, stews, braises and no-knead bread in one beautiful pot.",
+    "search": "enameled cast iron dutch oven"
+  },
+  {
+    "id": "knife-sharpener",
+    "name": "Handheld Knife Sharpener",
+    "category": "gadgets",
+    "emoji": "🔪",
+    "blurb": "Brings dull knives back to sharp in a few pulls.",
+    "search": "handheld knife sharpener"
+  },
+  {
+    "id": "salt-cellar",
+    "name": "Bamboo Salt Cellar with Lid",
+    "category": "gifts",
+    "emoji": "🧂",
+    "blurb": "Keeps salt within reach of the stove - looks great on the counter.",
+    "search": "bamboo salt cellar with lid"
+  },
+  {
+    "id": "spice-rack",
+    "name": "Pull-Out Spice Drawer Organizer",
+    "category": "organization",
+    "emoji": "🗄️",
+    "blurb": "Turns a messy spice cabinet into a neat, labeled drawer.",
+    "search": "spice drawer organizer"
+  },
+  {
+    "id": "pasta-maker",
+    "name": "Manual Pasta Maker Machine",
+    "category": "gifts",
+    "emoji": "🍝",
+    "blurb": "Fresh homemade pasta - a fun weekend project for couples and families.",
+    "search": "manual pasta maker machine"
+  },
+  {
+    "id": "apron",
+    "name": "Canvas Chef Apron with Pockets",
+    "category": "gifts",
+    "emoji": "👩‍🍳",
+    "blurb": "Durable, adjustable and handsome enough to gift.",
+    "search": "canvas chef apron with pockets"
+  },
+  {
+    "id": "mortar-pestle",
+    "name": "Granite Mortar and Pestle",
+    "category": "gifts",
+    "emoji": "🥣",
+    "blurb": "Grind spices, pesto and guacamole the traditional way.",
+    "search": "granite mortar and pestle"
+  },
+  {
+    "id": "immersion-blender",
+    "name": "Immersion Hand Blender",
+    "category": "small-appliances",
+    "emoji": "🥤",
+    "blurb": "Blend soups right in the pot and whip up smoothies in a cup.",
+    "search": "immersion hand blender"
+  },
+  {
+    "id": "cutting-board",
+    "name": "Large Wood Cutting Board",
+    "category": "cookware",
+    "emoji": "🍽️",
+    "blurb": "A big, knife-friendly board that doubles as a serving tray.",
+    "search": "large wood cutting board with juice groove"
+  }
+]

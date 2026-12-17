@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import { getCollection } from 'astro:content';
+import { SITE, CATEGORIES } from '../config';
+const posts = (await getCollection('posts')).sort((a, b) => +b.data.date - +a.data.date);
+const featured = posts.filter((p) => p.data.featured).slice(0, 8);
+const latest = posts.slice(0, 8);
+---
+<Base>
+  <section class="hero">
+    <span class="eyebrow">Hand-picked · Updated weekly</span>
+    <h1>{SITE.tagline}</h1>
+    <p>We look through thousands of kitchen products so you don't have to. Here are the gadgets, tools and gifts that are actually worth your counter space.</p>
+    <a class="btn" href="/posts/">Browse all guides</a>
+    <a class="btn btn-ghost" href={SITE.pinterestUrl} target="_blank" rel="noopener">Follow on Pinterest</a>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>Popular guides</h2><a href="/posts/">See all →</a></div>
+    <div class="post-grid">{(featured.length ? featured : latest).map((post) => <PostCard post={post} />)}</div>
+  </section>
+
+  <section>
+    <h2>Shop by category</h2>
+    <div class="cat-grid">
+      {CATEGORIES.map((c) => (
+        <a class="cat" href={`/category/${c.slug}/`}><span aria-hidden="true">{c.emoji}</span><strong>{c.name}</strong></a>
+      ))}
+    </div>
+  </section>
+</Base>

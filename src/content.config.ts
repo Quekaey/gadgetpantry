@@ -1,0 +1,34 @@
+import { defineCollection } from 'astro:content';
+import { glob, file } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+const categories = ['small-appliances', 'gadgets', 'cookware', 'bakeware', 'organization', 'gifts'] as const;
+
+const products = defineCollection({
+  loader: file('src/data/products.json'),
+  schema: z.object({
+    name: z.string(),
+    category: z.enum(categories),
+    blurb: z.string(),
+    asin: z.string().optional(),      // e.g. B0XXXXXXX - preferred once you pick the exact product
+    search: z.string().optional(),    // fallback: Amazon search phrase
+    image: z.string().optional(),     // your own photo in /public/images, or a SiteStripe image URL
+    emoji: z.string().default('🍽️'),
+    badge: z.string().optional(),     // e.g. "Best seller", "Under $15"
+  }).refine((p) => p.asin || p.search, { message: 'Each product needs an asin or a search phrase' }),
+});
+
+const posts = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    category: z.enum(categories),
+    date: z.coerce.date(),
+    products: z.array(z.string()),    // product ids from products.json, in display order
+    pinTitle: z.string().optional(),  // short text for the generated pin image
+    featured: z.boolean().default(false),
+  }),
+});
+
+export const collections = { products, posts };
