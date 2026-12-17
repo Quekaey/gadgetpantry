@@ -101,6 +101,29 @@ function productPin(p) {
   return frame(inner, 'TAP TO SEE IT  →');
 }
 
+// Photo pin: stock photo on top, cream title panel below.
+async function photoPin(post, file) {
+  const items = post.products.map((id) => byId[id]).filter(Boolean);
+  const photo = await sharp(path.join(root, 'public', post.photo)).rotate()
+    .resize(1000, 900, { fit: 'cover', position: 'attention' }).toBuffer();
+  let t = titleBlock(post.pinTitle || post.title, { y: 990, size: 86, maxChars: 18 });
+  if (wrap(post.pinTitle || post.title, 18).length > 2) t = titleBlock(post.pinTitle || post.title, { y: 975, size: 66, maxChars: 24 });
+  const pillY = 990 + t.height + 10;
+  const overlay = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500">
+    <rect x="0" y="790" width="1000" height="710" rx="56" fill="#fbf7f0"/>
+    <rect x="0" y="1200" width="1000" height="300" fill="#fbf7f0"/>
+    <text x="500" y="885" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#c2502e" letter-spacing="6">${items.length} TOP PICKS</text>
+    ${t.svg}
+    <rect x="300" y="${pillY}" width="400" height="70" rx="35" fill="#2b2620"/>
+    <text x="500" y="${pillY + 46}" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#fbf7f0" letter-spacing="2">SEE THE LIST  →</text>
+    <rect y="1360" width="1000" height="140" fill="#c2502e"/>
+    <text x="500" y="1445" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="40" fill="#fff" letter-spacing="2">${esc(domain.toUpperCase())}</text>
+  </svg>`;
+  await sharp({ create: { width: 1000, height: 1500, channels: 3, background: '#fbf7f0' } })
+    .composite([{ input: photo, left: 0, top: 0 }, { input: Buffer.from(overlay), left: 0, top: 0 }])
+    .png({ compressionLevel: 9 }).toFile(file);
+}
+
 // ---- CSV (Pinterest bulk create format) ----
 const csvRows = [['Title', 'Media URL', 'Pinterest board', 'Thumbnail', 'Description', 'Link', 'Publish date', 'Keywords']];
 const csv = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
@@ -110,9 +133,18 @@ const postFiles = fs.readdirSync(postsDir).filter((f) => f.endsWith('.md'));
 for (const f of postFiles) {
   const slug = f.replace(/\.md$/, '');
   const fm = parse(fs.readFileSync(path.join(postsDir, f), 'utf8').split(/^---\s*$/m)[1]);
-  await render(postPin(fm), path.join(outPosts, `${slug}.png`));
+  const link = `${SITE.url.replace(/\/$/, '')}/posts/${slug}/`;
+  // <slug>.png = main pin (photo version when the guide has a photo), <slug>-list.png = text list version
+  if (fm.photo) {
+    await photoPin(fm, path.join(outPosts, `${slug}.png`));
+    await render(postPin(fm), path.join(outPosts, `${slug}-list.png`));
+  } else {
+    await render(postPin(fm), path.join(outPosts, `${slug}.png`));
+  }
   csvRows.push([fm.title.slice(0, 100), media(`pins/${slug}.png`), boardFor(fm), '',
-    `${fm.description} #affiliate`, `${SITE.url.replace(/\/$/, '')}/posts/${slug}/`, '', catName(fm.category)]);
+    `${fm.description} #affiliate`, link, '', catName(fm.category)]);
+  if (fm.photo) csvRows.push([(fm.pinTitle || fm.title).slice(0, 100), media(`pins/${slug}-list.png`), boardFor(fm), '',
+    `${fm.description} #affiliate`, link, '', catName(fm.category)]);
   console.log('post pin   ', slug);
 }
 for (const p of products) {

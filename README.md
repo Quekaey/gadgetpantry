@@ -50,3 +50,6 @@ A static website (Astro) for your Pinterest Business account. Pins link to round
 | `npm run pins` | Regenerate pin images and the bulk CSV |
 | `npm run build` | Pins plus a production build into `dist/` |
 | `npm run preview` | Serve the built `dist/` |
+
+## Photos for guide pins
+Put a free stock photo (Unsplash or Pexels) or your own photo in `public/photos/<guide-slug>.jpg`. Add `photo: /photos/<guide-slug>.jpg`, plus `photoCredit` and `photoCreditUrl`, to the guide's front matter. `npm run pins` then makes two pins per guide: `<slug>.png`, the photo pin and main one, and `<slug>-list.png`, the text list pin. Never use Amazon product photos for pins.

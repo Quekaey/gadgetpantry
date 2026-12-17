@@ -5,6 +5,9 @@ category: gifts
 date: 2026-12-15
 pinTitle: "Gift Ideas for Home Cooks"
 featured: true
+photo: /photos/gifts-for-home-cooks.jpg
+photoCredit: "Joyful"
+photoCreditUrl: "https://unsplash.com/photos/zDRjMwlX8jk"
 products:
   - cast-iron-skillet
   - dutch-oven

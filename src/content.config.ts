@@ -30,6 +30,9 @@ const posts = defineCollection({
     products: z.array(z.string()),    // product ids from products.json, in display order
     board: z.string().optional(),     // Pinterest board override (default: category board)
     pinTitle: z.string().optional(),  // short text for the generated pin image
+    photo: z.string().optional(),     // /photos/<slug>.jpg - free stock photo (Unsplash/Pexels) or your own
+    photoCredit: z.string().optional(),
+    photoCreditUrl: z.string().optional(),
     featured: z.boolean().default(false),
   }),
 });

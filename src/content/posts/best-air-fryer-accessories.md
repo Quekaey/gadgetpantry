@@ -3,9 +3,12 @@ title: "Best Air Fryer Accessories to Get More From Your Air Fryer"
 description: "Liners, racks, pans and tools that make your air fryer easier to clean and able to cook more."
 category: small-appliances
 date: 2026-12-16
-pinTitle: "Air Fryer Accessories You Need"
+pinTitle: "Best Air Fryer Accessories"
 featured: true
 board: "Air Fryer Accessories & Tips"
+photo: /photos/best-air-fryer-accessories.jpg
+photoCredit: "Murat Ts."
+photoCreditUrl: "https://unsplash.com/photos/uO418iKeIe8"
 products:
   - air-fryer-liners
   - air-fryer-paper

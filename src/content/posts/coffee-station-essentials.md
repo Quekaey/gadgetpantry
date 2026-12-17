@@ -6,6 +6,9 @@ date: 2026-12-17
 pinTitle: "Coffee Station Essentials"
 featured: true
 board: "Coffee Station Ideas"
+photo: /photos/coffee-station-essentials.jpg
+photoCredit: "Jamie Long"
+photoCreditUrl: "https://unsplash.com/photos/DXSE0Xa0EtA"
 products:
   - coffee-condiment-organizer
   - cuisinart-burr-grinder
