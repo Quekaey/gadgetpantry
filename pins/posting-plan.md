@@ -1,20 +1,20 @@
-# Posting plan: 49 pins, 5 a day, starting 2026-12-18
+# Posting plan: 52 pins, 5 a day, starting 2026-12-18
 
 Images are in the `site/public/` folder. For each pin: upload the image, paste the title, description and link, and choose the board.
 
 ## Day 1 (2026-12-18)
 
-**08:00** · Board: **Coffee Station Ideas**
+**08:00** · Board: **Kitchen Finds Under $25**
+- Image: `pins/kitchen-gadgets-under-25.png`
+- Title: 10 Clever Kitchen Gadgets Under $25 You'll Actually Use
+- Description: Affordable kitchen gadgets that save time on everyday cooking: a veggie chopper, herb scissors, an instant-read thermometer, an oil sprayer and more. Tap to see all 10 picks. #kitchengadgets #kitchentools #kitchenhacks #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/
+
+**11:00** · Board: **Coffee Station Ideas**
 - Image: `pins/coffee-station-essentials.png`
 - Title: 10 Coffee Station Essentials for the Perfect Home Coffee Bar
 - Description: Build a cozy, organized coffee bar at home: organizers, a milk frother, syrup pumps, a burr grinder, glass mugs and more. Tap to see all 10 picks. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/
-
-**11:00** · Board: **Kitchen Finds Under $25**
-- Image: `pins/kitchen-gadgets-under-25.png`
-- Title: 10 Clever Kitchen Gadgets Under $25 You'll Actually Use
-- Description: Affordable kitchen gadgets that save time on everyday cooking - herb scissors, oil sprayers, a fast thermometer and more. Tap to see all 10 picks. #kitchengadgets #kitchentools #kitchenhacks #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/
 
 **15:00** · Board: **Air Fryer Accessories & Tips**
 - Image: `pins/best-air-fryer-accessories.png`
@@ -28,19 +28,19 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Thoughtful gift ideas for people who love to cook, from cast iron classics to fun weekend projects. Tap to see all 10 picks. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/
 
-**21:00** · Board: **Coffee Station Ideas**
+**21:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/vegetable-chopper.png`
+- Title: Vegetable Chopper | 10 Kitchen Gadgets Under $25
+- Description: Dice onions, peppers and veggies in one press, straight into the built-in container. A huge time-saver for meal prep. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#vegetable-chopper
+
+## Day 2 (2026-12-19)
+
+**08:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/coffee-condiment-organizer.png`
 - Title: Coffee Condiment Organizer | Coffee Station Essentials
 - Description: Six compartments across two tiers keep cups, lids, stirrers, creamers and sweetener packets tidy in one spot. The base of a neat coffee bar. One of 10 picks in our "Coffee Station Essentials" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/#coffee-condiment-organizer
-
-## Day 2 (2026-12-19)
-
-**08:00** · Board: **Kitchen Gadgets You Need**
-- Image: `pins/products/herb-scissors.png`
-- Title: 5-Blade Herb Scissors | 10 Kitchen Gadgets Under $25
-- Description: Mince basil, chives and parsley in seconds - no chopping board needed. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#herb-scissors
 
 **11:00** · Board: **Air Fryer Accessories & Tips**
 - Image: `pins/products/air-fryer-liners.png`
@@ -54,17 +54,17 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Lasts a lifetime and only gets better with use. A classic gift. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #castiron #cookware #homecooking #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#cast-iron-skillet
 
-**18:00** · Board: **Coffee Station Ideas**
+**18:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/herb-scissors.png`
+- Title: Herb Scissors | 10 Kitchen Gadgets Under $25
+- Description: Five stainless steel blades snip parsley, chives and cilantro in seconds. No chopping board needed, and a cleaning comb keeps the blades clear. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#herb-scissors
+
+**21:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/cuisinart-burr-grinder.png`
 - Title: Burr Coffee Grinder | Coffee Station Essentials
 - Description: 18 grind settings from fine espresso to coarse French press, a 4–18 cup selector and automatic shutoff. Freshly ground beans make a big difference in flavor. One of 10 picks in our "Coffee Station Essentials" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/#cuisinart-burr-grinder
-
-**21:00** · Board: **Kitchen Gadgets You Need**
-- Image: `pins/products/instant-read-thermometer.png`
-- Title: Instant-Read Meat Thermometer | 10 Kitchen Gadgets Under $25
-- Description: Perfect steak, chicken and bread every time. Reads in a few seconds. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#instant-read-thermometer
 
 ## Day 3 (2026-12-20)
 
@@ -80,17 +80,17 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Soups, stews, braises and no-knead bread in one beautiful pot. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #castiron #cookware #homecooking #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#dutch-oven
 
-**15:00** · Board: **Coffee Station Ideas**
+**15:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/instant-read-thermometer.png`
+- Title: Instant-Read Thermometer | 10 Kitchen Gadgets Under $25
+- Description: Reads in about a second, with an auto-rotating backlit display and waterproof design. Perfect steak, chicken and candy every time, and a great gift. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#instant-read-thermometer
+
+**18:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/zulay-milk-frother.png`
 - Title: Handheld Milk Frother | Coffee Station Essentials
 - Description: Whips milk into café-style foam in seconds for lattes and cappuccinos. Also great for matcha and protein shakes. One of 10 picks in our "Coffee Station Essentials" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/#zulay-milk-frother
-
-**18:00** · Board: **Kitchen Gadgets You Need**
-- Image: `pins/products/oil-sprayer.png`
-- Title: Glass Olive Oil Sprayer | 10 Kitchen Gadgets Under $25
-- Description: Mist oil evenly on salads, pans and air fryer baskets - use far less oil. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#oil-sprayer
 
 **21:00** · Board: **Air Fryer Accessories & Tips**
 - Image: `pins/products/air-fryer-rack.png`
@@ -106,17 +106,17 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Fresh homemade pasta - a fun weekend project for couples and families. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#pasta-maker
 
-**11:00** · Board: **Coffee Station Ideas**
+**11:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/oil-sprayer.png`
+- Title: Olive Oil Sprayer | 10 Kitchen Gadgets Under $25
+- Description: Two-in-one bottle that sprays a fine mist or pours. Coat salads, pans and air fryer baskets evenly with far less oil. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#oil-sprayer
+
+**15:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/bodum-pour-over.png`
 - Title: Pour Over Coffee Maker | Coffee Station Essentials
 - Description: Borosilicate glass with a reusable stainless steel filter, so there are no paper filters to buy. Smooth, rich pour-over coffee at home. One of 10 picks in our "Coffee Station Essentials" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/#bodum-pour-over
-
-**15:00** · Board: **Kitchen Organization Ideas**
-- Image: `pins/products/silicone-stretch-lids.png`
-- Title: Silicone Stretch Lids (Set) | 10 Kitchen Gadgets Under $25
-- Description: Reusable lids that stretch over bowls, cans and half-cut fruit. Goodbye plastic wrap. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchenorganization #organizedhome #pantryorganization #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#silicone-stretch-lids
 
 **18:00** · Board: **Air Fryer Accessories & Tips**
 - Image: `pins/products/air-fryer-cake-pan.png`
@@ -132,17 +132,17 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 
 ## Day 5 (2026-12-22)
 
-**08:00** · Board: **Coffee Station Ideas**
+**08:00** · Board: **Kitchen Organization Ideas**
+- Image: `pins/products/silicone-stretch-lids.png`
+- Title: Silicone Stretch Lids | 10 Kitchen Gadgets Under $25
+- Description: Reusable lids that stretch over bowls, cups, cans and jars, round or rectangular. Dishwasher safe. Goodbye plastic wrap. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchenorganization #organizedhome #pantryorganization #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#silicone-stretch-lids
+
+**11:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/veken-coffee-canister.png`
 - Title: Airtight Coffee Canister | Coffee Station Essentials
 - Description: Stainless steel canister with an airtight lid and a date tracker to keep beans and grounds fresh. Scoop included. One of 10 picks in our "Coffee Station Essentials" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/#veken-coffee-canister
-
-**11:00** · Board: **Kitchen Gadgets You Need**
-- Image: `pins/products/clip-strainer.png`
-- Title: Clip-On Pot Strainer | 10 Kitchen Gadgets Under $25
-- Description: Snaps onto any pot so you can drain pasta without a colander. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#clip-strainer
 
 **15:00** · Board: **Air Fryer Accessories & Tips**
 - Image: `pins/products/air-fryer-tongs.png`
@@ -156,24 +156,24 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Blend soups right in the pot and whip up smoothies in a cup. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #airfryer #kitchenappliances #kitchenmusthaves #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#immersion-blender
 
-**21:00** · Board: **Coffee Station Ideas**
+**21:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/clip-strainer.png`
+- Title: Clip-On Pot Strainer | 10 Kitchen Gadgets Under $25
+- Description: Clips onto pots, pans and glass dishes so you can drain pasta, rice and vegetables without a colander. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#clip-strainer
+
+## Day 6 (2026-12-23)
+
+**08:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/coffee-syrup-pumps.png`
 - Title: Coffee Syrup Pumps | Coffee Station Essentials
 - Description: Fits standard 750 ml syrup bottles like Torani and DaVinci. Each pump gives a consistent 0.3 oz, just like a coffee shop. One of 10 picks in our "Coffee Station Essentials" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/#coffee-syrup-pumps
 
-## Day 6 (2026-12-23)
-
-**08:00** · Board: **Kitchen Gadgets You Need**
-- Image: `pins/products/garlic-press.png`
-- Title: Stainless Steel Garlic Press | 10 Kitchen Gadgets Under $25
-- Description: Crushes unpeeled cloves and cleans up in a rinse. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#garlic-press
-
 **11:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/oil-sprayer.png`
-- Title: Glass Olive Oil Sprayer | Best Air Fryer Accessories
-- Description: Mist oil evenly on salads, pans and air fryer baskets - use far less oil. One of 10 picks in our "Best Air Fryer Accessories" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
+- Title: Olive Oil Sprayer | Best Air Fryer Accessories
+- Description: Two-in-one bottle that sprays a fine mist or pours. Coat salads, pans and air fryer baskets evenly with far less oil. One of 10 picks in our "Best Air Fryer Accessories" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/best-air-fryer-accessories/#oil-sprayer
 
 **15:00** · Board: **Gifts for Home Cooks**
@@ -182,17 +182,17 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Durable, adjustable and handsome enough to gift. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#apron
 
-**18:00** · Board: **Coffee Station Ideas**
+**18:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/magnetic-measuring-spoons.png`
+- Title: Magnetic Measuring Spoons | 10 Kitchen Gadgets Under $25
+- Description: Dual-sided stainless steel spoons that fit into spice jars and snap together magnetically. A leveler is included and they are dishwasher safe. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #bakingtools #baking #bakingessentials #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#magnetic-measuring-spoons
+
+**21:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/coffee-pod-drawer.png`
 - Title: Coffee Pod Drawer | Coffee Station Essentials
 - Description: Stores up to 30 single-serve pods in a slim drawer that sits right under your coffee maker. Frees up counter and cabinet space. One of 10 picks in our "Coffee Station Essentials" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/#coffee-pod-drawer
-
-**21:00** · Board: **Kitchen Gadgets You Need**
-- Image: `pins/products/digital-scale.png`
-- Title: Digital Kitchen Scale | 10 Kitchen Gadgets Under $25
-- Description: Weigh ingredients in grams or ounces for better baking results. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#digital-scale
 
 ## Day 7 (2026-12-24)
 
@@ -208,17 +208,17 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Keeps salt within reach of the stove - looks great on the counter. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#salt-cellar
 
-**15:00** · Board: **Coffee Station Ideas**
+**15:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/utensil-rest.png`
+- Title: Utensil Rest & Lid Holder | 10 Kitchen Gadgets Under $25
+- Description: Multi-slot rest for spoons and spatulas with a foldable lid holder. It keeps the stovetop clean, is heat resistant and dishwasher safe. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#utensil-rest
+
+**18:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/glass-coffee-mugs.png`
 - Title: Glass Coffee Mugs | Coffee Station Essentials
 - Description: Clear glass mugs show off layered lattes and iced coffee, and look beautiful on an open shelf or mug rack. One of 10 picks in our "Coffee Station Essentials" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/#glass-coffee-mugs
-
-**18:00** · Board: **Baking Tools & Bakeware**
-- Image: `pins/products/bench-scraper.png`
-- Title: Stainless Bench Scraper | 10 Kitchen Gadgets Under $25
-- Description: Scoop chopped veg, divide dough and clean the counter with one tool. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #bakingtools #baking #bakingessentials #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#bench-scraper
 
 **21:00** · Board: **Baking Tools & Bakeware**
 - Image: `pins/products/misto-brush.png`
@@ -234,17 +234,17 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Grind spices, pesto and guacamole the traditional way. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#mortar-pestle
 
-**11:00** · Board: **Coffee Station Ideas**
+**11:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/garlic-press.png`
+- Title: Garlic Press | 10 Kitchen Gadgets Under $25
+- Description: Crushes cloves with an easy squeeze and is rust-proof. Comes with a silicone garlic peeler and a cleaning brush. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#garlic-press
+
+**15:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/mug-tree-holder.png`
 - Title: Mug Tree Holder | Coffee Station Essentials
 - Description: Holds 6 mugs in a small footprint, with a padded, tip-resistant base. Mugs air-dry and stay within reach. One of 10 picks in our "Coffee Station Essentials" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/#mug-tree-holder
-
-**15:00** · Board: **Kitchen Gadgets You Need**
-- Image: `pins/products/jar-opener.png`
-- Title: Under-Cabinet Jar Opener | 10 Kitchen Gadgets Under $25
-- Description: Mounts under a cabinet and opens stubborn lids with one hand. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#jar-opener
 
 **18:00** · Board: **Air Fryer Accessories & Tips**
 - Image: `pins/products/air-fryer-cookbook.png`
@@ -260,17 +260,17 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 
 ## Day 9 (2026-12-26)
 
-**08:00** · Board: **Coffee Station Ideas**
+**08:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/digital-scale.png`
+- Title: Digital Kitchen Scale | 10 Kitchen Gadgets Under $25
+- Description: Weighs up to 11 lb in grams or ounces, with a tare button and LCD display. The secret to consistent baking. Batteries included. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#digital-scale
+
+**11:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/coffee-bar-sign.png`
 - Title: Coffee Bar Sign | Coffee Station Essentials
 - Description: A small 5×5" wooden plaque with a stand. The finishing touch that makes a coffee corner feel cozy and intentional. One of 10 picks in our "Coffee Station Essentials" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/#coffee-bar-sign
-
-**11:00** · Board: **Kitchen Gadgets You Need**
-- Image: `pins/products/mandoline-slicer.png`
-- Title: Adjustable Mandoline Slicer | 10 Kitchen Gadgets Under $25
-- Description: Even, paper-thin slices for gratins, salads and chips. Choose one with a hand guard. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#mandoline-slicer
 
 **15:00** · Board: **Air Fryer Accessories & Tips**
 - Image: `pins/products/air-fryer.png`
@@ -284,19 +284,19 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Heat-resistant and grippy - safer than fabric mitts for hot baskets. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#oven-mitts
 
-**21:00** · Board: **Coffee Station Ideas**
+**21:00** · Board: **Kitchen Finds Under $25**
+- Image: `pins/kitchen-gadgets-under-25-list.png`
+- Title: 10 Kitchen Gadgets Under $25 (Checklist)
+- Description: Save this checklist! Affordable kitchen gadgets that save time on everyday cooking: a veggie chopper, herb scissors, an instant-read thermometer, an oil sprayer and more. #kitchengadgets #kitchentools #kitchenhacks #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/
+
+## Day 10 (2026-12-27)
+
+**08:00** · Board: **Coffee Station Ideas**
 - Image: `pins/coffee-station-essentials-list.png`
 - Title: Coffee Station Essentials (Checklist)
 - Description: Save this checklist! Build a cozy, organized coffee bar at home: organizers, a milk frother, syrup pumps, a burr grinder, glass mugs and more. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/
-
-## Day 10 (2026-12-27)
-
-**08:00** · Board: **Kitchen Finds Under $25**
-- Image: `pins/kitchen-gadgets-under-25-list.png`
-- Title: 10 Kitchen Gadgets Under $25 (Checklist)
-- Description: Save this checklist! Affordable kitchen gadgets that save time on everyday cooking - herb scissors, oil sprayers, a fast thermometer and more. #kitchengadgets #kitchentools #kitchenhacks #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/
 
 **11:00** · Board: **Air Fryer Accessories & Tips**
 - Image: `pins/best-air-fryer-accessories-list.png`
@@ -310,7 +310,27 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Save this checklist! Thoughtful gift ideas for people who love to cook, from cast iron classics to fun weekend projects. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/
 
-**18:00** · Board: **Kitchen Organization Ideas**
+**18:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/mandoline-slicer.png`
+- Title: Adjustable Mandoline Slicer
+- Description: Even, paper-thin slices for gratins, salads and chips. Choose one with a hand guard. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/s?k=adjustable%20mandoline%20slicer%20with%20hand%20guard&tag=quekaey-20
+
+**21:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/jar-opener.png`
+- Title: Under-Cabinet Jar Opener
+- Description: Mounts under a cabinet and opens stubborn lids with one hand. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/s?k=under%20cabinet%20jar%20opener&tag=quekaey-20
+
+## Day 11 (2026-12-28)
+
+**08:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/bench-scraper.png`
+- Title: Stainless Bench Scraper
+- Description: Scoop chopped veg, divide dough and clean the counter with one tool. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/s?k=stainless%20steel%20bench%20scraper&tag=quekaey-20
+
+**11:00** · Board: **Kitchen Organization Ideas**
 - Image: `pins/products/spice-rack.png`
 - Title: Pull-Out Spice Drawer Organizer
 - Description: Turns a messy spice cabinet into a neat, labeled drawer. #kitchenorganization #organizedhome #pantryorganization #affiliate #ad

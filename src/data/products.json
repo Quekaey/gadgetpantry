@@ -4,43 +4,48 @@
     "name": "5-Blade Herb Scissors",
     "category": "gadgets",
     "emoji": "🌿",
-    "blurb": "Mince basil, chives and parsley in seconds - no chopping board needed.",
-    "search": "5 blade herb scissors",
-    "badge": "Under $15"
+    "blurb": "Five stainless steel blades snip parsley, chives and cilantro in seconds. No chopping board needed, and a cleaning comb keeps the blades clear.",
+    "badge": "Prep shortcut",
+    "asin": "B083S627CQ",
+    "pinName": "Herb Scissors"
   },
   {
     "id": "silicone-stretch-lids",
-    "name": "Silicone Stretch Lids (Set)",
+    "name": "Silicone Stretch Lids (7-Pack)",
     "category": "organization",
     "emoji": "🥣",
-    "blurb": "Reusable lids that stretch over bowls, cans and half-cut fruit. Goodbye plastic wrap.",
-    "search": "silicone stretch lids set"
+    "blurb": "Reusable lids that stretch over bowls, cups, cans and jars, round or rectangular. Dishwasher safe. Goodbye plastic wrap.",
+    "asin": "B0CHZ69ZFN",
+    "pinName": "Silicone Stretch Lids"
   },
   {
     "id": "instant-read-thermometer",
-    "name": "Instant-Read Meat Thermometer",
+    "name": "TempSwift TP19H Instant-Read Meat Thermometer",
     "category": "gadgets",
     "emoji": "🌡️",
-    "blurb": "Perfect steak, chicken and bread every time. Reads in a few seconds.",
-    "search": "instant read meat thermometer digital",
-    "badge": "Best seller"
+    "blurb": "Reads in about a second, with an auto-rotating backlit display and waterproof design. Perfect steak, chicken and candy every time, and a great gift.",
+    "badge": "Editor's pick",
+    "asin": "B07XXSYLL8",
+    "pinName": "Instant-Read Thermometer"
   },
   {
     "id": "garlic-press",
-    "name": "Stainless Steel Garlic Press",
+    "name": "Zulay Stainless Steel Garlic Press",
     "category": "gadgets",
     "emoji": "🧄",
-    "blurb": "Crushes unpeeled cloves and cleans up in a rinse.",
-    "search": "stainless steel garlic press"
+    "blurb": "Crushes cloves with an easy squeeze and is rust-proof. Comes with a silicone garlic peeler and a cleaning brush.",
+    "asin": "B07N7KFHVH",
+    "pinName": "Garlic Press"
   },
   {
     "id": "oil-sprayer",
-    "name": "Glass Olive Oil Sprayer",
+    "name": "TrendPlain 16 oz Olive Oil Sprayer & Pourer",
     "category": "gadgets",
     "emoji": "💧",
-    "blurb": "Mist oil evenly on salads, pans and air fryer baskets - use far less oil.",
-    "search": "glass olive oil sprayer bottle",
-    "badge": "Under $15"
+    "blurb": "Two-in-one bottle that sprays a fine mist or pours. Coat salads, pans and air fryer baskets evenly with far less oil.",
+    "badge": "Use less oil",
+    "asin": "B0CJF94M8J",
+    "pinName": "Olive Oil Sprayer"
   },
   {
     "id": "mandoline-slicer",
@@ -52,12 +57,12 @@
   },
   {
     "id": "clip-strainer",
-    "name": "Clip-On Pot Strainer",
+    "name": "Anyday Silicone Clip-On Pot Strainer",
     "category": "gadgets",
     "emoji": "🍝",
-    "blurb": "Snaps onto any pot so you can drain pasta without a colander.",
-    "search": "clip on pot strainer silicone",
-    "badge": "Under $15"
+    "blurb": "Clips onto pots, pans and glass dishes so you can drain pasta, rice and vegetables without a colander.",
+    "asin": "B0GP1DX5NJ",
+    "pinName": "Clip-On Pot Strainer"
   },
   {
     "id": "jar-opener",
@@ -77,12 +82,12 @@
   },
   {
     "id": "digital-scale",
-    "name": "Digital Kitchen Scale",
+    "name": "Amazon Basics Digital Kitchen Scale",
     "category": "gadgets",
     "emoji": "⚖️",
-    "blurb": "Weigh ingredients in grams or ounces for better baking results.",
-    "search": "digital kitchen scale grams ounces",
-    "badge": "Best seller"
+    "blurb": "Weighs up to 11 lb in grams or ounces, with a tare button and LCD display. The secret to consistent baking. Batteries included.",
+    "asin": "B06X9NQ8GX",
+    "pinName": "Digital Kitchen Scale"
   },
   {
     "id": "air-fryer-liners",
@@ -348,5 +353,34 @@
     "blurb": "Holds 6 mugs in a small footprint, with a padded, tip-resistant base. Mugs air-dry and stay within reach.",
     "asin": "B09ZHR99RL",
     "pinName": "Mug Tree Holder"
+  },
+  {
+    "id": "vegetable-chopper",
+    "name": "Mueller Vegetable Chopper & Dicer",
+    "category": "gadgets",
+    "emoji": "🥕",
+    "asin": "B0DCKCK326",
+    "pinName": "Vegetable Chopper",
+    "badge": "Prep shortcut",
+    "blurb": "Dice onions, peppers and veggies in one press, straight into the built-in container. A huge time-saver for meal prep."
+  },
+  {
+    "id": "magnetic-measuring-spoons",
+    "name": "Spring Chef Magnetic Measuring Spoons (Set of 8)",
+    "category": "bakeware",
+    "emoji": "🥄",
+    "asin": "B07T45JR55",
+    "pinName": "Magnetic Measuring Spoons",
+    "blurb": "Dual-sided stainless steel spoons that fit into spice jars and snap together magnetically. A leveler is included and they are dishwasher safe."
+  },
+  {
+    "id": "utensil-rest",
+    "name": "Silicone Utensil Rest with Lid Holder",
+    "category": "gadgets",
+    "emoji": "🍳",
+    "asin": "B0FPVMS5JM",
+    "pinName": "Utensil Rest & Lid Holder",
+    "badge": "Space saver",
+    "blurb": "Multi-slot rest for spoons and spatulas with a foldable lid holder. It keeps the stovetop clean, is heat resistant and dishwasher safe."
   }
 ]
