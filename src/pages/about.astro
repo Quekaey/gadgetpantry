@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
+import PostCard from '../components/PostCard.astro';
+import { getCollection } from 'astro:content';
+const latest = (await getCollection('posts')).sort((x, y) => +y.data.date - +x.data.date).slice(0, 4);
 ---
 <Base title="About" description={`About ${SITE.name}: how we choose the kitchen products we recommend.`}>
   <div class="page">
@@ -16,4 +19,8 @@ import { SITE } from '../config';
     <h2>How this site earns money</h2>
     <p>When you buy through links on this site, we may earn an affiliate commission at no extra cost to you. This never changes which products we recommend. See our <a href="/privacy/">disclosure & privacy page</a>.</p>
   </div>
+  <section>
+    <div class="section-head"><h2>Latest guides</h2><a href="/posts/">See all →</a></div>
+    <div class="post-grid">{latest.map((post) => <PostCard post={post} />)}</div>
+  </section>
 </Base>

@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import Analytics from '@vercel/analytics/astro';
 import { SITE, CATEGORIES, DISCLOSURE } from '../config';
 interface Props { title?: string; description?: string; image?: string }
 const { title, description = SITE.description, image } = Astro.props;
@@ -33,6 +34,7 @@ const year = new Date().getFullYear();
       <a class="logo" href="/">🍳 {SITE.name}</a>
       <nav aria-label="Main">
         <a href="/posts/">Guides</a>
+        <a href="/category/coffee/">Coffee Station</a>
         <a href="/category/gadgets/">Gadgets</a>
         <a href="/category/gifts/">Gifts</a>
         <a href="/about/">About</a>
@@ -58,5 +60,6 @@ const year = new Date().getFullYear();
   </footer>
   <!-- Pinterest "Save" button on image hover -->
   <script async defer data-pin-hover="true" data-pin-tall="true" data-pin-round="true" src="https://assets.pinterest.com/js/pinit.js" is:inline></script>
+  <Analytics />
 </body>
 </html>
