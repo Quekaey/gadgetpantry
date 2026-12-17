@@ -4,7 +4,7 @@
 export const SITE = {
   name: 'The Gadget Pantry',             // your brand name
   tagline: 'Clever kitchen gadgets & cooking tools worth buying',
-  url: 'https://thegadgetpantry.com',         // your domain (also set in astro.config.mjs)
+  url: 'https://gadgetpantry.vercel.app',         // your domain (also set in astro.config.mjs)
   description:
     'Hand-picked kitchen gadgets, cooking tools and gift ideas for home cooks - curated roundups updated every week.',
   amazonTag: 'quekaey-20',                    // your Amazon Associates tracking ID
