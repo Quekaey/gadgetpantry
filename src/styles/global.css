@@ -91,3 +91,4 @@ section { margin: 44px 0; }
 .footer-cats { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 14px; }
 .page { max-width: 720px; margin: 0 auto; padding: 36px 0; }
 .photo-credit { margin: -12px 0 18px; font-size: .75rem; }
+.product { scroll-margin-top: 80px; }

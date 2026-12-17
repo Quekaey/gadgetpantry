@@ -2,6 +2,13 @@
 
 A static website (Astro) for your Pinterest Business account. Pins link to roundup pages here, and those pages link to Amazon with your affiliate tag.
 
+## The simple routine (about 15 minutes a week)
+1. **Find 10 products:** search Amazon, copy each SiteStripe short link and the product title, and send them to Claude with a guide topic.
+2. **Claude builds everything:** the guide page, pin images, titles, descriptions, links and boards, then publishes the site.
+3. **Upload once:** in Pinterest, go to Create → Create Pins in bulk and upload `pins/pinterest-bulk.csv`. Every pin has a publish date, so Pinterest posts them about 5 a day by itself.
+   - To post by hand instead, follow `pins/posting-plan.md`, which lists each day's pins with the image, title, description, link and board.
+   - To change the schedule, run `npm run pins -- --start 2026-12-20 --per-day 6`.
+
 ## 1. First-time setup (about 10 minutes)
 1. **Edit `src/config.ts`.** Set your brand `name`, domain `url`, `amazonTag` (your tracking ID, such as `yourname-20`), `pinterestUrl` and `contactEmail`.
 2. **Edit `astro.config.mjs`.** Set `site:` to the same domain.

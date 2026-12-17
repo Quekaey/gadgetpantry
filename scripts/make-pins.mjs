@@ -124,34 +124,96 @@ async function photoPin(post, file) {
     .png({ compressionLevel: 9 }).toFile(file);
 }
 
-// ---- CSV (Pinterest bulk create format) ----
-const csvRows = [['Title', 'Media URL', 'Pinterest board', 'Thumbnail', 'Description', 'Link', 'Publish date', 'Keywords']];
-const csv = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
-const media = (rel) => `${SITE.url.replace(/\/$/, '')}/${rel}`;
+// ---- Options: npm run pins -- --start 2026-12-20 --per-day 5 ----
+const arg = (name, def) => { const i = process.argv.indexOf('--' + name); return i > -1 ? process.argv[i + 1] : def; };
+const perDay = Number(arg('per-day', 5));
+const tomorrow = new Date(Date.now() + 86400000).toISOString().slice(0, 10);
+const startDate = arg('start', tomorrow);
 
-const postFiles = fs.readdirSync(postsDir).filter((f) => f.endsWith('.md'));
-for (const f of postFiles) {
-  const slug = f.replace(/\.md$/, '');
-  const fm = parse(fs.readFileSync(path.join(postsDir, f), 'utf8').split(/^---\s*$/m)[1]);
-  const link = `${SITE.url.replace(/\/$/, '')}/posts/${slug}/`;
-  // <slug>.png = main pin (photo version when the guide has a photo), <slug>-list.png = text list version
+const siteBase = SITE.url.replace(/\/$/, '');
+const media = (rel) => `${siteBase}/${rel}`;
+const tags = {
+  coffee: '#coffeestation #coffeebar #coffeelover',
+  gadgets: '#kitchengadgets #kitchentools #kitchenhacks',
+  'small-appliances': '#airfryer #kitchenappliances #kitchenmusthaves',
+  cookware: '#castiron #cookware #homecooking',
+  bakeware: '#bakingtools #baking #bakingessentials',
+  organization: '#kitchenorganization #organizedhome #pantryorganization',
+  gifts: '#giftsforcooks #giftideas #foodiegifts',
+};
+const clip = (s, n) => (s.length > n ? s.slice(0, n - 1) + '…' : s);
+
+// Build pins per guide; product pins link to their spot on the guide page (#id).
+const guides = [];
+const inGuide = new Set();
+for (const file of fs.readdirSync(postsDir).filter((x) => x.endsWith('.md'))) {
+  const slug = file.replace(/\.md$/, '');
+  const fm = parse(fs.readFileSync(path.join(postsDir, file), 'utf8').split(/^---\s*$/m)[1]);
+  const link = `${siteBase}/posts/${slug}/`;
   if (fm.photo) {
     await photoPin(fm, path.join(outPosts, `${slug}.png`));
     await render(postPin(fm), path.join(outPosts, `${slug}-list.png`));
   } else {
     await render(postPin(fm), path.join(outPosts, `${slug}.png`));
   }
-  csvRows.push([fm.title.slice(0, 100), media(`pins/${slug}.png`), boardFor(fm), '',
-    `${fm.description} #affiliate`, link, '', catName(fm.category)]);
-  if (fm.photo) csvRows.push([(fm.pinTitle || fm.title).slice(0, 100), media(`pins/${slug}-list.png`), boardFor(fm), '',
-    `${fm.description} #affiliate`, link, '', catName(fm.category)]);
+  const n = fm.products.length;
+  const short = fm.pinTitle || fm.title;
+  const t = tags[fm.category] ?? '';
+  const pins = [{ title: fm.title, image: `pins/${slug}.png`, board: boardFor(fm), link,
+    desc: `${fm.description} Tap to see all ${n} picks. ${t} #affiliate` }];
+  for (const id of fm.products) {
+    const p = byId[id];
+    if (!p) continue;
+    inGuide.add(id);
+    pins.push({
+      title: `${plain(p.pinName ?? p.name)} | ${short}`,
+      image: `pins/products/${id}.png`, board: boardFor(p), link: `${link}#${id}`,
+      desc: `${plain(p.blurb)} One of ${n} picks in our "${short}" guide. ${tags[p.category] ?? ''} #affiliate`,
+    });
+  }
+  if (fm.photo) pins.push({ title: `${short} (Checklist)`, image: `pins/${slug}-list.png`, board: boardFor(fm), link,
+    desc: `Save this checklist! ${fm.description} ${t} #affiliate` });
+  guides.push({ date: new Date(fm.date), pins });
   console.log('post pin   ', slug);
 }
-for (const p of products) {
-  await render(productPin(p), path.join(outProducts, `${p.id}.png`));
-  csvRows.push([plain(p.name).slice(0, 100), media(`pins/products/${p.id}.png`), boardFor(p), '',
-    `${p.blurb} #affiliate #ad`, amazonUrl(p), '', catName(p.category)]);
-}
+for (const p of products) await render(productPin(p), path.join(outProducts, `${p.id}.png`));
 console.log('product pins', products.length);
-fs.writeFileSync(path.join(root, 'pins/pinterest-bulk.csv'), csvRows.map((r) => r.map(csv).join(',')).join('\n') + '\n');
-console.log('CSV written: pins/pinterest-bulk.csv');
+
+// Products not in any guide link straight to Amazon.
+const extra = products.filter((p) => !inGuide.has(p.id)).map((p) => ({
+  title: plain(p.pinName ?? p.name), image: `pins/products/${p.id}.png`, board: boardFor(p), link: amazonUrl(p),
+  desc: `${plain(p.blurb)} ${tags[p.category] ?? ''} #affiliate #ad`,
+}));
+
+// Newest guide first, then round-robin across guides so each day mixes topics.
+guides.sort((a, b) => b.date - a.date);
+const queue = [];
+for (let i = 0; guides.some((g) => g.pins[i]); i++) for (const g of guides) if (g.pins[i]) queue.push(g.pins[i]);
+queue.push(...extra);
+
+// Schedule: perDay pins a day, spread between 8:00 and 21:00.
+const hours = Array.from({ length: perDay }, (_, i) => Math.round(8 + (13 * i) / Math.max(1, perDay - 1)));
+queue.forEach((pin, i) => {
+  const d = new Date(`${startDate}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + Math.floor(i / perDay));
+  pin.day = Math.floor(i / perDay) + 1;
+  pin.date = `${d.toISOString().slice(0, 10)}T${String(hours[i % perDay]).padStart(2, '0')}:00:00`;
+});
+
+// Bulk-upload CSV (Pinterest: Create > Create Pins in bulk).
+const csv = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+const rows = [['Title', 'Media URL', 'Pinterest board', 'Thumbnail', 'Description', 'Link', 'Publish date', 'Keywords']];
+for (const p of queue) rows.push([clip(p.title, 100), media(p.image), p.board, '', clip(p.desc, 500), p.link, p.date, '']);
+fs.writeFileSync(path.join(root, 'pins/pinterest-bulk.csv'), rows.map((r) => r.map(csv).join(',')).join('\n') + '\n');
+
+// Copy-paste plan for posting by hand.
+let md = `# Posting plan: ${queue.length} pins, ${perDay} a day, starting ${startDate}\n\n`
+  + 'Images are in the `site/public/` folder. For each pin: upload the image, paste the title, description and link, and choose the board.\n';
+let day = 0;
+for (const p of queue) {
+  if (p.day !== day) { day = p.day; md += `\n## Day ${day} (${p.date.slice(0, 10)})\n`; }
+  md += `\n**${p.date.slice(11, 16)}** · Board: **${p.board}**\n- Image: \`${p.image}\`\n- Title: ${clip(p.title, 100)}\n`
+    + `- Description: ${clip(p.desc, 500)}\n- Link: ${p.link}\n`;
+}
+fs.writeFileSync(path.join(root, 'pins/posting-plan.md'), md);
+console.log(`CSV + plan: ${queue.length} pins over ${Math.ceil(queue.length / perDay)} days from ${startDate}`);
