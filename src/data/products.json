@@ -253,5 +253,100 @@
     "emoji": "🍽️",
     "blurb": "A big, knife-friendly board that doubles as a serving tray.",
     "search": "large wood cutting board with juice groove"
+  },
+  {
+    "id": "coffee-condiment-organizer",
+    "name": "Mind Reader 2-Tier Coffee Condiment Organizer",
+    "category": "coffee",
+    "emoji": "🗄️",
+    "blurb": "Six compartments across two tiers keep cups, lids, stirrers, creamers and sweetener packets tidy in one spot. The base of a neat coffee bar.",
+    "asin": "B0169ZDUSI",
+    "badge": "Organizer",
+    "pinName": "Coffee Condiment Organizer"
+  },
+  {
+    "id": "zulay-milk-frother",
+    "name": "Zulay Handheld Milk Frother",
+    "category": "coffee",
+    "emoji": "🥛",
+    "blurb": "Whips milk into café-style foam in seconds for lattes and cappuccinos. Also great for matcha and protein shakes.",
+    "asin": "B082314NFL",
+    "badge": "Best for lattes",
+    "pinName": "Handheld Milk Frother"
+  },
+  {
+    "id": "glass-coffee-mugs",
+    "name": "Mfacoy Glass Coffee Mugs (Set of 4, 15 oz)",
+    "category": "coffee",
+    "emoji": "☕",
+    "blurb": "Clear glass mugs show off layered lattes and iced coffee, and look beautiful on an open shelf or mug rack.",
+    "asin": "B09Y4MS11N",
+    "pinName": "Glass Coffee Mugs"
+  },
+  {
+    "id": "coffee-pod-drawer",
+    "name": "Mind Reader Coffee Pod Drawer (30 Pods)",
+    "category": "coffee",
+    "emoji": "🗃️",
+    "blurb": "Stores up to 30 single-serve pods in a slim drawer that sits right under your coffee maker. Frees up counter and cabinet space.",
+    "asin": "B00XBLGRES",
+    "badge": "Space saver",
+    "pinName": "Coffee Pod Drawer"
+  },
+  {
+    "id": "coffee-syrup-pumps",
+    "name": "Coffee Syrup Pumps (4-Pack)",
+    "category": "coffee",
+    "emoji": "🧴",
+    "blurb": "Fits standard 750 ml syrup bottles like Torani and DaVinci. Each pump gives a consistent 0.3 oz, just like a coffee shop.",
+    "asin": "B07D6TZDTX",
+    "pinName": "Coffee Syrup Pumps"
+  },
+  {
+    "id": "veken-coffee-canister",
+    "name": "Veken Airtight Coffee Canister (22 oz)",
+    "category": "coffee",
+    "emoji": "🥫",
+    "blurb": "Stainless steel canister with an airtight lid and a date tracker to keep beans and grounds fresh. Scoop included.",
+    "asin": "B0CWH7JL3Y",
+    "pinName": "Airtight Coffee Canister"
+  },
+  {
+    "id": "bodum-pour-over",
+    "name": "Bodum Pour Over Coffee Maker (34 oz)",
+    "category": "coffee",
+    "emoji": "🍵",
+    "blurb": "Borosilicate glass with a reusable stainless steel filter, so there are no paper filters to buy. Smooth, rich pour-over coffee at home.",
+    "asin": "B07KQVW6RR",
+    "pinName": "Pour Over Coffee Maker"
+  },
+  {
+    "id": "coffee-bar-sign",
+    "name": "\"Rise & Shine It's Coffee Time\" Wooden Sign",
+    "category": "coffee",
+    "emoji": "🖼️",
+    "blurb": "A small 5×5\" wooden plaque with a stand. The finishing touch that makes a coffee corner feel cozy and intentional.",
+    "asin": "B0GSVZTZLK",
+    "badge": "Gift idea",
+    "pinName": "Coffee Bar Sign"
+  },
+  {
+    "id": "cuisinart-burr-grinder",
+    "name": "Cuisinart Supreme Grind Burr Coffee Grinder",
+    "category": "coffee",
+    "emoji": "⚙️",
+    "blurb": "18 grind settings from fine espresso to coarse French press, a 4–18 cup selector and automatic shutoff. Freshly ground beans make a big difference in flavor.",
+    "asin": "B00018RRRK",
+    "badge": "Editor's pick",
+    "pinName": "Burr Coffee Grinder"
+  },
+  {
+    "id": "mug-tree-holder",
+    "name": "MyLifeUNIT Mug Tree Holder (6 Hooks)",
+    "category": "coffee",
+    "emoji": "☕",
+    "blurb": "Holds 6 mugs in a small footprint, with a padded, tip-resistant base. Mugs air-dry and stay within reach.",
+    "asin": "B09ZHR99RL",
+    "pinName": "Mug Tree Holder"
   }
 ]

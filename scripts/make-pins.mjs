@@ -70,7 +70,8 @@ function postPin(post) {
   const cardH = shown.length * rowH + 50;
   const rows = shown.map((p, i) => {
     const ry = cardTop + 60 + i * rowH;
-    const name = plain(p.name).length > 32 ? plain(p.name).slice(0, 31) + '…' : plain(p.name);
+    const nm = plain(p.pinName ?? p.name);
+    const name = nm.length > 32 ? nm.slice(0, 31) + '…' : nm;
     return `<circle cx="150" cy="${ry - 12}" r="24" fill="#c2502e"/>
       <text x="150" y="${ry - 2}" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#fff">${i + 1}</text>
       <text x="195" y="${ry}" font-family="Arial, sans-serif" font-size="36" fill="#2b2620">${esc(name)}</text>`;
@@ -86,7 +87,7 @@ function postPin(post) {
 }
 
 function productPin(p) {
-  const t = titleBlock(p.name, { y: 640, size: 88, maxChars: 18 });
+  const t = titleBlock(p.pinName ?? p.name, { y: 640, size: 88, maxChars: 18 });
   const blurb = wrap(p.blurb, 38).slice(0, 4);
   const by = 640 + t.height + 40;
   const blurbSvg = blurb.map((l, i) => `<text x="500" y="${by + i * 50}" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" fill="#6f665b">${esc(l)}</text>`).join('');

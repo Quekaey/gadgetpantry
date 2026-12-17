@@ -21,6 +21,7 @@ export const CATEGORIES = [
   { slug: 'cookware', board: 'Cookware & Cast Iron', name: 'Cookware', emoji: '🥘', blurb: 'Pans, pots and skillets for everyday cooking.' },
   { slug: 'bakeware', board: 'Baking Tools & Bakeware', name: 'Bakeware', emoji: '🧁', blurb: 'Everything for bread, cookies and cakes.' },
   { slug: 'organization', board: 'Kitchen Organization Ideas', name: 'Kitchen Organization', emoji: '🗄️', blurb: 'Storage and organizers for a tidy kitchen.' },
+  { slug: 'coffee', board: 'Coffee Station Ideas', name: 'Coffee Station', emoji: '☕', blurb: 'Coffee bar essentials, from grinders and frothers to organizers and mugs.' },
   { slug: 'gifts', board: 'Gifts for Home Cooks', name: 'Gifts for Cooks', emoji: '🎁', blurb: 'Gift ideas the home cook in your life will actually use.' },
 ] as const;
 

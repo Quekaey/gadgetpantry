@@ -2,7 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob, file } from 'astro/loaders';
 import { z } from 'astro/zod';
 
-const categories = ['small-appliances', 'gadgets', 'cookware', 'bakeware', 'organization', 'gifts'] as const;
+const categories = ['small-appliances', 'gadgets', 'cookware', 'bakeware', 'organization', 'coffee', 'gifts'] as const;
 
 const products = defineCollection({
   loader: file('src/data/products.json'),
@@ -16,6 +16,7 @@ const products = defineCollection({
     emoji: z.string().default('🍽️'),
     badge: z.string().optional(),     // e.g. "Best seller", "Under $15"
     board: z.string().optional(),     // Pinterest board override (default: category board)
+    pinName: z.string().optional(),   // shorter name for pin images
   }).refine((p) => p.asin || p.search, { message: 'Each product needs an asin or a search phrase' }),
 });
 
