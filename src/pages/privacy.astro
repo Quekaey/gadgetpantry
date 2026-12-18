@@ -9,11 +9,11 @@ import { SITE, DISCLOSURE } from '../config';
     <p>{SITE.name} is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com.</p>
     <p>{DISCLOSURE}</p>
     <h2>Information we collect</h2>
-    <p>This site doesn't ask you to create an account, and it doesn't collect personal information unless you choose to email us. We don't sell personal information.</p>
+    <p>This site doesn't ask you to create an account, and it doesn't collect personal information unless you choose to message us. We don't sell personal information.</p>
     <h2>Cookies & third parties</h2>
     <p>When you click a link to Amazon, Amazon may set cookies to record that you came from this site so we can earn a commission. This site also loads Pinterest's "Save" button script, which may set cookies under <a href="https://policy.pinterest.com/privacy-policy" target="_blank" rel="noopener">Pinterest's privacy policy</a>. We use Vercel Web Analytics to count page visits. It does not use cookies or identify individual visitors. Our hosting provider may keep standard server logs, such as IP address and browser type, for security and performance.</p>
     <h2>Contact</h2>
-    <p>Questions? Email <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.</p>
+    <p>Questions? Message us on <a href={SITE.pinterestUrl} target="_blank" rel="noopener">Pinterest</a>.</p>
     <p class="muted">Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
   </div>
 </Base>

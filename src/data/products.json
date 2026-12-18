@@ -7,7 +7,8 @@
     "blurb": "Five stainless steel blades snip parsley, chives and cilantro in seconds. No chopping board needed, and a cleaning comb keeps the blades clear.",
     "badge": "Prep shortcut",
     "asin": "B083S627CQ",
-    "pinName": "Herb Scissors"
+    "pinName": "Herb Scissors",
+    "image": "/photos/products/herb-scissors.jpg"
   },
   {
     "id": "silicone-stretch-lids",
@@ -27,7 +28,8 @@
     "blurb": "Reads in about a second, with an auto-rotating backlit display and waterproof design. Perfect steak, chicken and candy every time, and a great gift.",
     "badge": "Editor's pick",
     "asin": "B07XXSYLL8",
-    "pinName": "Instant-Read Thermometer"
+    "pinName": "Instant-Read Thermometer",
+    "image": "/photos/products/instant-read-thermometer.jpg"
   },
   {
     "id": "garlic-press",
@@ -47,7 +49,8 @@
     "blurb": "Two-in-one bottle that sprays a fine mist or pours. Coat salads, pans and air fryer baskets evenly with far less oil.",
     "badge": "Use less oil",
     "asin": "B0CJF94M8J",
-    "pinName": "Olive Oil Sprayer"
+    "pinName": "Olive Oil Sprayer",
+    "image": "/photos/products/oil-sprayer.jpg"
   },
   {
     "id": "mandoline-slicer",
@@ -55,7 +58,8 @@
     "category": "gadgets",
     "emoji": "🥒",
     "blurb": "Even, paper-thin slices for gratins, salads and chips. Choose one with a hand guard.",
-    "search": "adjustable mandoline slicer with hand guard"
+    "search": "adjustable mandoline slicer with hand guard",
+    "image": "/photos/products/mandoline-slicer.jpg"
   },
   {
     "id": "clip-strainer",
@@ -64,7 +68,8 @@
     "emoji": "🍝",
     "blurb": "Clips onto pots, pans and glass dishes so you can drain pasta, rice and vegetables without a colander.",
     "asin": "B0GP1DX5NJ",
-    "pinName": "Clip-On Pot Strainer"
+    "pinName": "Clip-On Pot Strainer",
+    "image": "/photos/products/clip-strainer.jpg"
   },
   {
     "id": "jar-opener",
@@ -72,7 +77,8 @@
     "category": "gadgets",
     "emoji": "🥫",
     "blurb": "Mounts under a cabinet and opens stubborn lids with one hand.",
-    "search": "under cabinet jar opener"
+    "search": "under cabinet jar opener",
+    "image": "/photos/products/jar-opener.jpg"
   },
   {
     "id": "bench-scraper",
@@ -80,7 +86,8 @@
     "category": "bakeware",
     "emoji": "🍞",
     "blurb": "Scoop chopped veg, divide dough and clean the counter with one tool.",
-    "search": "stainless steel bench scraper"
+    "search": "stainless steel bench scraper",
+    "image": "/photos/products/bench-scraper.jpg"
   },
   {
     "id": "digital-scale",
@@ -99,7 +106,8 @@
     "emoji": "🧺",
     "blurb": "Keeps the basket clean - just rinse or put in the dishwasher.",
     "search": "reusable silicone air fryer liners",
-    "board": "Air Fryer Accessories & Tips"
+    "board": "Air Fryer Accessories & Tips",
+    "image": "/photos/products/air-fryer-liners.jpg"
   },
   {
     "id": "air-fryer-paper",
@@ -108,7 +116,8 @@
     "emoji": "📄",
     "blurb": "Non-stick parchment bowls for zero-cleanup cooking.",
     "search": "disposable air fryer paper liners",
-    "board": "Air Fryer Accessories & Tips"
+    "board": "Air Fryer Accessories & Tips",
+    "image": "/photos/products/air-fryer-paper.jpg"
   },
   {
     "id": "air-fryer-rack",
@@ -117,7 +126,8 @@
     "emoji": "🍢",
     "blurb": "Doubles your cooking space and makes kebabs easy.",
     "search": "air fryer rack skewer set",
-    "board": "Air Fryer Accessories & Tips"
+    "board": "Air Fryer Accessories & Tips",
+    "image": "/photos/products/air-fryer-rack.jpg"
   },
   {
     "id": "air-fryer-tongs",
@@ -126,7 +136,8 @@
     "emoji": "🥢",
     "blurb": "Grab food without scratching the non-stick basket.",
     "search": "silicone tipped kitchen tongs",
-    "board": "Air Fryer Accessories & Tips"
+    "board": "Air Fryer Accessories & Tips",
+    "image": "/photos/products/air-fryer-tongs.jpg"
   },
   {
     "id": "air-fryer-cheatsheet",
@@ -136,7 +147,8 @@
     "blurb": "A fridge magnet with times and temperatures for common foods.",
     "search": "air fryer cooking times magnet cheat sheet",
     "badge": "Under $15",
-    "board": "Air Fryer Accessories & Tips"
+    "board": "Air Fryer Accessories & Tips",
+    "image": "/photos/products/air-fryer-cheatsheet.jpg"
   },
   {
     "id": "air-fryer-cake-pan",
@@ -145,7 +157,8 @@
     "emoji": "🍕",
     "blurb": "Bake mini cakes, brownies and pizzas right in the air fryer.",
     "search": "air fryer cake pan pizza pan accessories",
-    "board": "Air Fryer Accessories & Tips"
+    "board": "Air Fryer Accessories & Tips",
+    "image": "/photos/products/air-fryer-cake-pan.jpg"
   },
   {
     "id": "air-fryer-cookbook",
@@ -154,7 +167,8 @@
     "emoji": "📘",
     "blurb": "Hundreds of quick recipes to get more from your air fryer.",
     "search": "air fryer cookbook for beginners",
-    "board": "Air Fryer Accessories & Tips"
+    "board": "Air Fryer Accessories & Tips",
+    "image": "/photos/products/air-fryer-cookbook.jpg"
   },
   {
     "id": "air-fryer",
@@ -163,7 +177,8 @@
     "emoji": "🔥",
     "blurb": "Cook a main and a side at the same time, both done together.",
     "search": "dual basket air fryer",
-    "board": "Air Fryer Accessories & Tips"
+    "board": "Air Fryer Accessories & Tips",
+    "image": "/photos/products/air-fryer.jpg"
   },
   {
     "id": "oven-mitts",
@@ -171,7 +186,8 @@
     "category": "gifts",
     "emoji": "🧤",
     "blurb": "Heat-resistant and grippy - safer than fabric mitts for hot baskets.",
-    "search": "silicone oven mitts heat resistant"
+    "search": "silicone oven mitts heat resistant",
+    "image": "/photos/products/oven-mitts.jpg"
   },
   {
     "id": "misto-brush",
@@ -179,7 +195,8 @@
     "category": "bakeware",
     "emoji": "🖌️",
     "blurb": "Brush marinades and butter without shedding bristles.",
-    "search": "silicone basting brush set"
+    "search": "silicone basting brush set",
+    "image": "/photos/products/misto-brush.jpg"
   },
   {
     "id": "cast-iron-skillet",
@@ -188,7 +205,8 @@
     "emoji": "🍳",
     "blurb": "Lasts a lifetime and only gets better with use. A classic gift.",
     "search": "pre seasoned cast iron skillet 12 inch",
-    "badge": "Best seller"
+    "badge": "Best seller",
+    "image": "/photos/products/cast-iron-skillet.jpg"
   },
   {
     "id": "dutch-oven",
@@ -196,7 +214,8 @@
     "category": "cookware",
     "emoji": "🍲",
     "blurb": "Soups, stews, braises and no-knead bread in one beautiful pot.",
-    "search": "enameled cast iron dutch oven"
+    "search": "enameled cast iron dutch oven",
+    "image": "/photos/products/dutch-oven.jpg"
   },
   {
     "id": "knife-sharpener",
@@ -204,7 +223,8 @@
     "category": "gadgets",
     "emoji": "🔪",
     "blurb": "Brings dull knives back to sharp in a few pulls.",
-    "search": "handheld knife sharpener"
+    "search": "handheld knife sharpener",
+    "image": "/photos/products/knife-sharpener.jpg"
   },
   {
     "id": "salt-cellar",
@@ -212,7 +232,8 @@
     "category": "gifts",
     "emoji": "🧂",
     "blurb": "Keeps salt within reach of the stove - looks great on the counter.",
-    "search": "bamboo salt cellar with lid"
+    "search": "bamboo salt cellar with lid",
+    "image": "/photos/products/salt-cellar.jpg"
   },
   {
     "id": "spice-rack",
@@ -220,7 +241,8 @@
     "category": "organization",
     "emoji": "🗄️",
     "blurb": "Turns a messy spice cabinet into a neat, labeled drawer.",
-    "search": "spice drawer organizer"
+    "search": "spice drawer organizer",
+    "image": "/photos/products/spice-rack.jpg"
   },
   {
     "id": "pasta-maker",
@@ -228,7 +250,8 @@
     "category": "gifts",
     "emoji": "🍝",
     "blurb": "Fresh homemade pasta - a fun weekend project for couples and families.",
-    "search": "manual pasta maker machine"
+    "search": "manual pasta maker machine",
+    "image": "/photos/products/pasta-maker.jpg"
   },
   {
     "id": "apron",
@@ -236,7 +259,8 @@
     "category": "gifts",
     "emoji": "👩‍🍳",
     "blurb": "Durable, adjustable and handsome enough to gift.",
-    "search": "canvas chef apron with pockets"
+    "search": "canvas chef apron with pockets",
+    "image": "/photos/products/apron.jpg"
   },
   {
     "id": "mortar-pestle",
@@ -244,7 +268,8 @@
     "category": "gifts",
     "emoji": "🥣",
     "blurb": "Grind spices, pesto and guacamole the traditional way.",
-    "search": "granite mortar and pestle"
+    "search": "granite mortar and pestle",
+    "image": "/photos/products/mortar-pestle.jpg"
   },
   {
     "id": "immersion-blender",
@@ -252,7 +277,8 @@
     "category": "small-appliances",
     "emoji": "🥤",
     "blurb": "Blend soups right in the pot and whip up smoothies in a cup.",
-    "search": "immersion hand blender"
+    "search": "immersion hand blender",
+    "image": "/photos/products/immersion-blender.jpg"
   },
   {
     "id": "cutting-board",
@@ -260,7 +286,8 @@
     "category": "cookware",
     "emoji": "🍽️",
     "blurb": "A big, knife-friendly board that doubles as a serving tray.",
-    "search": "large wood cutting board with juice groove"
+    "search": "large wood cutting board with juice groove",
+    "image": "/photos/products/cutting-board.jpg"
   },
   {
     "id": "coffee-condiment-organizer",
@@ -270,7 +297,8 @@
     "blurb": "Six compartments across two tiers keep cups, lids, stirrers, creamers and sweetener packets tidy in one spot. The base of a neat coffee bar.",
     "asin": "B0169ZDUSI",
     "badge": "Organizer",
-    "pinName": "Coffee Condiment Organizer"
+    "pinName": "Coffee Condiment Organizer",
+    "image": "/photos/products/coffee-condiment-organizer.jpg"
   },
   {
     "id": "zulay-milk-frother",
@@ -301,7 +329,8 @@
     "blurb": "Stores up to 30 single-serve pods in a slim drawer that sits right under your coffee maker. Frees up counter and cabinet space.",
     "asin": "B00XBLGRES",
     "badge": "Space saver",
-    "pinName": "Coffee Pod Drawer"
+    "pinName": "Coffee Pod Drawer",
+    "image": "/photos/products/coffee-pod-drawer.jpg"
   },
   {
     "id": "coffee-syrup-pumps",
@@ -362,7 +391,8 @@
     "emoji": "☕",
     "blurb": "Holds 6 mugs in a small footprint, with a padded, tip-resistant base. Mugs air-dry and stay within reach.",
     "asin": "B09ZHR99RL",
-    "pinName": "Mug Tree Holder"
+    "pinName": "Mug Tree Holder",
+    "image": "/photos/products/mug-tree-holder.jpg"
   },
   {
     "id": "vegetable-chopper",
@@ -372,7 +402,8 @@
     "asin": "B0DCKCK326",
     "pinName": "Vegetable Chopper",
     "badge": "Prep shortcut",
-    "blurb": "Dice onions, peppers and veggies in one press, straight into the built-in container. A huge time-saver for meal prep."
+    "blurb": "Dice onions, peppers and veggies in one press, straight into the built-in container. A huge time-saver for meal prep.",
+    "image": "/photos/products/vegetable-chopper.jpg"
   },
   {
     "id": "magnetic-measuring-spoons",
@@ -392,7 +423,8 @@
     "asin": "B0FPVMS5JM",
     "pinName": "Utensil Rest & Lid Holder",
     "badge": "Space saver",
-    "blurb": "Multi-slot rest for spoons and spatulas with a foldable lid holder. It keeps the stovetop clean, is heat resistant and dishwasher safe."
+    "blurb": "Multi-slot rest for spoons and spatulas with a foldable lid holder. It keeps the stovetop clean, is heat resistant and dishwasher safe.",
+    "image": "/photos/products/utensil-rest.jpg"
   },
   {
     "id": "clear-storage-bins",

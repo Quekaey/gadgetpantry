@@ -11,7 +11,6 @@ export const SITE = {
   amazonDomain: 'www.amazon.com',
   pinterestUrl: 'https://www.pinterest.com/thegadgetpantry1/',
   pinterestVerify: 'e765a934e31eec37d763593113ac1d13',                        // the code from Pinterest "Claim website" (meta tag content="...")
-  contactEmail: 'hello@thegadgetpantry.com',
 };
 
 // `board` = the exact Pinterest board name pins of this category go to (bulk CSV).

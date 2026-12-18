@@ -28,7 +28,7 @@ const dateStr = post.data.date.toLocaleDateString('en-US', { year: 'numeric', mo
       <p class="article-meta">Updated {dateStr}</p>
       <img class="article-pin" src={pin} alt={post.data.title} width="1000" height="1500" data-pin-description={post.data.description} />
       {post.data.photoCredit && (
-        <p class="muted photo-credit">Photo: <a href={post.data.photoCreditUrl} target="_blank" rel="noopener">{post.data.photoCredit}</a> on Unsplash</p>
+        <p class="muted photo-credit">Photo: <a href={post.data.photoCreditUrl} target="_blank" rel="noopener">{post.data.photoCredit}</a> on {post.data.photoCreditUrl?.includes('pexels.com') ? 'Pexels' : 'Unsplash'}</p>
       )}
     </header>
     <Disclosure compact />
