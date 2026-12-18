@@ -393,5 +393,104 @@
     "pinName": "Utensil Rest & Lid Holder",
     "badge": "Space saver",
     "blurb": "Multi-slot rest for spoons and spatulas with a foldable lid holder. It keeps the stovetop clean, is heat resistant and dishwasher safe."
+  },
+  {
+    "id": "clear-storage-bins",
+    "name": "YIHONG Clear Storage Bins with Handles (6-Pack)",
+    "category": "organization",
+    "emoji": "🧺",
+    "asin": "B08R9P9CJL",
+    "pinName": "Clear Pantry Bins with Handles",
+    "badge": "Pantry favorite",
+    "blurb": "Six clear BPA-free bins with cut-out handles for the pantry, fridge, freezer or under the sink. You can see everything at a glance.",
+    "image": "/photos/products/clear-storage-bins.jpg"
+  },
+  {
+    "id": "lazy-susan-2-tier",
+    "name": "LAMU 2-Tier Lazy Susan Turntable Organizer",
+    "category": "organization",
+    "emoji": "🔄",
+    "asin": "B0CS3FBC6W",
+    "pinName": "2-Tier Lazy Susan Spice Organizer",
+    "badge": "Cabinet saver",
+    "blurb": "A clear 2-tier turntable that spins so you can reach every spice and sauce without digging through the cabinet.",
+    "image": "/photos/products/lazy-susan-2-tier.jpg"
+  },
+  {
+    "id": "expandable-silverware-tray",
+    "name": "Lifewit Expandable Silverware Drawer Organizer",
+    "category": "organization",
+    "emoji": "🍴",
+    "asin": "B0F8HFLNQG",
+    "pinName": "Expandable Silverware Organizer",
+    "badge": "Drawer fix",
+    "blurb": "A black BPA-free tray that expands to fit your drawer, with separate slots for forks, spoons, knives and utensils.",
+    "image": "/photos/products/expandable-silverware-tray.jpg"
+  },
+  {
+    "id": "tiered-spice-shelf",
+    "name": "Copco 3-Tier Non-Skid Spice Shelf",
+    "category": "organization",
+    "emoji": "🧂",
+    "asin": "B0036OQU56",
+    "pinName": "3-Tier Spice Shelf",
+    "badge": "See every jar",
+    "blurb": "Stadium-style non-skid steps lift the back row so you can read every spice, can and seasoning label.",
+    "image": "/photos/products/tiered-spice-shelf.jpg"
+  },
+  {
+    "id": "under-sink-pull-out",
+    "name": "REALINN L-Shaped Pull-Out Under Sink Organizer",
+    "category": "organization",
+    "emoji": "🧽",
+    "asin": "B0B6TK767D",
+    "pinName": "Pull-Out Under Sink Organizer",
+    "badge": "Small space",
+    "blurb": "A 2-tier metal organizer whose L shape fits around the pipes, with a bottom shelf that slides out.",
+    "image": "/photos/products/under-sink-pull-out.jpg"
+  },
+  {
+    "id": "pot-pan-organizer",
+    "name": "Adjustable 8-Tier Pot and Pan Organizer",
+    "category": "organization",
+    "emoji": "🍳",
+    "asin": "B0DSK8BQLV",
+    "pinName": "8-Tier Pot and Pan Organizer",
+    "badge": "Heavy duty",
+    "blurb": "Adjustable tiers give each pot and pan its own shelf, so you don't have to unstack everything to reach one.",
+    "image": "/photos/products/pot-pan-organizer.jpg"
+  },
+  {
+    "id": "can-organizer-rack",
+    "name": "Simple Houseware 3-Tier Stackable Can Rack",
+    "category": "organization",
+    "emoji": "🥫",
+    "asin": "B01IIXR2II",
+    "pinName": "Stackable Can Organizer Rack",
+    "badge": "Holds 36 cans",
+    "blurb": "A 3-tier chrome rack with adjustable dividers that holds up to 36 cans in neat, visible rows.",
+    "image": "/photos/products/can-organizer-rack.jpg"
+  },
+  {
+    "id": "pantry-labels",
+    "name": "Talented Kitchen Script Pantry Labels (157 Pieces)",
+    "category": "organization",
+    "emoji": "🏷️",
+    "asin": "B07J4XKTZP",
+    "pinName": "Script Pantry Labels",
+    "badge": "Pretty pantry",
+    "blurb": "157 water-resistant vinyl labels in black script for jars, bins and canisters.",
+    "image": "/photos/products/pantry-labels.jpg"
+  },
+  {
+    "id": "over-door-pantry-rack",
+    "name": "Moforoco 9-Tier Over-the-Door Pantry Organizer",
+    "category": "organization",
+    "emoji": "🚪",
+    "asin": "B0BX7PKKKQ",
+    "pinName": "Over-the-Door Pantry Organizer",
+    "badge": "Door storage",
+    "blurb": "Nine adjustable metal shelves that hang on the back of a door, for spices, jars, snacks and cans.",
+    "image": "/photos/products/over-door-pantry-rack.jpg"
   }
 ]
