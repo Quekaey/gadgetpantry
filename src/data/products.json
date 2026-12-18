@@ -16,7 +16,8 @@
     "emoji": "🥣",
     "blurb": "Reusable lids that stretch over bowls, cups, cans and jars, round or rectangular. Dishwasher safe. Goodbye plastic wrap.",
     "asin": "B0CHZ69ZFN",
-    "pinName": "Silicone Stretch Lids"
+    "pinName": "Silicone Stretch Lids",
+    "image": "/photos/products/silicone-stretch-lids.jpg"
   },
   {
     "id": "instant-read-thermometer",
@@ -35,7 +36,8 @@
     "emoji": "🧄",
     "blurb": "Crushes cloves with an easy squeeze and is rust-proof. Comes with a silicone garlic peeler and a cleaning brush.",
     "asin": "B07N7KFHVH",
-    "pinName": "Garlic Press"
+    "pinName": "Garlic Press",
+    "image": "/photos/products/garlic-press.jpg"
   },
   {
     "id": "oil-sprayer",
@@ -87,7 +89,8 @@
     "emoji": "⚖️",
     "blurb": "Weighs up to 11 lb in grams or ounces, with a tare button and LCD display. The secret to consistent baking. Batteries included.",
     "asin": "B06X9NQ8GX",
-    "pinName": "Digital Kitchen Scale"
+    "pinName": "Digital Kitchen Scale",
+    "image": "/photos/products/digital-scale.jpg"
   },
   {
     "id": "air-fryer-liners",
@@ -277,7 +280,8 @@
     "blurb": "Whips milk into café-style foam in seconds for lattes and cappuccinos. Also great for matcha and protein shakes.",
     "asin": "B082314NFL",
     "badge": "Best for lattes",
-    "pinName": "Handheld Milk Frother"
+    "pinName": "Handheld Milk Frother",
+    "image": "/photos/products/zulay-milk-frother.jpg"
   },
   {
     "id": "glass-coffee-mugs",
@@ -286,7 +290,8 @@
     "emoji": "☕",
     "blurb": "Clear glass mugs show off layered lattes and iced coffee, and look beautiful on an open shelf or mug rack.",
     "asin": "B09Y4MS11N",
-    "pinName": "Glass Coffee Mugs"
+    "pinName": "Glass Coffee Mugs",
+    "image": "/photos/products/glass-coffee-mugs.jpg"
   },
   {
     "id": "coffee-pod-drawer",
@@ -305,7 +310,8 @@
     "emoji": "🧴",
     "blurb": "Fits standard 750 ml syrup bottles like Torani and DaVinci. Each pump gives a consistent 0.3 oz, just like a coffee shop.",
     "asin": "B07D6TZDTX",
-    "pinName": "Coffee Syrup Pumps"
+    "pinName": "Coffee Syrup Pumps",
+    "image": "/photos/products/coffee-syrup-pumps.jpg"
   },
   {
     "id": "veken-coffee-canister",
@@ -314,7 +320,8 @@
     "emoji": "🥫",
     "blurb": "Stainless steel canister with an airtight lid and a date tracker to keep beans and grounds fresh. Scoop included.",
     "asin": "B0CWH7JL3Y",
-    "pinName": "Airtight Coffee Canister"
+    "pinName": "Airtight Coffee Canister",
+    "image": "/photos/products/veken-coffee-canister.jpg"
   },
   {
     "id": "bodum-pour-over",
@@ -323,7 +330,8 @@
     "emoji": "🍵",
     "blurb": "Borosilicate glass with a reusable stainless steel filter, so there are no paper filters to buy. Smooth, rich pour-over coffee at home.",
     "asin": "B07KQVW6RR",
-    "pinName": "Pour Over Coffee Maker"
+    "pinName": "Pour Over Coffee Maker",
+    "image": "/photos/products/bodum-pour-over.jpg"
   },
   {
     "id": "coffee-bar-sign",
@@ -333,7 +341,8 @@
     "blurb": "A small 5×5\" wooden plaque with a stand. The finishing touch that makes a coffee corner feel cozy and intentional.",
     "asin": "B0GSVZTZLK",
     "badge": "Gift idea",
-    "pinName": "Coffee Bar Sign"
+    "pinName": "Coffee Bar Sign",
+    "image": "/photos/products/coffee-bar-sign.jpg"
   },
   {
     "id": "cuisinart-burr-grinder",
@@ -343,7 +352,8 @@
     "blurb": "18 grind settings from fine espresso to coarse French press, a 4–18 cup selector and automatic shutoff. Freshly ground beans make a big difference in flavor.",
     "asin": "B00018RRRK",
     "badge": "Editor's pick",
-    "pinName": "Burr Coffee Grinder"
+    "pinName": "Burr Coffee Grinder",
+    "image": "/photos/products/cuisinart-burr-grinder.jpg"
   },
   {
     "id": "mug-tree-holder",
@@ -371,7 +381,8 @@
     "emoji": "🥄",
     "asin": "B07T45JR55",
     "pinName": "Magnetic Measuring Spoons",
-    "blurb": "Dual-sided stainless steel spoons that fit into spice jars and snap together magnetically. A leveler is included and they are dishwasher safe."
+    "blurb": "Dual-sided stainless steel spoons that fit into spice jars and snap together magnetically. A leveler is included and they are dishwasher safe.",
+    "image": "/photos/products/magnetic-measuring-spoons.jpg"
   },
   {
     "id": "utensil-rest",
