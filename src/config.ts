@@ -10,7 +10,8 @@ export const SITE = {
   amazonTag: 'quekaey-20',                    // your Amazon Associates tracking ID
   amazonDomain: 'www.amazon.com',
   pinterestUrl: 'https://www.pinterest.com/thegadgetpantry1/',
-  pinterestVerify: 'e765a934e31eec37d763593113ac1d13',                        // the code from Pinterest "Claim website" (meta tag content="...")
+  pinterestVerify: 'e765a934e31eec37d763593113ac1d13',
+  googleVerify: 'Z5UGMzw4Ev0EQgIIR5hQm1Y840oe3KnYOzUdUPMPC0E',          // Google Search Console (meta tag content="...")                        // the code from Pinterest "Claim website" (meta tag content="...")
 };
 
 // `board` = the exact Pinterest board name pins of this category go to (bulk CSV).

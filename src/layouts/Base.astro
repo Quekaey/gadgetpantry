@@ -20,6 +20,7 @@ const year = new Date().getFullYear();
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="sitemap" href="/sitemap-index.xml" />
   {SITE.pinterestVerify && <meta name="p:domain_verify" content={SITE.pinterestVerify} />}
+  {SITE.googleVerify && <meta name="google-site-verification" content={SITE.googleVerify} />}
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content={SITE.name} />
   <meta property="og:title" content={title ?? SITE.name} />
