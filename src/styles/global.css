@@ -42,7 +42,7 @@ h2 { font-size: clamp(1.35rem, 3vw, 1.9rem); margin-top: 1.6em; }
 
 @media (max-width: 760px) {
   .nav-toggle { display: block; }
-  .site-header nav { position: absolute; top: 100%; left: -20px; right: -20px; flex-direction: column; gap: 0; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: 0 14px 24px rgba(43, 38, 32, .1); padding: 6px 20px 14px; opacity: 0; visibility: hidden; transform: translateY(-10px); transition: opacity .25s, transform .3s var(--ease), visibility .3s; }
+  .site-header nav { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: 0 14px 24px rgba(43, 38, 32, .1); padding: 6px 20px 14px; opacity: 0; visibility: hidden; transform: translateY(-10px); transition: opacity .25s, transform .3s var(--ease), visibility .3s; }
   .site-header.open nav { opacity: 1; visibility: visible; transform: none; }
   .site-header nav a { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 1.05rem; }
   .site-header nav a:last-child { border-bottom: 0; }
@@ -153,7 +153,7 @@ section { margin: 44px 0; }
 @media (max-width: 600px) {
   body { font-size: 16px; }
   .wrap { padding: 0 16px; }
-  .site-header nav { left: -16px; right: -16px; padding: 6px 16px 14px; }
+  .site-header nav { padding: 6px 16px 14px; }
   .logo { font-size: 1.2rem; }
   .hero { padding: 34px 0 22px; }
   .hero p { font-size: 1.02rem; }
