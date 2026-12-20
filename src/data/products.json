@@ -524,5 +524,111 @@
     "badge": "Door storage",
     "blurb": "Nine adjustable metal shelves that hang on the back of a door, for spices, jars, snacks and cans.",
     "image": "/photos/products/over-door-pantry-rack.jpg"
+  },
+  {
+    "id": "whisk-set",
+    "name": "3-Pack Stainless Steel Whisk Set (8, 10 and 12 in)",
+    "category": "bakeware",
+    "emoji": "🥄",
+    "asin": "B08SWBRTRK",
+    "pinName": "Stainless Steel Whisk Set",
+    "badge": "Set of 3",
+    "blurb": "Three sizes of stainless steel balloon whisks for eggs, batter, cream and sauces. Dishwasher safe.",
+    "image": "/photos/products/whisk-set.jpg"
+  },
+  {
+    "id": "french-rolling-pin",
+    "name": "18-Inch Wooden French Rolling Pin",
+    "category": "bakeware",
+    "emoji": "🥖",
+    "asin": "B01GZ70F6K",
+    "pinName": "Wooden French Rolling Pin",
+    "badge": "Baker's favorite",
+    "blurb": "A long handle-free wooden pin for pie crust, cookies, pizza and pasta dough.",
+    "image": "/photos/products/french-rolling-pin.jpg"
+  },
+  {
+    "id": "cookie-scoop-set",
+    "name": "Cookie Scoop Set (1, 2 and 3 Tbsp), Stainless Steel",
+    "category": "bakeware",
+    "emoji": "🍪",
+    "asin": "B07SR7M6Y9",
+    "pinName": "Cookie Scoop Set",
+    "badge": "Even cookies",
+    "blurb": "Three squeeze-release stainless steel scoops so every cookie is the same size. Also great for meatballs and melon.",
+    "image": "/photos/products/cookie-scoop-set.jpg"
+  },
+  {
+    "id": "silicone-baking-mats",
+    "name": "Silicone Baking Mats, 3 Pack (Half and Quarter Sheet)",
+    "category": "bakeware",
+    "emoji": "🧁",
+    "asin": "B0CFTP6JR4",
+    "pinName": "Silicone Baking Mats",
+    "badge": "Reusable",
+    "blurb": "Nonstick reusable mats for half and quarter sheet pans. Skip the parchment paper for cookies, bread and roasted vegetables."
+  },
+  {
+    "id": "cooling-racks",
+    "name": "Stainless Steel Cooling Racks, 2 Pack (10 x 15 in)",
+    "category": "bakeware",
+    "emoji": "🍪",
+    "asin": "B0D4LX9Z3Q",
+    "pinName": "Stainless Steel Cooling Racks",
+    "badge": "Set of 2",
+    "blurb": "Heavy-duty stainless wire racks for cooling cookies and roasting. Oven and dishwasher safe, and they fit a jelly roll pan.",
+    "image": "/photos/products/cooling-racks.jpg"
+  },
+  {
+    "id": "piping-bags-tips",
+    "name": "Piping Bags and Tips Cake Decorating Set",
+    "category": "bakeware",
+    "emoji": "🎂",
+    "asin": "B08VDMK4BK",
+    "pinName": "Piping Bags and Tips Set",
+    "badge": "Decorating kit",
+    "blurb": "Reusable piping bags, metal tips, couplers and scrapers for frosting cupcakes, cakes and cookies.",
+    "image": "/photos/products/piping-bags-tips.jpg"
+  },
+  {
+    "id": "heart-cake-pans",
+    "name": "10-Inch Heart Shaped Silicone Cake Pans, 2 Pack",
+    "category": "bakeware",
+    "emoji": "💝",
+    "asin": "B0D98143KJ",
+    "pinName": "Heart Shaped Cake Pans",
+    "badge": "Valentine's",
+    "blurb": "Two nonstick silicone heart pans for layer cakes on Valentine's Day, anniversaries and birthdays."
+  },
+  {
+    "id": "glass-mixing-bowls",
+    "name": "Pyrex Essentials 3-Piece Glass Mixing Bowl Set",
+    "category": "bakeware",
+    "emoji": "🥣",
+    "asin": "B00LGLHUA0",
+    "pinName": "Glass Mixing Bowl Set",
+    "badge": "Set of 3",
+    "blurb": "Three nesting clear glass bowls for mixing, prepping and storing. Oven, microwave, dishwasher and freezer safe.",
+    "image": "/photos/products/glass-mixing-bowls.jpg"
+  },
+  {
+    "id": "banneton-basket",
+    "name": "Round Bread Banneton Proofing Basket with Liner (9 in)",
+    "category": "bakeware",
+    "emoji": "🍞",
+    "asin": "B0BKLSPBVK",
+    "pinName": "Bread Proofing Basket",
+    "badge": "Sourdough",
+    "blurb": "A round rattan proofing basket with a linen liner for shaping sourdough and artisan loaves."
+  },
+  {
+    "id": "flour-sifter",
+    "name": "Stainless Steel Hand-Crank Flour Sifter, 5 Cup",
+    "category": "bakeware",
+    "emoji": "🌾",
+    "asin": "B0D3J9GVRJ",
+    "pinName": "Hand-Crank Flour Sifter",
+    "badge": "Lump-free",
+    "blurb": "A 5-cup stainless steel sifter with a hand crank for smooth flour, cocoa and powdered sugar."
   }
 ]
