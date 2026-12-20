@@ -15,8 +15,9 @@ const products = await getCollection('products', (p) => p.data.category === cat.
 ---
 <Base title={cat.name} description={cat.blurb}>
   <section class="hero">
+    <img class="cat-hero-img" src={cat.image} alt="" width="480" height="360" />
     <span class="eyebrow">Category</span>
-    <h1>{cat.emoji} {cat.name}</h1>
+    <h1>{cat.name}</h1>
     <p>{cat.blurb}</p>
   </section>
   {posts.length > 0 && (
