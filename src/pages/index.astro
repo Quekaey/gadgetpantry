@@ -25,7 +25,7 @@ const latest = posts.slice(0, 8);
     <h2>Shop by category</h2>
     <div class="cat-grid">
       {CATEGORIES.map((c) => (
-        <a class="cat" href={`/category/${c.slug}/`}><span aria-hidden="true">{c.emoji}</span><strong>{c.name}</strong></a>
+        <a class="cat" href={`/category/${c.slug}/`}><img src={c.image} alt="" width="480" height="360" loading="lazy" /><strong>{c.name}</strong></a>
       ))}
     </div>
   </section>

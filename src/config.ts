@@ -16,13 +16,13 @@ export const SITE = {
 
 // `board` = the exact Pinterest board name pins of this category go to (bulk CSV).
 export const CATEGORIES = [
-  { slug: 'small-appliances', board: 'Small Kitchen Appliances', name: 'Small Appliances', emoji: '🍳', blurb: 'Air fryers, blenders, coffee makers and countertop helpers.' },
-  { slug: 'gadgets', board: 'Kitchen Gadgets You Need', name: 'Kitchen Gadgets', emoji: '🔪', blurb: 'Small tools that make prep faster and more fun.' },
-  { slug: 'cookware', board: 'Cookware & Cast Iron', name: 'Cookware', emoji: '🥘', blurb: 'Pans, pots and skillets for everyday cooking.' },
-  { slug: 'bakeware', board: 'Baking Tools & Bakeware', name: 'Bakeware', emoji: '🧁', blurb: 'Everything for bread, cookies and cakes.' },
-  { slug: 'organization', board: 'Kitchen Organization Ideas', name: 'Kitchen Organization', emoji: '🗄️', blurb: 'Storage and organizers for a tidy kitchen.' },
-  { slug: 'coffee', board: 'Coffee Station Ideas', name: 'Coffee Station', emoji: '☕', blurb: 'Coffee bar essentials, from grinders and frothers to organizers and mugs.' },
-  { slug: 'gifts', board: 'Gifts for Home Cooks', name: 'Gifts for Cooks', emoji: '🎁', blurb: 'Gift ideas the home cook in your life will actually use.' },
+  { slug: 'small-appliances', image: '/photos/categories/small-appliances.jpg', board: 'Small Kitchen Appliances', name: 'Small Appliances', emoji: '🍳', blurb: 'Air fryers, blenders, coffee makers and countertop helpers.' },
+  { slug: 'gadgets', image: '/photos/categories/gadgets.jpg', board: 'Kitchen Gadgets You Need', name: 'Kitchen Gadgets', emoji: '🔪', blurb: 'Small tools that make prep faster and more fun.' },
+  { slug: 'cookware', image: '/photos/categories/cookware.jpg', board: 'Cookware & Cast Iron', name: 'Cookware', emoji: '🥘', blurb: 'Pans, pots and skillets for everyday cooking.' },
+  { slug: 'bakeware', image: '/photos/categories/bakeware.jpg', board: 'Baking Tools & Bakeware', name: 'Bakeware', emoji: '🧁', blurb: 'Everything for bread, cookies and cakes.' },
+  { slug: 'organization', image: '/photos/categories/organization.jpg', board: 'Kitchen Organization Ideas', name: 'Kitchen Organization', emoji: '🗄️', blurb: 'Storage and organizers for a tidy kitchen.' },
+  { slug: 'coffee', image: '/photos/categories/coffee.jpg', board: 'Coffee Station Ideas', name: 'Coffee Station', emoji: '☕', blurb: 'Coffee bar essentials, from grinders and frothers to organizers and mugs.' },
+  { slug: 'gifts', image: '/photos/categories/gifts.jpg', board: 'Gifts for Home Cooks', name: 'Gifts for Cooks', emoji: '🎁', blurb: 'Gift ideas the home cook in your life will actually use.' },
 ] as const;
 
 export type CategorySlug = (typeof CATEGORIES)[number]['slug'];
