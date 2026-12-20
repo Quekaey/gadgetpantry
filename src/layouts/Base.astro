@@ -8,6 +8,13 @@ const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} - ${SITE.tag
 const canonical = new URL(Astro.url.pathname, Astro.site ?? SITE.url).href;
 const ogImage = image ? new URL(image, Astro.site ?? SITE.url).href : undefined;
 const year = new Date().getFullYear();
+const navLinks = [
+  { href: '/posts/', label: 'Guides' },
+  { href: '/category/coffee/', label: 'Coffee Station' },
+  { href: '/category/gadgets/', label: 'Gadgets' },
+  { href: '/category/gifts/', label: 'Gifts' },
+  { href: '/about/', label: 'About' },
+];
 ---
 <!doctype html>
 <html lang="en">
@@ -28,17 +35,15 @@ const year = new Date().getFullYear();
   <meta property="og:url" content={canonical} />
   {ogImage && <meta property="og:image" content={ogImage} />}
   <meta name="twitter:card" content="summary_large_image" />
+  <script is:inline>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="logo" href="/">🍳 {SITE.name}</a>
-      <nav aria-label="Main">
-        <a href="/posts/">Guides</a>
-        <a href="/category/coffee/">Coffee Station</a>
-        <a href="/category/gadgets/">Gadgets</a>
-        <a href="/category/gifts/">Gifts</a>
-        <a href="/about/">About</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      <nav id="main-nav" aria-label="Main">
+        {navLinks.map((l) => <a href={l.href} aria-current={Astro.url.pathname.startsWith(l.href) ? 'page' : undefined}>{l.label}</a>)}
       </nav>
     </div>
   </header>
@@ -59,6 +64,45 @@ const year = new Date().getFullYear();
       <p class="muted">© {year} {SITE.name}. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
     </div>
   </footer>
+  <script is:inline>
+    (function () {
+      var header = document.querySelector('.site-header');
+      var toggle = document.querySelector('.nav-toggle');
+      // mobile menu
+      toggle.addEventListener('click', function () {
+        var open = header.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open);
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && header.classList.contains('open')) toggle.click();
+      });
+      // header shadow once the page scrolls
+      var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+      // reveal on scroll, staggered inside grids
+      var items = document.querySelectorAll('main section > h2, .section-head, .post-card, .cat, .product, .prose > *, .page > *, .disclosure.compact');
+      if (!('IntersectionObserver' in window)) return;
+      items.forEach(function (el) {
+        if (el.closest('.hero')) return;
+        var i = Array.prototype.indexOf.call(el.parentNode.children, el);
+        el.style.setProperty('--d', Math.min(i % 4, 3) * 0.08 + 's');
+        el.classList.add('reveal');
+      });
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          var el = entry.target;
+          el.classList.add('in');
+          io.unobserve(el);
+          // hand control back to the normal hover styles once the reveal is done
+          setTimeout(function () { el.classList.remove('reveal', 'in'); el.style.removeProperty('--d'); }, 1000);
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+    })();
+  </script>
   <!-- Pinterest "Save" button on image hover -->
   <script async defer data-pin-hover="true" data-pin-tall="true" data-pin-round="true" src="https://assets.pinterest.com/js/pinit.js" is:inline></script>
   <Analytics />
