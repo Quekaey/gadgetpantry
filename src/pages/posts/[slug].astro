@@ -34,7 +34,7 @@ const dateStr = post.data.date.toLocaleDateString('en-US', { year: 'numeric', mo
     <Disclosure compact />
     <div class="prose"><Content /></div>
     <div class="product-list">
-      {products.map((p, i) => <ProductCard product={p} rank={i + 1} />)}
+      {products.map((p, i) => <ProductCard product={p} rank={i + 1} why={post.data.why?.[p.id]} />)}
     </div>
     <p class="muted">Prices and availability change often. Check Amazon for the current price.</p>
   </article>

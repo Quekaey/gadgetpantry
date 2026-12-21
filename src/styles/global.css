@@ -104,6 +104,7 @@ h2 { font-size: clamp(1.35rem, 3vw, 1.9rem); margin-top: 1.6em; }
 .product h3 { font-size: 1.25rem; margin: 0 0 4px; }
 .product h3 a { color: var(--ink); text-decoration: none; }
 .product p { margin: 0 0 12px; color: var(--muted); }
+.product p.why { color: var(--ink); background: #fdf3ea; border-left: 3px solid var(--accent); padding: 8px 12px; border-radius: 0 8px 8px 0; font-size: .95rem; text-align: left; }
 
 /* ---------- hover effects (mouse/trackpad only, so phones don't get stuck states) ---------- */
 @media (hover: hover) {
