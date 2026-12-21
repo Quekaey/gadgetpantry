@@ -1,4 +1,4 @@
-# Posting plan: 105 pins, 5 a day, starting 2026-12-22
+# Posting plan: 115 pins, 5 a day, starting 2026-12-22
 
 Images are in the `site/public/` folder. For each pin: upload the image, paste the title, description and link, and choose the board.
 
@@ -673,3 +673,67 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Title: Hand-Crank Flour Sifter
 - Description: A 5-cup stainless steel sifter with a hand crank for smooth flour, cocoa and powdered sugar. #bakingtools #baking #bakingessentials #affiliate #ad
 - Link: https://www.amazon.com/dp/B0D3J9GVRJ?tag=quekaey-20
+
+## Day 22 (2027-01-12)
+
+**08:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/christmas-cookie-cutters.png`
+- Title: Christmas Cookie Cutter Set
+- Description: 18 stainless steel cutters in 6 holiday shapes: gingerbread man, snowflake, tree, heart, star and angel, each in 3 sizes. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/dp/B0B48NSKBP?tag=quekaey-20
+
+**11:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/heart-chocolate-molds.png`
+- Title: Heart Silicone Molds
+- Description: Two food-grade silicone molds with 8 small hearts each, for chocolates, candy, mousse, jelly and cake pops. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/dp/B0GVRTTBR6?tag=quekaey-20
+
+**15:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/offset-icing-spatulas.png`
+- Title: Offset Icing Spatula Set
+- Description: Two stainless steel angled spatulas with black handles for smooth frosting on cakes, cupcakes and brownies. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/dp/B078XGJ6J7?tag=quekaey-20
+
+**18:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/cake-turntable.png`
+- Title: Cake Decorating Turntable
+- Description: A 12-inch aluminum turntable that spins smoothly on a non-slip base, so you can frost and decorate cakes evenly. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/dp/B07Z7XMQP4?tag=quekaey-20
+
+**21:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/tulip-cupcake-liners.png`
+- Title: Tulip Cupcake Liners
+- Description: Unbleached parchment tulip wraps for bakery-style muffins and cupcakes. Greaseproof and heat-resistant. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/dp/B0BNSYKZSN?tag=quekaey-20
+
+## Day 23 (2027-01-13)
+
+**08:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/glass-cake-stand-dome.png`
+- Title: Glass Cake Stand with Dome
+- Description: A clear glass cake stand with a dome that converts into a punch bowl, chip and dip server and more. Dishwasher safe. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/dp/B07YRG8C51?tag=quekaey-20
+
+**11:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/round-cake-pans.png`
+- Title: 8 Inch Round Cake Pans
+- Description: Three nonstick carbon steel round pans with handles, plus 100 parchment rounds for easy layer cakes. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/dp/B0DTHZKGF7?tag=quekaey-20
+
+**15:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/red-silicone-spatulas.png`
+- Title: Red Silicone Spatula Set
+- Description: Seamless silicone spatulas, heat resistant to 600°F, for mixing, scraping and folding. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/dp/B07QRVP42K?tag=quekaey-20
+
+**18:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/wilton-muffin-pan.png`
+- Title: 12-Cup Muffin Pan
+- Description: A nonstick steel muffin pan for 12 muffins or cupcakes, with extended handles and a warp-resistant build. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/dp/B001K26ZPG?tag=quekaey-20
+
+**21:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/nonstick-loaf-pans.png`
+- Title: Nonstick Loaf Pans
+- Description: Two heavy-duty steel loaf pans with a nonstick coating for bread, banana bread, meatloaf and more. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/dp/B0B9J1NLLW?tag=quekaey-20

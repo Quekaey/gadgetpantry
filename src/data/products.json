@@ -630,5 +630,110 @@
     "pinName": "Hand-Crank Flour Sifter",
     "badge": "Lump-free",
     "blurb": "A 5-cup stainless steel sifter with a hand crank for smooth flour, cocoa and powdered sugar."
+  },
+  {
+    "id": "christmas-cookie-cutters",
+    "name": "Christmas Cookie Cutter Set (18 Pieces)",
+    "category": "bakeware",
+    "emoji": "🍪",
+    "asin": "B0B48NSKBP",
+    "pinName": "Christmas Cookie Cutter Set",
+    "badge": "Holiday baking",
+    "blurb": "18 stainless steel cutters in 6 holiday shapes: gingerbread man, snowflake, tree, heart, star and angel, each in 3 sizes.",
+    "image": "/photos/products/christmas-cookie-cutters.jpg"
+  },
+  {
+    "id": "heart-chocolate-molds",
+    "name": "Heart Silicone Chocolate Molds (2-Pack, 8 Cavity)",
+    "category": "bakeware",
+    "emoji": "💗",
+    "asin": "B0GVRTTBR6",
+    "pinName": "Heart Silicone Molds",
+    "badge": "Valentine's",
+    "blurb": "Two food-grade silicone molds with 8 small hearts each, for chocolates, candy, mousse, jelly and cake pops."
+  },
+  {
+    "id": "offset-icing-spatulas",
+    "name": "Angled Offset Icing Spatula Set (6 and 8 in)",
+    "category": "bakeware",
+    "emoji": "🎂",
+    "asin": "B078XGJ6J7",
+    "pinName": "Offset Icing Spatula Set",
+    "badge": "Set of 2",
+    "blurb": "Two stainless steel angled spatulas with black handles for smooth frosting on cakes, cupcakes and brownies.",
+    "image": "/photos/products/offset-icing-spatulas.jpg"
+  },
+  {
+    "id": "cake-turntable",
+    "name": "Kootek 12 in Aluminum Cake Decorating Turntable",
+    "category": "bakeware",
+    "emoji": "🎂",
+    "asin": "B07Z7XMQP4",
+    "pinName": "Cake Decorating Turntable",
+    "badge": "Heavy-duty",
+    "blurb": "A 12-inch aluminum turntable that spins smoothly on a non-slip base, so you can frost and decorate cakes evenly.",
+    "image": "/photos/products/cake-turntable.jpg"
+  },
+  {
+    "id": "tulip-cupcake-liners",
+    "name": "Bake Choice Tulip Cupcake Liners (200 Pieces)",
+    "category": "bakeware",
+    "emoji": "🧁",
+    "asin": "B0BNSYKZSN",
+    "pinName": "Tulip Cupcake Liners",
+    "badge": "200 pack",
+    "blurb": "Unbleached parchment tulip wraps for bakery-style muffins and cupcakes. Greaseproof and heat-resistant."
+  },
+  {
+    "id": "glass-cake-stand-dome",
+    "name": "Glass Cake Stand with Dome (6-in-1)",
+    "category": "bakeware",
+    "emoji": "🍰",
+    "asin": "B07YRG8C51",
+    "pinName": "Glass Cake Stand with Dome",
+    "badge": "6-in-1",
+    "blurb": "A clear glass cake stand with a dome that converts into a punch bowl, chip and dip server and more. Dishwasher safe."
+  },
+  {
+    "id": "round-cake-pans",
+    "name": "8 in Round Nonstick Cake Pans (Set of 3) with Parchment",
+    "category": "bakeware",
+    "emoji": "🍰",
+    "asin": "B0DTHZKGF7",
+    "pinName": "8 Inch Round Cake Pans",
+    "badge": "Set of 3",
+    "blurb": "Three nonstick carbon steel round pans with handles, plus 100 parchment rounds for easy layer cakes."
+  },
+  {
+    "id": "red-silicone-spatulas",
+    "name": "U-Taste Silicone Spatula Set (Red)",
+    "category": "bakeware",
+    "emoji": "🥄",
+    "asin": "B07QRVP42K",
+    "pinName": "Red Silicone Spatula Set",
+    "badge": "Heat-resistant",
+    "blurb": "Seamless silicone spatulas, heat resistant to 600°F, for mixing, scraping and folding."
+  },
+  {
+    "id": "wilton-muffin-pan",
+    "name": "Wilton Gold Non-Stick 12-Cup Muffin Pan",
+    "category": "bakeware",
+    "emoji": "🧁",
+    "asin": "B001K26ZPG",
+    "pinName": "12-Cup Muffin Pan",
+    "badge": "Made without PFAS",
+    "blurb": "A nonstick steel muffin pan for 12 muffins or cupcakes, with extended handles and a warp-resistant build.",
+    "image": "/photos/products/wilton-muffin-pan.jpg"
+  },
+  {
+    "id": "nonstick-loaf-pans",
+    "name": "GoodCook Nonstick Loaf Pans 8 x 4 in (Set of 2)",
+    "category": "bakeware",
+    "emoji": "🍞",
+    "asin": "B0B9J1NLLW",
+    "pinName": "Nonstick Loaf Pans",
+    "badge": "Set of 2",
+    "blurb": "Two heavy-duty steel loaf pans with a nonstick coating for bread, banana bread, meatloaf and more.",
+    "image": "/photos/products/nonstick-loaf-pans.jpg"
   }
 ]
