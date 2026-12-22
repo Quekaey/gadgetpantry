@@ -32,6 +32,12 @@ const dateStr = post.data.date.toLocaleDateString('en-US', { year: 'numeric', mo
       )}
     </header>
     <Disclosure compact />
+    <nav class="picks" aria-label="Jump to the picks">
+      <p class="picks-title">Jump to the picks</p>
+      <ol>
+        {products.map((p) => <li><a href={`#${p.id}`}>{p.data.pinName ?? p.data.name}</a></li>)}
+      </ol>
+    </nav>
     <div class="prose"><Content /></div>
     <div class="product-list">
       {products.map((p, i) => <ProductCard product={p} rank={i + 1} why={post.data.why?.[p.id]} />)}
