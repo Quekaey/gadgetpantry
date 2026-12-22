@@ -30,9 +30,6 @@ const dateStr = post.data.date.toLocaleDateString('en-US', { year: 'numeric', mo
       <p class="article-meta">Updated {dateStr}</p>
       <img class="article-pin" src={pin} alt={post.data.title} width="1000" height="1500" data-pin-description={post.data.description} />
       <a class="btn btn-save" href={saveUrl} target="_blank" rel="noopener">Save to Pinterest</a>
-      {post.data.photoCredit && (
-        <p class="muted photo-credit">Photo: <a href={post.data.photoCreditUrl} target="_blank" rel="noopener">{post.data.photoCredit}</a> on {post.data.photoCreditUrl?.includes('pexels.com') ? 'Pexels' : 'Unsplash'}</p>
-      )}
     </header>
     <Disclosure compact />
     <nav class="picks" aria-label="Jump to the picks">
@@ -46,6 +43,9 @@ const dateStr = post.data.date.toLocaleDateString('en-US', { year: 'numeric', mo
       {products.map((p, i) => <ProductCard product={p} rank={i + 1} why={post.data.why?.[p.id]} label={post.data.labels?.[p.id]} />)}
     </div>
     <p class="muted">Prices and availability change often. Check Amazon for the current price.</p>
+    {post.data.photoCredit && (
+      <p class="muted photo-credit">Cover photo: <a href={post.data.photoCreditUrl} target="_blank" rel="noopener">{post.data.photoCredit}</a> on {post.data.photoCreditUrl?.includes('pexels.com') ? 'Pexels' : 'Unsplash'}</p>
+    )}
     {post.data.faq && post.data.faq.length > 0 && (
       <section class="faq">
         <h2>Frequently asked questions</h2>

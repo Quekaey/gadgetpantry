@@ -130,7 +130,7 @@ section { margin: 44px 0; }
 .site-footer .muted { color: #a99f92; }
 .footer-cats { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-bottom: 14px; }
 .page { max-width: 720px; margin: 0 auto; padding: 36px 0; }
-.photo-credit { margin: -12px 0 18px; font-size: .75rem; }
+.photo-credit { margin: -6px 0 0; font-size: .75rem; }
 .product { scroll-margin-top: 80px; }
 
 /* ---------- scroll reveal (only when JS runs, so content never stays hidden) ---------- */
@@ -194,7 +194,7 @@ html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* ---------- save to pinterest ---------- */
-.btn.btn-save { display: table; margin: 12px auto 0; background: #e60023; border-color: #e60023; }
+.btn.btn-save { display: table; margin: 12px auto 6px; background: #e60023; border-color: #e60023; }
 .btn.btn-save::before { content: "📌 "; }
 @media (hover: hover) { .btn.btn-save:hover { background: #ad081b; border-color: #ad081b; } }
 
