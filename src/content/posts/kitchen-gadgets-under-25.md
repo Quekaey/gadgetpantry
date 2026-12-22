@@ -20,6 +20,17 @@ products:
   - utensil-rest
   - garlic-press
   - digital-scale
+why:
+  vegetable-chopper: "It turns the most annoying prep job, dicing onions, into one press, and it's a huge time-saver for meal prep."
+  herb-scissors: "Five blades chop herbs in seconds right over the pan, with no board to wash."
+  instant-read-thermometer: "It takes the guesswork out of meat, so no more cutting into chicken to check it."
+  oil-sprayer: "A fine mist coats a pan or air fryer basket with much less oil than pouring."
+  silicone-stretch-lids: "They replace plastic wrap and fit bowls, cans and jars of different shapes, and they're reusable."
+  clip-strainer: "It clips straight onto the pot, so there's no heavy colander to pull out and wash."
+  magnetic-measuring-spoons: "The narrow ends fit into spice jars, and the magnets keep the set together in the drawer."
+  utensil-rest: "It keeps your stovetop clean while cooking and holds the lid too."
+  garlic-press: "No more sticky fingers from mincing garlic, and it comes with a peeler and cleaning brush."
+  digital-scale: "Weighing ingredients is the easiest way to get the same result every time you bake."
 ---
 
 Lots of "must-have" gadgets end up in a drawer and never get used. These are the opposite: cheap, small and useful **every week**. Each one fixes an everyday annoyance, like sticky garlic fingers, overcooked chicken or a cupboard full of plastic wrap.

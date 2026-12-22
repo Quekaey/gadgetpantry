@@ -19,6 +19,16 @@ products:
   - expandable-silverware-tray
   - pot-pan-organizer
   - under-sink-pull-out
+why:
+  clear-storage-bins: "Clear bins let you see what's inside without digging, and the handles let you pull a whole group out at once."
+  lazy-susan-2-tier: "Deep cabinets are where things get lost. One spin brings the back row to the front."
+  tiered-spice-shelf: "Raising the back rows means you can read every label at once instead of lifting jars to look behind them."
+  can-organizer-rack: "Cans sit in neat rows by type, so you can see at a glance when you're running low."
+  pantry-labels: "Labels are the cheapest way to get the polished pantry look, and they keep everyone putting things back in the right place."
+  over-door-pantry-rack: "It turns the back of a door into storage, which frees up a whole shelf inside the pantry."
+  expandable-silverware-tray: "It expands to fit your drawer, so there are no gaps where things slide around."
+  pot-pan-organizer: "Each pan gets its own shelf, so you can grab one without unstacking the whole pile."
+  under-sink-pull-out: "The L shape works around the pipes, so you can actually use the space under the sink."
 ---
 
 An organized kitchen isn't about having more space. It's about using the space you already have. The right organizers turn a deep cabinet, a crowded pantry shelf or the back of a door into storage you can actually reach.

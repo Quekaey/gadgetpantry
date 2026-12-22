@@ -20,6 +20,17 @@ products:
   - glass-coffee-mugs
   - mug-tree-holder
   - coffee-bar-sign
+why:
+  coffee-condiment-organizer: "It's the piece that makes a coffee bar look tidy instead of cluttered. Everything you add to your cup has its own spot."
+  cuisinart-burr-grinder: "Grinding right before brewing is the biggest flavor upgrade you can make, and a burr grinder gives a much more even grind than a blade grinder."
+  zulay-milk-frother: "It's the cheapest way to make café-style lattes at home. It's small, quick, and there's no big machine to clean."
+  bodum-pour-over: "The reusable steel filter means no paper filters to keep buying, and pour-over gives a smooth, clean cup."
+  veken-coffee-canister: "Air and light make beans go stale. An airtight canister keeps them fresh longer, and the date tracker reminds you when you opened the bag."
+  coffee-syrup-pumps: "You get the same amount of syrup every time, like a coffee shop, and no sticky bottles to pour."
+  coffee-pod-drawer: "It uses the space under your coffee maker, which is usually wasted, and frees up a cabinet shelf."
+  glass-coffee-mugs: "Clear glass shows off every layer of a latte or iced coffee, so your coffee looks café-made."
+  mug-tree-holder: "Your mugs become part of the decor instead of hiding in a cabinet, and it takes up very little counter space."
+  coffee-bar-sign: "A small finishing touch that makes a coffee corner feel cozy and intentional."
 ---
 
 A home coffee station turns your morning cup into a small ritual, and it saves money compared with café drinks. You don't need a lot of space: a corner of the counter or one shelf is enough.

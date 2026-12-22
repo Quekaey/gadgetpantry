@@ -20,7 +20,7 @@ const related = all.filter((p: any) => p.id !== post.id).slice(0, 4);
 const pin = `/pins/${post.id}.png`;
 const dateStr = post.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
-<Base title={post.data.title} description={post.data.description} image={pin}>
+<Base title={post.data.title} description={post.data.description} image={pin} article={{ published: post.data.date, section: cat.name }}>
   <article class="article">
     <header class="article-head">
       <a class="eyebrow" href={`/category/${cat.slug}/`}>{cat.name}</a>

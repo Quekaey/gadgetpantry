@@ -16,6 +16,13 @@ products:
   - french-rolling-pin
   - cooling-racks
   - piping-bags-tips
+why:
+  whisk-set: "Three sizes cover everything, from one egg to a big bowl of batter, and stainless steel lasts for years."
+  glass-mixing-bowls: "Clear glass lets you see if your batter is fully mixed, and they go from oven to fridge to dishwasher."
+  cookie-scoop-set: "Same-size cookies bake evenly, so you don't end up with some burnt and some raw on one tray."
+  french-rolling-pin: "Without handles you can feel the dough as you roll, which makes it easier to roll it evenly."
+  cooling-racks: "Air under the cookies stops soggy bottoms, and stainless steel can go in the oven too."
+  piping-bags-tips: "One set lets you make bakery-style swirls, writing and borders, and the bags are reusable."
 ---
 
 You don't need a cupboard full of gadgets to bake well. A handful of simple, well-made tools does most of the work, and each one fixes a common baking problem: lumpy batter, uneven cookies, soggy bottoms or messy frosting.
