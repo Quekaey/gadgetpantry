@@ -192,3 +192,8 @@ section { margin: 44px 0; }
 @media (max-width: 600px) { .picks ol { columns: 1; } }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ---------- save to pinterest ---------- */
+.btn.btn-save { display: table; margin: 12px auto 0; background: #e60023; border-color: #e60023; }
+.btn.btn-save::before { content: "📌 "; }
+@media (hover: hover) { .btn.btn-save:hover { background: #ad081b; border-color: #ad081b; } }

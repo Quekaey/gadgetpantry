@@ -18,6 +18,8 @@ if (missing.length) throw new Error(`Post "${post.id}" lists unknown product ids
 const cat = CATEGORIES.find((c) => c.slug === post.data.category)!;
 const related = all.filter((p: any) => p.id !== post.id).slice(0, 4);
 const pin = `/pins/${post.id}.png`;
+const siteUrl = Astro.site ?? 'https://gadgetpantry.vercel.app';
+const saveUrl = `https://www.pinterest.com/pin/create/link/?url=${encodeURIComponent(new URL(`/posts/${post.id}/`, siteUrl).href)}&media=${encodeURIComponent(new URL(pin, siteUrl).href)}&description=${encodeURIComponent(post.data.title)}`;
 const dateStr = post.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
 <Base title={post.data.title} description={post.data.description} image={pin} article={{ published: post.data.date, section: cat.name }}>
@@ -27,6 +29,7 @@ const dateStr = post.data.date.toLocaleDateString('en-US', { year: 'numeric', mo
       <h1>{post.data.title}</h1>
       <p class="article-meta">Updated {dateStr}</p>
       <img class="article-pin" src={pin} alt={post.data.title} width="1000" height="1500" data-pin-description={post.data.description} />
+      <a class="btn btn-save" href={saveUrl} target="_blank" rel="noopener">Save to Pinterest</a>
       {post.data.photoCredit && (
         <p class="muted photo-credit">Photo: <a href={post.data.photoCreditUrl} target="_blank" rel="noopener">{post.data.photoCredit}</a> on {post.data.photoCreditUrl?.includes('pexels.com') ? 'Pexels' : 'Unsplash'}</p>
       )}

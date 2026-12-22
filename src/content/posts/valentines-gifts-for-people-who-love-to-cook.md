@@ -1,0 +1,44 @@
+---
+title: "10 Valentine's Gifts for People Who Love to Cook, Bake or Make Coffee"
+description: "Thoughtful Valentine's Day gift ideas for the cook, baker or coffee lover in your life: a milk frother, glass mugs, a pasta maker, a Dutch oven, a cake turntable and more."
+category: gifts
+date: 2026-12-22
+pinTitle: "Valentine's Gifts for Cooks & Bakers"
+featured: true
+board: "Gifts for Home Cooks"
+photo: /photos/valentines-gifts-for-people-who-love-to-cook.jpg
+products:
+  - zulay-milk-frother
+  - glass-coffee-mugs
+  - bodum-pour-over
+  - pasta-maker
+  - dutch-oven
+  - cast-iron-skillet
+  - apron
+  - piping-bags-tips
+  - cake-turntable
+  - cookie-scoop-set
+why:
+  zulay-milk-frother: "A small gift that changes their morning: café-style lattes at home, every day. Pair it with a bag of their favorite coffee."
+  glass-coffee-mugs: "A set of four means coffee for two, twice. Clear glass makes every latte look special."
+  bodum-pour-over: "For the coffee lover who enjoys a slow morning. It looks beautiful on the counter, and there are no paper filters to buy."
+  pasta-maker: "It's a gift and a date night in one: make fresh pasta together for Valentine's dinner."
+  dutch-oven: "A piece they'll use for years, for soups, stews, braises and bread, and pretty enough to serve from."
+  cast-iron-skillet: "It lasts for decades and only gets better with use. Perfect for a Valentine's steak dinner at home."
+  apron: "Personal, practical and good-looking. An easy add-on to any cooking gift."
+  piping-bags-tips: "For the baker who loves to decorate: bakery-style frosting for Valentine's cupcakes and cookies."
+  cake-turntable: "The tool bakers wish they'd bought sooner. It makes smooth, professional-looking frosting so much easier."
+  cookie-scoop-set: "Perfectly round, same-size cookies every time. Fill a jar with homemade cookies, and the gift is complete."
+---
+
+The best Valentine's gifts are the ones people actually use. If someone you love spends their happiest moments in the kitchen, a gift for their favorite hobby says "I pay attention" more than another box of chocolates.
+
+Here are 10 ideas, grouped by the kind of person you're shopping for:
+
+- **The coffee lover:** a milk frother, glass mugs and a pour-over coffee maker.
+- **The cook:** a pasta maker for a date night in, a Dutch oven, a cast iron skillet and an apron.
+- **The baker:** a piping kit, a cake turntable and a cookie scoop set.
+
+**Tip:** order by **early February**, so your gift arrives in time for February 14. For an extra-thoughtful touch, pair it with an activity: make pasta together, bake heart-shaped cookies, or brew their first latte for them.
+
+Here are the gifts:
