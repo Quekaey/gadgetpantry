@@ -35,6 +35,8 @@ const posts = defineCollection({
     photoCreditUrl: z.string().optional(),
     featured: z.boolean().default(false),
     why: z.record(z.string(), z.string()).optional(), // product id -> "Why it's worth it" note for this guide
+    labels: z.record(z.string(), z.string()).optional(), // product id -> label, e.g. "Best overall"
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
   }),
 });
 

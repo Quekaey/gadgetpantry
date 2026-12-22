@@ -29,6 +29,16 @@ why:
   expandable-silverware-tray: "It expands to fit your drawer, so there are no gaps where things slide around."
   pot-pan-organizer: "Each pan gets its own shelf, so you can grab one without unstacking the whole pile."
   under-sink-pull-out: "The L shape works around the pipes, so you can actually use the space under the sink."
+labels:
+  clear-storage-bins: "Best overall"
+  pantry-labels: "Biggest visual upgrade"
+faq:
+  - q: "Where should I start organizing my kitchen?"
+    a: "Start with the area that bothers you most, usually the pantry or the cabinet you use every day. Work one shelf or drawer at a time: empty it, toss what's expired, group what's left, then add organizers."
+  - q: "How do I organize deep cabinets?"
+    a: "Use things that bring the back of the cabinet to you: a lazy Susan for corners, pull-out organizers under the sink, and bins with handles you can slide out like drawers."
+  - q: "Are clear containers worth it?"
+    a: "For most people, yes. You can see what you have and what's running low, so you buy fewer duplicates and waste less food, and matching containers make shelves look tidy."
 ---
 
 An organized kitchen isn't about having more space. It's about using the space you already have. The right organizers turn a deep cabinet, a crowded pantry shelf or the back of a door into storage you can actually reach.

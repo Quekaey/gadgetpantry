@@ -21,6 +21,16 @@ why:
   tiered-spice-shelf: "Raising the back rows means you can read every spice label at once instead of lifting jars to look behind them."
   can-organizer-rack: "Cans stack into neat rows by type, so you can see at a glance when you're running low."
   over-door-pantry-rack: "It turns the back of the door into storage, which frees up a whole shelf inside the pantry."
+labels:
+  clear-storage-bins: "Best overall"
+  pantry-labels: "Biggest visual upgrade"
+faq:
+  - q: "How long does it take to organize a pantry?"
+    a: "A small pantry usually takes a few hours. A bigger one fits into a weekend if you work one shelf at a time."
+  - q: "Should I decant everything into containers?"
+    a: "Not everything. Decant the everyday dry goods you buy again and again, like flour, sugar, rice, pasta and cereal. If something has cooking instructions, cut them out and tape them to the container."
+  - q: "How do I keep my pantry organized?"
+    a: "Give everything a labeled home, put new items behind older ones, and do a quick 10-minute reset once a month."
 ---
 
 A pantry doesn't need to be big to work well. It needs a system. You can do this in one weekend, one shelf at a time, and you don't need to buy everything at once.

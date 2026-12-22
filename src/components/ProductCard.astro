@@ -1,7 +1,7 @@
 ---
 import { amazonUrl } from '../config';
-interface Props { product: { id: string; data: any }; rank?: number; why?: string }
-const { product, rank, why } = Astro.props;
+interface Props { product: { id: string; data: any }; rank?: number; why?: string; label?: string }
+const { product, rank, why, label } = Astro.props;
 const p = product.data;
 const href = amazonUrl(p);
 ---
@@ -13,6 +13,7 @@ const href = amazonUrl(p);
     {rank && <span class="product-rank">{rank}</span>}
   </a>
   <div class="product-body">
+    {label && <span class="badge badge-label">★ {label}</span>}
     {p.badge && <span class="badge">{p.badge}</span>}
     <h3><a href={href} target="_blank" rel="sponsored nofollow noopener">{p.name}</a></h3>
     <p>{p.blurb}</p>

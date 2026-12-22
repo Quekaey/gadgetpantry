@@ -43,9 +43,15 @@ const dateStr = post.data.date.toLocaleDateString('en-US', { year: 'numeric', mo
     </nav>
     <div class="prose"><Content /></div>
     <div class="product-list">
-      {products.map((p, i) => <ProductCard product={p} rank={i + 1} why={post.data.why?.[p.id]} />)}
+      {products.map((p, i) => <ProductCard product={p} rank={i + 1} why={post.data.why?.[p.id]} label={post.data.labels?.[p.id]} />)}
     </div>
     <p class="muted">Prices and availability change often. Check Amazon for the current price.</p>
+    {post.data.faq && post.data.faq.length > 0 && (
+      <section class="faq">
+        <h2>Frequently asked questions</h2>
+        {post.data.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+      </section>
+    )}
   </article>
   {related.length > 0 && (
     <section>

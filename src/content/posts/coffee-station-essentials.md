@@ -31,6 +31,16 @@ why:
   glass-coffee-mugs: "Clear glass shows off every layer of a latte or iced coffee, so your coffee looks café-made."
   mug-tree-holder: "Your mugs become part of the decor instead of hiding in a cabinet, and it takes up very little counter space."
   coffee-bar-sign: "A small finishing touch that makes a coffee corner feel cozy and intentional."
+labels:
+  zulay-milk-frother: "Best overall"
+  coffee-condiment-organizer: "Best for organizing"
+faq:
+  - q: "What do I need for a home coffee station?"
+    a: "Start with your coffee maker and a few basics: an airtight container for beans or grounds, mugs, and an organizer for pods, sugar and stirrers. Extras like a milk frother, syrup pumps and a mug tree make it feel like a café."
+  - q: "How do I keep coffee beans fresh?"
+    a: "Keep them in an airtight, opaque container in a cool, dark spot, away from the stove and sunlight. Skip the fridge, because moisture and smells get in. Beans taste best within a few weeks of roasting."
+  - q: "How much space does a coffee station need?"
+    a: "Not much. A corner of the counter or one shelf is enough. Use vertical storage, like a mug tree or a two-tier organizer, to fit more into a small space."
 ---
 
 A home coffee station turns your morning cup into a small ritual, and it saves money compared with café drinks. You don't need a lot of space: a corner of the counter or one shelf is enough.

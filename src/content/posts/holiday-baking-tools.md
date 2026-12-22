@@ -19,6 +19,16 @@ why:
   offset-icing-spatulas: "The angled blade keeps your knuckles out of the frosting, so you can spread it flat and even on cakes, brownies and sheet cakes."
   wilton-muffin-pan: "Twelve cups at once means one batch of muffins or cupcakes for the whole family, and the nonstick coating makes them pop out cleanly."
   nonstick-loaf-pans: "Two pans mean two loaves at once: one to keep and one to gift. Banana bread, pound cake and quick breads slide right out."
+labels:
+  christmas-cookie-cutters: "Best overall"
+  cake-turntable: "Best for cake decorators"
+faq:
+  - q: "How do I stop cut-out cookies from spreading?"
+    a: "Chill the dough before rolling, and chill the cut shapes again for 10 to 15 minutes before baking. Also make sure your butter isn't too soft."
+  - q: "How far ahead can I bake holiday cookies?"
+    a: "Most baked cookies keep about a week in an airtight container. You can also freeze unbaked cookie dough for up to about 3 months and bake it fresh."
+  - q: "Do I need a cake turntable?"
+    a: "It's not essential, but it makes smooth frosting much easier, because you hold the spatula still and spin the cake."
 ---
 
 Holiday baking is more fun when your tools do some of the work. These 5 tools cover the bakes people make most this time of year: **cut-out cookies, frosted cakes, muffins and quick breads**.

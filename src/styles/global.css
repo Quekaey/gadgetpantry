@@ -197,3 +197,14 @@ html { scroll-behavior: smooth; }
 .btn.btn-save { display: table; margin: 12px auto 0; background: #e60023; border-color: #e60023; }
 .btn.btn-save::before { content: "📌 "; }
 @media (hover: hover) { .btn.btn-save:hover { background: #ad081b; border-color: #ad081b; } }
+
+/* ---------- labels + faq ---------- */
+.badge.badge-label { background: var(--accent); color: #fff; margin-right: 6px; }
+.faq { margin: 34px 0 10px; }
+.faq h2 { margin-bottom: 12px; }
+.faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin: 10px 0; padding: 0 16px; }
+.faq summary { cursor: pointer; padding: 14px 0; font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--accent); font-size: 1.3rem; line-height: 1; }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { margin: 0 0 14px; color: var(--muted); }

@@ -23,6 +23,16 @@ why:
   french-rolling-pin: "Without handles you can feel the dough as you roll, which makes it easier to roll it evenly."
   cooling-racks: "Air under the cookies stops soggy bottoms, and stainless steel can go in the oven too."
   piping-bags-tips: "One set lets you make bakery-style swirls, writing and borders, and the bags are reusable."
+labels:
+  glass-mixing-bowls: "Best overall"
+  cookie-scoop-set: "Best for cookies"
+faq:
+  - q: "What baking tools does a beginner need?"
+    a: "The basics are mixing bowls, a whisk, measuring cups and spoons, a spatula, a baking sheet and a cooling rack. Add a cookie scoop, a rolling pin and a piping kit as you bake more."
+  - q: "Glass or metal mixing bowls?"
+    a: "Glass is see-through, microwave safe and doesn't react with acidic ingredients. Metal is lighter and won't break if dropped. Many bakers keep a set of each."
+  - q: "Why use a cooling rack?"
+    a: "Air flows under the bake, so steam escapes instead of making the bottom soggy. Cookies stay crisp, and cakes cool faster and more evenly."
 ---
 
 You don't need a cupboard full of gadgets to bake well. A handful of simple, well-made tools does most of the work, and each one fixes a common baking problem: lumpy batter, uneven cookies, soggy bottoms or messy frosting.

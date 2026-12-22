@@ -23,6 +23,16 @@ why:
   zulay-milk-frother: "This is the easiest way to get café-style foam at home. It's small, quick, and there's no big machine to clean."
   coffee-syrup-pumps: "Pumps give you the same amount of syrup every time, just like at a coffee shop, and there are no sticky bottles to pour."
   glass-coffee-mugs: "Clear glass shows off every layer of a latte. Half the fun of café coffee is how it looks."
+labels:
+  zulay-milk-frother: "Best overall"
+  cuisinart-burr-grinder: "Biggest flavor upgrade"
+faq:
+  - q: "What grind size should I use?"
+    a: "Fine for espresso, medium for drip and pour-over, and coarse for French press. If your coffee tastes bitter, try a coarser grind; if it tastes sour or weak, try a finer one."
+  - q: "What's the best milk for frothing?"
+    a: "Whole milk makes the creamiest, most stable foam. For plant milk, barista versions of oat milk froth best."
+  - q: "What's a good coffee-to-water ratio?"
+    a: "Start with 2 tablespoons of ground coffee for every 6 oz of water, then adjust to taste."
 ---
 
 The difference between coffee-shop coffee and coffee at home is rarely the price of the machine. It comes down to a few habits. Get these 6 steps right, and your morning cup will taste like it came from your favorite café.

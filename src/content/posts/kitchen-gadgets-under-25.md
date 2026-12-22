@@ -31,6 +31,16 @@ why:
   utensil-rest: "It keeps your stovetop clean while cooking and holds the lid too."
   garlic-press: "No more sticky fingers from mincing garlic, and it comes with a peeler and cleaning brush."
   digital-scale: "Weighing ingredients is the easiest way to get the same result every time you bake."
+labels:
+  vegetable-chopper: "Best overall"
+  instant-read-thermometer: "Best gift"
+faq:
+  - q: "Are these gadgets really under $25?"
+    a: "They were around that price when we picked them, but Amazon prices change often. Check the current price on Amazon before you buy."
+  - q: "Which kitchen gadget is the most useful?"
+    a: "An instant-read thermometer is one of the most useful, because it takes the guesswork out of cooking meat. For example, chicken is safe to eat at 165°F."
+  - q: "Do vegetable choppers really save time?"
+    a: "Yes, especially for onions, peppers and other veggies you dice often. One press does the job, and the container catches everything, so there's less mess."
 ---
 
 Lots of "must-have" gadgets end up in a drawer and never get used. These are the opposite: cheap, small and useful **every week**. Each one fixes an everyday annoyance, like sticky garlic fingers, overcooked chicken or a cupboard full of plastic wrap.

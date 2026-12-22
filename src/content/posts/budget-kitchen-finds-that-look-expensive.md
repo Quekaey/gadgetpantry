@@ -35,6 +35,16 @@ why:
   tiered-spice-shelf: "Every label in a neat row, like a store shelf."
   can-organizer-rack: "Neat rows of cans look intentional instead of messy."
   over-door-pantry-rack: "Extra storage you don't see from the kitchen, which keeps your shelves clean and calm."
+labels:
+  glass-coffee-mugs: "Best overall"
+  pantry-labels: "Biggest visual upgrade"
+faq:
+  - q: "How can I make my kitchen look expensive on a budget?"
+    a: "Use three tricks: match your finishes, move everyday foods into clear matching containers, and keep the counters clear. Labels and one styled corner, like a coffee bar, do the rest."
+  - q: "Which finish looks the most expensive?"
+    a: "Any finish looks high-end when you stick to one: all clear glass, all white, all wood or all stainless steel. Mixing lots of styles is what makes a kitchen look cluttered."
+  - q: "Do I need to buy everything at once?"
+    a: "No. Start with one area, like the coffee corner or one pantry shelf, and add pieces over time. Even one matching set makes a visible difference."
 ---
 
 A kitchen that looks expensive is rarely about expensive things. It comes down to **three tricks**: things that **match**, things you can **see through** (glass and clear plastic), and **less clutter on the counter**.

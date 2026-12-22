@@ -30,6 +30,16 @@ why:
   mortar-pestle: "Freshly ground spices and pesto taste better, and it doubles as kitchen decor."
   cutting-board: "A big wood board is gentle on knives and doubles as a serving board for cheese and snacks."
   oven-mitts: "Silicone grips better and won't let heat through when wet, like fabric mitts can."
+labels:
+  cast-iron-skillet: "Best overall"
+  pasta-maker: "Best experience gift"
+faq:
+  - q: "What's a good gift for someone who loves to cook?"
+    a: "Something they'll use often but might not buy for themselves: a quality skillet or Dutch oven, a tool for a fun project like fresh pasta, or a nice everyday upgrade like an apron or salt cellar."
+  - q: "How do you care for a cast iron skillet?"
+    a: "Wash it with hot water and a brush (a little mild soap is fine), dry it completely, then rub in a thin layer of oil. Don't soak it or put it in the dishwasher."
+  - q: "Is an enameled Dutch oven worth it?"
+    a: "For most cooks, yes. It handles soups, stews, braises and bread, goes from stovetop to oven, and the enamel means no seasoning is needed."
 ---
 
 Shopping for someone who loves to cook is harder than it looks: they already own the basics. These gifts are **useful, last for years and look good on the counter**. There's something for every budget, from small stocking stuffers to a centerpiece pot.

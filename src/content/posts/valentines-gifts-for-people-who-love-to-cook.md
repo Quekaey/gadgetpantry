@@ -29,6 +29,16 @@ why:
   piping-bags-tips: "For the baker who loves to decorate: bakery-style frosting for Valentine's cupcakes and cookies."
   cake-turntable: "The tool bakers wish they'd bought sooner. It makes smooth, professional-looking frosting so much easier."
   cookie-scoop-set: "Perfectly round, same-size cookies every time. Fill a jar with homemade cookies, and the gift is complete."
+labels:
+  pasta-maker: "Best overall"
+  zulay-milk-frother: "Best small gift"
+faq:
+  - q: "When should I order a Valentine's gift?"
+    a: "Aim for early February. Check the delivery date on Amazon before you order, especially for bigger items."
+  - q: "What's a good gift for a beginner cook?"
+    a: "Something useful and encouraging: an apron, a cast iron skillet, or a fun project like a pasta maker that you can try together."
+  - q: "What should I get a coffee lover?"
+    a: "A milk frother plus glass mugs makes a great pair, and they can make café-style lattes at home every morning."
 ---
 
 The best Valentine's gifts are the ones people actually use. If someone you love spends their happiest moments in the kitchen, a gift for their favorite hobby says "I pay attention" more than another box of chocolates.

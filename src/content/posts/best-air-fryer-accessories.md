@@ -31,6 +31,16 @@ why:
   misto-brush: "Silicone bristles don't shed into your food and are easy to wash."
   air-fryer-cookbook: "It helps you use your air fryer for more than fries."
   air-fryer: "Two baskets mean the main and the side finish at the same time."
+labels:
+  air-fryer-liners: "Best overall"
+  air-fryer-rack: "Best for big batches"
+faq:
+  - q: "Can you put parchment paper in an air fryer?"
+    a: "Yes, but only with food on top of it. Never preheat with the paper alone, because the fan can blow it into the heating element."
+  - q: "Do air fryer liners affect crispiness?"
+    a: "They can reduce airflow a little. Liners with holes, and not overcrowding the basket, keep food crispy."
+  - q: "How do I clean an air fryer basket?"
+    a: "Let it cool, then wash it with warm soapy water and a soft sponge. Avoid scouring pads, which damage the nonstick coating. Many baskets are dishwasher safe, so check your manual."
 ---
 
 Got an air fryer? A few low-cost accessories make it **easier to clean** and let you cook **far more than fries and nuggets**, from mini cakes to kebabs to two-course dinners.
