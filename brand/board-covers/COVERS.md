@@ -107,3 +107,12 @@ These pins link to your own site, not to Amazon, so they don't need #affiliate.
 - **Link:** https://gadgetpantry.vercel.app/
 - **Tagged topics:** Kitchen Cleaning, Cleaning Hacks, Cleaning Tips, Kitchen Gadgets, Home Cleaning, Kitchen Organization
 - **Alt text:** Soft blue board cover with the words "Sparkling Clean", "Kitchen Cleaning Gadgets" and "The Gadget Pantry".
+
+## 12. Free Kitchen Printables
+- **Image:** 12-free-kitchen-printables.png
+- **Board:** Free Kitchen Printables
+- **Title:** Free Kitchen Printables
+- **Description:** Free kitchen printables to download and print: pantry labels, an air fryer cooking times chart, a kitchen cleaning checklist, a baking conversion chart and a meat temperature guide. No sign-up.
+- **Link:** https://gadgetpantry.vercel.app/free/
+- **Tagged topics:** Free Printables, Kitchen Printables, Pantry Labels, Kitchen Organization, Cleaning Checklist, Cooking Tips
+- **Alt text:** Olive green board cover with the words "Print & Stick", "Free Kitchen Printables" and "The Gadget Pantry".

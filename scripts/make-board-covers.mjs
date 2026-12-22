@@ -18,6 +18,7 @@ const boards = [
   { file: '09-coffee-station-ideas', title: ['Coffee', 'Station', 'Ideas'], sub: 'COFFEE BAR', bg: '#6b4a32', ink: '#fbf7f0', dot: '#85603f' },
   { file: '10-kitchen-must-haves-new-homes', title: ['Kitchen', 'Must-Haves', 'New Homes'], sub: 'STARTER CHECKLIST', bg: '#fbf7f0', ink: '#c2502e', dot: '#f5e1cf' },
   { file: '11-kitchen-cleaning-gadgets', title: ['Kitchen', 'Cleaning', 'Gadgets'], sub: 'SPARKLING CLEAN', bg: '#dcecee', ink: '#2c5866', dot: '#c6dfe2' },
+  { file: '12-free-kitchen-printables', title: ['Free', 'Kitchen', 'Printables'], sub: 'PRINT & STICK', bg: '#6b7a45', ink: '#fbf7f0', dot: '#7d8c55' },
 ];
 
 const esc = (s) => s.replace(/&/g, '&amp;');
