@@ -11,7 +11,9 @@ export function getStaticPaths() {
 }
 const { cat } = Astro.props;
 const posts = (await getCollection('posts', (p) => p.data.category === cat.slug)).sort((a, b) => +b.data.date - +a.data.date);
-const products = await getCollection('products', (p) => p.data.category === cat.slug);
+// Products with a photo first; emoji-only products go to the bottom (stable order otherwise).
+const products = (await getCollection('products', (p) => p.data.category === cat.slug))
+  .map((p, i) => ({ p, i })).sort((a, b) => (+!a.p.data.image - +!b.p.data.image) || a.i - b.i).map((x) => x.p);
 ---
 <Base title={cat.name} description={cat.blurb}>
   <section class="hero">
