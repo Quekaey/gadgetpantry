@@ -1,0 +1,120 @@
+---
+import Base from '../../layouts/Base.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import Disclosure from '../../components/Disclosure.astro';
+import { getEntries } from 'astro:content';
+import { FREEBIES } from '../../data/freebies.mjs';
+
+export function getStaticPaths() {
+  return FREEBIES.map((f) => ({ params: { slug: f.slug }, props: { f } }));
+}
+const { f } = Astro.props;
+const products = await getEntries(f.products.map((id: string) => ({ collection: 'products' as const, id })));
+const missing = f.products.filter((_: string, i: number) => !products[i]);
+if (missing.length) throw new Error(`Freebie "${f.slug}" lists unknown product ids: ${missing.join(', ')}`);
+const pdf = `/free/${f.slug}.pdf`;
+const pin = `/free/pins/${f.slug}.png`;
+const pages = f.slug === 'pantry-labels' ? 3 : 1;
+const siteUrl = Astro.site ?? 'https://gadgetpantry.vercel.app';
+const saveUrl = `https://www.pinterest.com/pin/create/link/?url=${encodeURIComponent(new URL(`/free/${f.slug}/`, siteUrl).href)}&media=${encodeURIComponent(new URL(pin, siteUrl).href)}&description=${encodeURIComponent(f.title)}`;
+const others = FREEBIES.filter((o) => o.slug !== f.slug);
+const numCols = (t: any, from = 1) => (i: number) => (i >= from ? 'num' : undefined);
+---
+<Base title={f.title} description={f.description} image={pin}>
+  <article class="article free-page">
+    <header class="article-head">
+      <a class="eyebrow" href="/free/">Free printables</a>
+      <h1>{f.title}</h1>
+      <p class="lead">{f.intro}</p>
+    </header>
+
+    <div class="free-hero">
+      <a class="free-preview" href={pdf} target="_blank" rel="noopener">
+        <img src={`/free/${f.slug}-preview.jpg`} alt={`Preview of the ${f.short} printable`} width="900" height="1165" />
+      </a>
+      <div class="free-get">
+        <a class="btn btn-big" href={pdf} download>⬇ Download the free PDF</a>
+        <p class="muted">{pages} page{pages > 1 ? 's' : ''} · US Letter (prints fine on A4) · No sign-up needed</p>
+        <a class="btn btn-save" href={saveUrl} target="_blank" rel="noopener">Save to Pinterest</a>
+        <h2>How to use it</h2>
+        <ul class="free-tips">{f.tips.map((t: string) => <li>{t}</li>)}</ul>
+      </div>
+    </div>
+
+    {f.groups && (
+      <section class="free-content">
+        <h2>Air fryer cooking times</h2>
+        <div class="chart-wrap"><table class="chart">
+          <thead><tr>{f.columns.map((c: string, i: number) => <th class={i >= 1 && i <= 3 ? 'num' : undefined}>{c}</th>)}</tr></thead>
+          <tbody>{f.groups.map((g: any) => <>
+            <tr class="group"><td colspan="5">{g.name}</td></tr>
+            {g.rows.map((r: string[]) => <tr>{r.map((c, i) => <td class={i >= 1 && i <= 3 ? 'num' : undefined}>{c}</td>)}</tr>)}
+          </>)}</tbody>
+        </table></div>
+        <p class="muted">{f.note}</p>
+      </section>
+    )}
+
+    {f.lists && (
+      <section class="free-content">
+        <h2>The checklist</h2>
+        <div class="check-grid">{f.lists.map((l: any) => (
+          <div class="check-box"><h3>{l.name}</h3><ul>{l.items.map((i: string) => <li>{i}</li>)}</ul></div>
+        ))}</div>
+      </section>
+    )}
+
+    {f.weights && (
+      <section class="free-content">
+        {[['Cups to grams', f.weights, 1], ['Cups & spoons', f.volumes, 1], ['Oven temperatures', f.oven, 0]].map(([name, t, from]: any) => <>
+          <h2>{name}</h2>
+          <div class="chart-wrap"><table class="chart">
+            <thead><tr>{t.columns.map((c: string, i: number) => <th class={numCols(t, from)(i)}>{c}</th>)}</tr></thead>
+            <tbody>{t.rows.map((r: string[]) => <tr>{r.map((c, i) => <td class={numCols(t, from)(i)}>{c}</td>)}</tr>)}</tbody>
+          </table></div>
+        </>)}
+        <p class="muted">{f.note}</p>
+      </section>
+    )}
+
+    {f.safe && (
+      <section class="free-content">
+        {[['Safe minimum internal temperatures', f.safe], ['Steak doneness', f.doneness]].map(([name, t]: any) => <>
+          <h2>{name}</h2>
+          <div class="chart-wrap"><table class="chart">
+            <thead><tr>{t.columns.map((c: string, i: number) => <th class={numCols(t)(i)}>{c}</th>)}</tr></thead>
+            <tbody>{t.rows.map((r: string[]) => <tr>{r.map((c, i) => <td class={numCols(t)(i)}>{c}</td>)}</tr>)}</tbody>
+          </table></div>
+          <p class="muted">{t.note}</p>
+        </>)}
+      </section>
+    )}
+
+    {f.labels && (
+      <section class="free-content">
+        <h2>What's in the set</h2>
+        <p>{f.labels.length} labels plus {72 - f.labels.length} blank labels:</p>
+        <p class="label-list">{f.labels.join(' · ')}</p>
+      </section>
+    )}
+
+    <section class="free-content">
+      <h2>Tools that make it easier</h2>
+      <Disclosure compact />
+      <div class="product-list">
+        {products.map((p) => <ProductCard product={p} />)}
+      </div>
+      <p class="muted">Prices and availability change often. Check Amazon for the current price.</p>
+    </section>
+  </article>
+
+  <section>
+    <h2>More free printables</h2>
+    <div class="free-grid">{others.map((o) => (
+      <a class="free-card" href={`/free/${o.slug}/`}>
+        <img src={`/free/${o.slug}-preview.jpg`} alt="" loading="lazy" width="900" height="1165" />
+        <span>{o.short}</span>
+      </a>
+    ))}</div>
+  </section>
+</Base>

@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { FREEBIES } from '../../data/freebies.mjs';
+---
+<Base title="Free Kitchen Printables" description="Free printable pantry labels, an air fryer cooking times chart, a kitchen cleaning checklist, a baking conversion chart and a meat temperature guide. No sign-up needed." image="/free/pins/pantry-labels.png">
+  <div class="page free-index">
+    <p class="eyebrow">Free printables</p>
+    <h1>Free Kitchen Printables</h1>
+    <p class="lead">Charts, checklists and labels for an easier, tidier kitchen. Every one is free to download and print: no sign-up, no email.</p>
+  </div>
+  <div class="free-grid free-grid-big">{FREEBIES.map((f) => (
+    <a class="free-card" href={`/free/${f.slug}/`}>
+      <img src={`/free/${f.slug}-preview.jpg`} alt={`Preview of the ${f.short} printable`} loading="lazy" width="900" height="1165" />
+      <span>{f.short}</span>
+      <small>{f.card}</small>
+    </a>
+  ))}</div>
+</Base>

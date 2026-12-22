@@ -24,6 +24,11 @@ const latest = posts.filter((p) => !POPULAR.includes(p.id)).slice(0, 8);
     </section>
   )}
 
+  <aside class="free-strip">
+    <div><h2>Free kitchen printables</h2><p>Pantry labels, an air fryer cooking chart, a cleaning checklist and more. Free to download, no sign-up.</p></div>
+    <a class="btn" href="/free/">Get the printables →</a>
+  </aside>
+
   <section>
     <div class="section-head"><h2>Latest guides</h2><a href="/posts/">See all →</a></div>
     <div class="post-grid">{latest.map((post) => <PostCard post={post} />)}</div>
