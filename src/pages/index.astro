@@ -2,10 +2,10 @@
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import { getCollection } from 'astro:content';
-import { SITE, CATEGORIES } from '../config';
+import { SITE, CATEGORIES, POPULAR } from '../config';
 const posts = (await getCollection('posts')).sort((a, b) => +b.data.date - +a.data.date);
-const featured = posts.filter((p) => p.data.featured).slice(0, 8);
-const latest = posts.slice(0, 8);
+const popular = POPULAR.map((id) => posts.find((p) => p.id === id)).filter(Boolean);
+const latest = posts.filter((p) => !POPULAR.includes(p.id)).slice(0, 8);
 ---
 <Base>
   <section class="hero">
@@ -16,9 +16,17 @@ const latest = posts.slice(0, 8);
     <a class="btn btn-ghost" href={SITE.pinterestUrl} target="_blank" rel="noopener">Follow on Pinterest</a>
   </section>
 
+  {popular.length > 0 && (
+    <section>
+      <div class="section-head"><h2>Trending on Pinterest</h2><a href={SITE.pinterestUrl} target="_blank" rel="noopener">Follow along →</a></div>
+      <p class="muted section-sub">The guides people are clicking most right now.</p>
+      <div class="post-grid">{popular.map((post, i) => <PostCard post={post} badge={`#${i + 1} Trending`} />)}</div>
+    </section>
+  )}
+
   <section>
-    <div class="section-head"><h2>Popular guides</h2><a href="/posts/">See all →</a></div>
-    <div class="post-grid">{(featured.length ? featured : latest).map((post) => <PostCard post={post} />)}</div>
+    <div class="section-head"><h2>Latest guides</h2><a href="/posts/">See all →</a></div>
+    <div class="post-grid">{latest.map((post) => <PostCard post={post} />)}</div>
   </section>
 
   <section>

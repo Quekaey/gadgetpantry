@@ -25,6 +25,14 @@ export const CATEGORIES = [
   { slug: 'gifts', image: '/photos/categories/gifts.jpg', board: 'Gifts for Home Cooks', name: 'Gifts for Cooks', emoji: '🎁', blurb: 'Gift ideas the home cook in your life will actually use.' },
 ] as const;
 
+// Homepage "Trending on Pinterest" guides, in order. Update these from the Pinterest analytics (top pins).
+export const POPULAR = [
+  'coffee-station-essentials',
+  'kitchen-organization-ideas',
+  'baking-tools-every-home-baker-needs',
+  'holiday-baking-tools',
+];
+
 export type CategorySlug = (typeof CATEGORIES)[number]['slug'];
 
 export const DISCLOSURE =

@@ -1,7 +1,8 @@
 ---
-const { post } = Astro.props;
+const { post, badge } = Astro.props;
 ---
 <a class="post-card" href={`/posts/${post.id}/`}>
+  {badge && <span class="post-card-badge">{badge}</span>}
   <img src={`/pins/${post.id}.png`} alt={post.data.title} loading="lazy" width="1000" height="1500" />
   <span class="post-card-title">{post.data.title}</span>
 </a>
