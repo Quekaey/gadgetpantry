@@ -19,6 +19,20 @@ const boards = [
   { file: '10-kitchen-must-haves-new-homes', title: ['Kitchen', 'Must-Haves', 'New Homes'], sub: 'STARTER CHECKLIST', bg: '#fbf7f0', ink: '#c2502e', dot: '#f5e1cf' },
   { file: '11-kitchen-cleaning-gadgets', title: ['Kitchen', 'Cleaning', 'Gadgets'], sub: 'SPARKLING CLEAN', bg: '#dcecee', ink: '#2c5866', dot: '#c6dfe2' },
   { file: '12-free-kitchen-printables', title: ['Free', 'Kitchen', 'Printables'], sub: 'PRINT & STICK', bg: '#6b7a45', ink: '#fbf7f0', dot: '#7d8c55' },
+  { file: '13-kitchen-upgrades', title: ["Kitchen", "Upgrades"], sub: "EASY MAKEOVERS", bg: '#1f3b4d', ink: '#fbf7f0', dot: '#2e5068' },
+  { file: '14-meal-prep-ideas', title: ["Meal Prep", "Ideas"], sub: "PREP SMARTER", bg: '#4f6b3a', ink: '#fbf7f0', dot: '#5f7d48' },
+  { file: '15-small-kitchen-ideas', title: ["Small", "Kitchen", "Ideas"], sub: "SMALL SPACE", bg: '#e9d8c4', ink: '#7a4a2a', dot: '#dcc6ad' },
+  { file: '16-fridge-organization', title: ["Fridge", "Organization"], sub: "FRESH & TIDY", bg: '#d7e8e1', ink: '#2c5a4e', dot: '#c3dcd2' },
+  { file: '17-hosting-entertaining', title: ["Hosting &", "Entertaining"], sub: "GATHER IN STYLE", bg: '#5a2e3a', ink: '#fbf7f0', dot: '#6e3d4b' },
+  { file: '18-grilling-bbq-tools', title: ["Grilling &", "BBQ Tools"], sub: "FIRE IT UP", bg: '#2b2620', ink: '#f2b13c', dot: '#3d362e' },
+  { file: '19-lunch-box-ideas', title: ["Lunch Box", "Ideas"], sub: "PACKED WITH LOVE", bg: '#f2b13c', ink: '#2b2620', dot: '#f6c86f' },
+  { file: '20-bread-sourdough-baking', title: ["Bread &", "Sourdough", "Baking"], sub: "FRESH LOAVES", bg: '#c9a77c', ink: '#2b2620', dot: '#bf9a6c' },
+  { file: '21-thanksgiving-kitchen-essentials', title: ["Thanksgiving", "Kitchen", "Essentials"], sub: "HOLIDAY COOKING", bg: '#9e5a1e', ink: '#fbf7f0', dot: '#b06a2c' },
+  { file: '22-tea-station-ideas', title: ["Tea", "Station", "Ideas"], sub: "TEA TIME", bg: '#b7c9a8', ink: '#33452a', dot: '#a6bb95' },
+  { file: '23-home-bar-cocktail-tools', title: ["Home Bar &", "Cocktail", "Tools"], sub: "CHEERS", bg: '#1d2b3a', ink: '#e9c46a', dot: '#2a3b4e' },
+  { file: '24-healthy-kitchen-smoothies', title: ["Healthy", "Kitchen &", "Smoothies"], sub: "FEEL GOOD FOOD", bg: '#e8a87c', ink: '#3b2a20', dot: '#eebb96' },
+  { file: '25-baking-with-kids', title: ["Baking", "with Kids"], sub: "LITTLE BAKERS", bg: '#f4c6c6', ink: '#8e2f3c', dot: '#efb2b2' },
+  { file: '26-viral-kitchen-gadgets', title: ["Viral", "Kitchen", "Gadgets"], sub: "AS SEEN ONLINE", bg: '#c2502e', ink: '#fbf7f0', dot: '#d0664a' },
 ];
 
 const esc = (s) => s.replace(/&/g, '&amp;');
