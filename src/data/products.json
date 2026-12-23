@@ -918,5 +918,178 @@
     "emoji": "🔪",
     "asin": "B0C1YBPJ43",
     "blurb": "A 15-piece kitchen knife set that stores neatly in its own block."
+  },
+  {
+    "id": "electric-spin-scrubber",
+    "name": "Cordless Electric Spin Scrubber with Extendable Handle",
+    "pinName": "Electric Spin Scrubber",
+    "category": "small-appliances",
+    "emoji": "🧽",
+    "asin": "B0C1NJDTTX",
+    "blurb": "A waterproof cordless power scrubber with multiple brush heads and an extendable handle for sinks, tubs, tile and glass."
+  },
+  {
+    "id": "soap-dispensing-dish-brush",
+    "name": "MR.SIGA Soap Dispensing Dish Brush, 2-Pack",
+    "pinName": "Soap Dispensing Dish Brush",
+    "category": "gadgets",
+    "emoji": "🧼",
+    "asin": "B0F7LC3X1C",
+    "image": "/photos/products/soap-dispensing-dish-brush.jpg",
+    "blurb": "A dish brush with a built-in soap reservoir and scraper for pots, pans and the sink."
+  },
+  {
+    "id": "silicone-dish-sponge",
+    "name": "Peachy Clean Silicone Dish Sponge Scrubbers, 3-Pack",
+    "pinName": "Silicone Dish Sponges",
+    "category": "gadgets",
+    "emoji": "🧽",
+    "asin": "B07RRZ9WGT",
+    "blurb": "Non-scratch, odor-resistant silicone scrubbers that last far longer than regular sponges."
+  },
+  {
+    "id": "microfiber-cleaning-cloths",
+    "name": "MR.SIGA Microfiber Cleaning Cloths, 12-Pack",
+    "pinName": "Microfiber Cleaning Cloths",
+    "category": "gadgets",
+    "emoji": "🧺",
+    "asin": "B09FX7TFJV",
+    "image": "/photos/products/microfiber-cleaning-cloths.jpg",
+    "blurb": "Twelve absorbent, streak-free gray microfiber cloths for counters, glass and appliances."
+  },
+  {
+    "id": "amber-glass-spray-bottles",
+    "name": "Amber Glass Spray Bottles with Silicone Sleeves, 2-Pack",
+    "pinName": "Glass Spray Bottles",
+    "category": "gadgets",
+    "emoji": "🫙",
+    "asin": "B0DQ3X3JXB",
+    "blurb": "Two 16 oz amber glass spray bottles with protective silicone sleeves for homemade cleaners."
+  },
+  {
+    "id": "sink-caddy",
+    "name": "Cisily Sink Caddy with Brush Holder and Drain Tray",
+    "pinName": "Sink Caddy",
+    "category": "organization",
+    "emoji": "🧽",
+    "asin": "B0CJ4WZXQF",
+    "blurb": "A rustproof sink organizer that holds your sponge, brush and soap, with a self-draining tray."
+  },
+  {
+    "id": "microwave-steam-cleaner",
+    "name": "Angry Mama Microwave Steam Cleaner",
+    "pinName": "Microwave Steam Cleaner",
+    "category": "gadgets",
+    "emoji": "♨️",
+    "asin": "B088649RLS",
+    "blurb": "Fill with vinegar and water, microwave, and the steam loosens baked-on mess so you can wipe it away."
+  },
+  {
+    "id": "sink-drain-strainer",
+    "name": "Reversible Chain Mesh Sink Drain Strainer",
+    "pinName": "Sink Drain Strainer",
+    "category": "gadgets",
+    "emoji": "🚰",
+    "asin": "B0C28H76SP",
+    "blurb": "A stainless chain mesh strainer that catches food scraps and flips over to empty."
+  },
+  {
+    "id": "handheld-vacuum",
+    "name": "BLACK+DECKER dustbuster Cordless Handheld Vacuum",
+    "pinName": "Cordless Handheld Vacuum",
+    "category": "small-appliances",
+    "emoji": "🧹",
+    "asin": "B01DAI5BZ2",
+    "blurb": "A rechargeable handheld vacuum for crumbs, counters, floors and the car."
+  },
+  {
+    "id": "under-sink-organizer-2-tier",
+    "name": "2-Tier Pull-Out Under Sink Organizer, 2-Pack",
+    "pinName": "Under Sink Organizer",
+    "category": "organization",
+    "emoji": "🗄️",
+    "asin": "B0GF9WTZGY",
+    "blurb": "Black metal two-tier shelves with sliding drawers that make the most of the cabinet under the sink."
+  },
+  {
+    "id": "razor-scraper",
+    "name": "REXBETI Razor Blade Scraper Tool for Glass Stovetops",
+    "pinName": "Glass Stovetop Scraper",
+    "category": "gadgets",
+    "emoji": "🪒",
+    "asin": "B084PDL3RP",
+    "blurb": "Two scrapers with metal and plastic blades for burnt-on stovetop mess, labels and stickers."
+  },
+  {
+    "id": "bottle-brush-set",
+    "name": "MR.SIGA 5-Piece Bottle Brush Set with Holder",
+    "pinName": "Bottle Brush Set",
+    "category": "gadgets",
+    "emoji": "🧴",
+    "asin": "B08HMZZLZT",
+    "blurb": "Five long brushes with a stand for water bottles, baby bottles, glasses and narrow jars."
+  },
+  {
+    "id": "dish-drying-mat",
+    "name": "S&T INC. XL Microfiber Dish Drying Mat, 18 x 24",
+    "pinName": "Dish Drying Mat",
+    "category": "gadgets",
+    "emoji": "🍽️",
+    "asin": "B07N9JTJ6K",
+    "blurb": "An extra-large absorbent microfiber mat for drying dishes and pans on the counter. Machine washable."
+  },
+  {
+    "id": "swedish-dishcloths",
+    "name": "Swedish Dishcloths, 10-Pack",
+    "pinName": "Swedish Dishcloths",
+    "category": "gadgets",
+    "emoji": "🧽",
+    "asin": "B07GX6TRQX",
+    "blurb": "Reusable cellulose and cotton cloths that replace paper towels. Absorbent and machine washable."
+  },
+  {
+    "id": "stove-gap-covers",
+    "name": "Linda's Essentials Silicone Stove Gap Covers, 2-Pack",
+    "pinName": "Stove Gap Covers",
+    "category": "gadgets",
+    "emoji": "🔥",
+    "asin": "B01MT0UL8N",
+    "blurb": "Heat-resistant silicone strips that stop crumbs and spills falling between the stove and counter."
+  },
+  {
+    "id": "chainmail-scrubber",
+    "name": "Chainmail Scrubber for Cast Iron",
+    "pinName": "Chainmail Scrubber",
+    "category": "gadgets",
+    "emoji": "🍳",
+    "asin": "B0D6W5QY65",
+    "blurb": "A stainless chainmail scrubber with a handle that cleans cast iron without stripping the seasoning."
+  },
+  {
+    "id": "faucet-splash-mat",
+    "name": "Silicone Faucet Splash Mat for Kitchen Sink, 24 Inch",
+    "pinName": "Faucet Splash Mat",
+    "category": "gadgets",
+    "emoji": "🚰",
+    "asin": "B0DZ13Q22D",
+    "blurb": "A sloped silicone mat behind the faucet that drains splashes back into the sink."
+  },
+  {
+    "id": "countertop-compost-bin",
+    "name": "Blue Ginkgo Kitchen Compost Bin, 4 L",
+    "pinName": "Countertop Compost Bin",
+    "category": "organization",
+    "emoji": "🌱",
+    "asin": "B0CC87PCJY",
+    "blurb": "A white countertop compost bin with a snug lid and removable basket for food scraps."
+  },
+  {
+    "id": "steel-wool-scrubbers",
+    "name": "Stainless Steel Scrubber Pads with Handle, 4-Pack",
+    "pinName": "Steel Scrubber Pads",
+    "category": "gadgets",
+    "emoji": "🧽",
+    "asin": "B0FWHWB9LQ",
+    "blurb": "Stainless scrubbers for rust and stuck-on messes on cookware, grills, ovens and sinks."
   }
 ]

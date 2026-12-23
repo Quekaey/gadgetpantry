@@ -1,4 +1,4 @@
-# Posting plan: 150 pins, 5 a day, starting 2026-12-24
+# Posting plan: 169 pins, 5 a day, starting 2026-12-24
 
 Images are in the `site/public/` folder. For each pin: upload the image, paste the title, description and link, and choose the board.
 
@@ -961,3 +961,125 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Title: Stainless Measuring Cups & Spoons
 - Description: Nesting metal cups and spoons with engraved markings and a leveler. They won't stain or crack. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
 - Link: https://www.amazon.com/dp/B0CBW78J4Q?tag=quekaey-site-20
+
+## Day 31 (2027-01-23)
+
+**08:00** · Board: **Small Kitchen Appliances**
+- Image: `pins/products/electric-spin-scrubber.png`
+- Title: Electric Spin Scrubber
+- Description: A waterproof cordless power scrubber with multiple brush heads and an extendable handle for sinks, tubs, tile and glass. #airfryer #kitchenappliances #kitchenmusthaves #affiliate #ad
+- Link: https://www.amazon.com/dp/B0C1NJDTTX?tag=quekaey-site-20
+
+**11:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/soap-dispensing-dish-brush.png`
+- Title: Soap Dispensing Dish Brush
+- Description: A dish brush with a built-in soap reservoir and scraper for pots, pans and the sink. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B0F7LC3X1C?tag=quekaey-site-20
+
+**15:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/silicone-dish-sponge.png`
+- Title: Silicone Dish Sponges
+- Description: Non-scratch, odor-resistant silicone scrubbers that last far longer than regular sponges. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B07RRZ9WGT?tag=quekaey-site-20
+
+**18:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/microfiber-cleaning-cloths.png`
+- Title: Microfiber Cleaning Cloths
+- Description: Twelve absorbent, streak-free gray microfiber cloths for counters, glass and appliances. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B09FX7TFJV?tag=quekaey-site-20
+
+**21:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/amber-glass-spray-bottles.png`
+- Title: Glass Spray Bottles
+- Description: Two 16 oz amber glass spray bottles with protective silicone sleeves for homemade cleaners. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B0DQ3X3JXB?tag=quekaey-site-20
+
+## Day 32 (2027-01-24)
+
+**08:00** · Board: **Kitchen Organization Ideas**
+- Image: `pins/products/sink-caddy.png`
+- Title: Sink Caddy
+- Description: A rustproof sink organizer that holds your sponge, brush and soap, with a self-draining tray. #kitchenorganization #organizedhome #pantryorganization #affiliate #ad
+- Link: https://www.amazon.com/dp/B0CJ4WZXQF?tag=quekaey-site-20
+
+**11:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/microwave-steam-cleaner.png`
+- Title: Microwave Steam Cleaner
+- Description: Fill with vinegar and water, microwave, and the steam loosens baked-on mess so you can wipe it away. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B088649RLS?tag=quekaey-site-20
+
+**15:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/sink-drain-strainer.png`
+- Title: Sink Drain Strainer
+- Description: A stainless chain mesh strainer that catches food scraps and flips over to empty. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B0C28H76SP?tag=quekaey-site-20
+
+**18:00** · Board: **Small Kitchen Appliances**
+- Image: `pins/products/handheld-vacuum.png`
+- Title: Cordless Handheld Vacuum
+- Description: A rechargeable handheld vacuum for crumbs, counters, floors and the car. #airfryer #kitchenappliances #kitchenmusthaves #affiliate #ad
+- Link: https://www.amazon.com/dp/B01DAI5BZ2?tag=quekaey-site-20
+
+**21:00** · Board: **Kitchen Organization Ideas**
+- Image: `pins/products/under-sink-organizer-2-tier.png`
+- Title: Under Sink Organizer
+- Description: Black metal two-tier shelves with sliding drawers that make the most of the cabinet under the sink. #kitchenorganization #organizedhome #pantryorganization #affiliate #ad
+- Link: https://www.amazon.com/dp/B0GF9WTZGY?tag=quekaey-site-20
+
+## Day 33 (2027-01-25)
+
+**08:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/razor-scraper.png`
+- Title: Glass Stovetop Scraper
+- Description: Two scrapers with metal and plastic blades for burnt-on stovetop mess, labels and stickers. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B084PDL3RP?tag=quekaey-site-20
+
+**11:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/bottle-brush-set.png`
+- Title: Bottle Brush Set
+- Description: Five long brushes with a stand for water bottles, baby bottles, glasses and narrow jars. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B08HMZZLZT?tag=quekaey-site-20
+
+**15:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/dish-drying-mat.png`
+- Title: Dish Drying Mat
+- Description: An extra-large absorbent microfiber mat for drying dishes and pans on the counter. Machine washable. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B07N9JTJ6K?tag=quekaey-site-20
+
+**18:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/swedish-dishcloths.png`
+- Title: Swedish Dishcloths
+- Description: Reusable cellulose and cotton cloths that replace paper towels. Absorbent and machine washable. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B07GX6TRQX?tag=quekaey-site-20
+
+**21:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/stove-gap-covers.png`
+- Title: Stove Gap Covers
+- Description: Heat-resistant silicone strips that stop crumbs and spills falling between the stove and counter. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B01MT0UL8N?tag=quekaey-site-20
+
+## Day 34 (2027-01-26)
+
+**08:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/chainmail-scrubber.png`
+- Title: Chainmail Scrubber
+- Description: A stainless chainmail scrubber with a handle that cleans cast iron without stripping the seasoning. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B0D6W5QY65?tag=quekaey-site-20
+
+**11:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/faucet-splash-mat.png`
+- Title: Faucet Splash Mat
+- Description: A sloped silicone mat behind the faucet that drains splashes back into the sink. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B0DZ13Q22D?tag=quekaey-site-20
+
+**15:00** · Board: **Kitchen Organization Ideas**
+- Image: `pins/products/countertop-compost-bin.png`
+- Title: Countertop Compost Bin
+- Description: A white countertop compost bin with a snug lid and removable basket for food scraps. #kitchenorganization #organizedhome #pantryorganization #affiliate #ad
+- Link: https://www.amazon.com/dp/B0CC87PCJY?tag=quekaey-site-20
+
+**18:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/steel-wool-scrubbers.png`
+- Title: Steel Scrubber Pads
+- Description: Stainless scrubbers for rust and stuck-on messes on cookware, grills, ovens and sinks. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B0FWHWB9LQ?tag=quekaey-site-20
