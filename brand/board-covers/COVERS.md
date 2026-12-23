@@ -97,7 +97,7 @@ These pins link to your own site, not to Amazon, so they don't need #affiliate.
 - **Board:** Kitchen Must-Haves for New Homes
 - **Title:** Kitchen Must-Haves for New Homes
 - **Description:** First apartment and new home kitchen essentials checklist. Must-have kitchen items, kitchen basics for beginners and housewarming ideas for setting up a kitchen from scratch.
-- **Link:** https://gadgetpantry.vercel.app/
+- **Link:** https://gadgetpantry.vercel.app/posts/kitchen-must-haves-for-your-first-home/
 - **Tagged topics:** First Apartment, New Home Checklist, Kitchen Essentials, Kitchen Must Haves, Housewarming Gifts, Kitchen Basics
 - **Alt text:** Cream board cover with orange words "Starter Checklist", "Kitchen Must-Haves New Homes" and "The Gadget Pantry".
 
