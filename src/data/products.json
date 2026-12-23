@@ -734,5 +734,99 @@
     "badge": "Set of 2",
     "blurb": "Two heavy-duty steel loaf pans with a nonstick coating for bread, banana bread, meatloaf and more.",
     "image": "/photos/products/nonstick-loaf-pans.jpg"
+  },
+  {
+    "id": "glass-meal-prep-containers",
+    "name": "Glass Meal Prep Containers (5-Pack, 36 oz)",
+    "pinName": "Glass Meal Prep Containers",
+    "category": "gadgets",
+    "emoji": "🍱",
+    "asin": "B07BSB87FL",
+    "blurb": "Five 36 oz glass containers with locking lids. Microwave, oven, freezer and dishwasher friendly."
+  },
+  {
+    "id": "salad-spinner",
+    "name": "Large Salad Spinner with Slicer Blades",
+    "pinName": "Salad Spinner",
+    "category": "gadgets",
+    "emoji": "🥗",
+    "asin": "B0D91BMWZK",
+    "blurb": "A 5-quart spinner that washes and dries greens, plus 5 slicer blades for quick salad prep."
+  },
+  {
+    "id": "veggie-spiralizer",
+    "name": "Veggetti Handheld Spiralizer",
+    "pinName": "Handheld Spiralizer",
+    "category": "gadgets",
+    "emoji": "🥒",
+    "asin": "B00IIVRB3W",
+    "blurb": "Twist zucchini, carrots or cucumbers into thick or thin veggie noodles. Small enough for any drawer."
+  },
+  {
+    "id": "lemon-squeezer",
+    "name": "Stainless Steel Lemon Squeezer",
+    "pinName": "Lemon Squeezer",
+    "category": "gadgets",
+    "emoji": "🍋",
+    "asin": "B07JBKXN5B",
+    "blurb": "A heavy-duty metal citrus press that gets every drop out of lemons and limes, without the seeds."
+  },
+  {
+    "id": "wide-mouth-mason-jars",
+    "name": "32 oz Wide Mouth Mason Jars (12-Pack)",
+    "pinName": "Wide Mouth Mason Jars",
+    "category": "gadgets",
+    "emoji": "🫙",
+    "asin": "B0CDQ29K5Z",
+    "image": "/photos/products/wide-mouth-mason-jars.jpg",
+    "blurb": "Quart-size glass jars with airtight lids for salads, overnight oats, soups and pantry storage."
+  },
+  {
+    "id": "silicone-food-bags",
+    "name": "Stasher Reusable Silicone Food Bags (4-Pack)",
+    "pinName": "Reusable Silicone Food Bags",
+    "category": "gadgets",
+    "emoji": "🛍️",
+    "asin": "B087XBR564",
+    "image": "/photos/products/silicone-food-bags.jpg",
+    "blurb": "Clear, food-safe silicone bags for snacks, leftovers and freezer prep. Dishwasher and microwave safe."
+  },
+  {
+    "id": "microplane-zester",
+    "name": "Microplane Classic Zester",
+    "pinName": "Zester & Grater",
+    "category": "gadgets",
+    "emoji": "🍋",
+    "asin": "B00151WA06",
+    "image": "/photos/products/microplane-zester.jpg",
+    "blurb": "A razor-sharp stainless rasp for citrus zest, Parmesan, garlic, ginger and chocolate."
+  },
+  {
+    "id": "kitchen-shears",
+    "name": "Heavy Duty Kitchen Shears (2-Piece Set)",
+    "pinName": "Kitchen Shears",
+    "category": "gadgets",
+    "emoji": "✂️",
+    "asin": "B073H8QN22",
+    "blurb": "Sharp serrated shears for meat, poultry, herbs and packaging, plus a smaller pair for seafood."
+  },
+  {
+    "id": "glass-oil-dispenser",
+    "name": "Glass Olive Oil Dispenser Bottle (17 oz)",
+    "pinName": "Olive Oil Dispenser",
+    "category": "gadgets",
+    "emoji": "🫒",
+    "asin": "B0821Y5BS3",
+    "blurb": "A green glass oil cruet with drip-free pourers and a funnel. Keeps oil fresh and the counter neat."
+  },
+  {
+    "id": "stainless-measuring-cups",
+    "name": "Stainless Steel Measuring Cups & Spoons (14-Piece)",
+    "pinName": "Stainless Measuring Cups & Spoons",
+    "category": "gadgets",
+    "emoji": "🥄",
+    "asin": "B0CBW78J4Q",
+    "image": "/photos/products/stainless-measuring-cups.jpg",
+    "blurb": "Nesting metal cups and spoons with engraved markings and a leveler. They won't stain or crack."
   }
 ]
