@@ -105,7 +105,7 @@ export const FREEBIES = [
     ],
     board: 'Kitchen Cleaning Gadgets',
     color: '#2c5866',
-    products: ['under-sink-pull-out', 'utensil-rest', 'silicone-stretch-lids', 'expandable-silverware-tray'],
+    products: ['microfiber-cleaning-cloths', 'soap-dispensing-dish-brush', 'microwave-steam-cleaner', 'razor-scraper', 'sink-drain-strainer'],
     lists: [
       { name: 'Daily', items: [
         'Wash dishes or run the dishwasher',

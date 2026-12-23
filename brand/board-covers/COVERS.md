@@ -106,7 +106,7 @@ These pins link to your own site, not to Amazon, so they don't need #affiliate.
 - **Board:** Kitchen Cleaning Gadgets
 - **Title:** Kitchen Cleaning Gadgets
 - **Description:** Kitchen cleaning gadgets and cleaning hacks that make cleanup faster: spin scrubbers, dish brushes, sink organizers and clever tools for a sparkling clean kitchen.
-- **Link:** https://gadgetpantry.vercel.app/
+- **Link:** https://gadgetpantry.vercel.app/posts/kitchen-cleaning-gadgets-worth-having/
 - **Tagged topics:** Kitchen Cleaning, Cleaning Hacks, Cleaning Tips, Kitchen Gadgets, Home Cleaning, Kitchen Organization
 - **Alt text:** Soft blue board cover with the words "Sparkling Clean", "Kitchen Cleaning Gadgets" and "The Gadget Pantry".
 
