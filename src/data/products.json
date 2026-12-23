@@ -828,5 +828,89 @@
     "asin": "B0CBW78J4Q",
     "image": "/photos/products/stainless-measuring-cups.jpg",
     "blurb": "Nesting metal cups and spoons with engraved markings and a leveler. They won't stain or crack."
+  },
+  {
+    "id": "bamboo-cutting-board-set",
+    "name": "Royal Craft Wood Bamboo Cutting Board Set",
+    "pinName": "Bamboo Cutting Boards",
+    "category": "cookware",
+    "emoji": "🪵",
+    "asin": "B0D2P1HSCV",
+    "image": "/photos/products/bamboo-cutting-board-set.jpg",
+    "blurb": "Bamboo cutting boards with deep juice grooves and side handles, for chopping and serving."
+  },
+  {
+    "id": "teak-utensil-set",
+    "name": "8-Piece Teak Wooden Utensil Set with Holder",
+    "pinName": "Teak Utensil Set",
+    "category": "cookware",
+    "emoji": "🥄",
+    "asin": "B082VTKNMJ",
+    "image": "/photos/products/teak-utensil-set.jpg",
+    "blurb": "Eight teak wooden spoons and spatulas for cooking, with a holder to keep them on the counter."
+  },
+  {
+    "id": "measuring-cups-spoons-set",
+    "name": "Stainless Steel Measuring Cups and Spoons, 10-Piece",
+    "pinName": "Measuring Cups & Spoons",
+    "category": "gadgets",
+    "emoji": "🥄",
+    "asin": "B091JXDLDX",
+    "blurb": "Stainless steel measuring cups and spoons for everyday cooking and baking."
+  },
+  {
+    "id": "stainless-colander",
+    "name": "Bellemain 5-Quart Stainless Steel Colander",
+    "pinName": "Stainless Colander",
+    "category": "cookware",
+    "emoji": "🥦",
+    "asin": "B00O97D0DO",
+    "image": "/photos/products/stainless-colander.jpg",
+    "blurb": "A 5-quart stainless steel colander for pasta, rice and rinsing produce."
+  },
+  {
+    "id": "ceramic-nonstick-pan",
+    "name": "SENSARTE Ceramic Nonstick Frying Pan, 9.5 Inch",
+    "pinName": "Ceramic Nonstick Pan",
+    "category": "cookware",
+    "emoji": "🍳",
+    "asin": "B0BZGVCW1Z",
+    "blurb": "A 9.5-inch ceramic nonstick skillet for eggs, omelets and everyday cooking."
+  },
+  {
+    "id": "dish-drying-rack",
+    "name": "Amazon Basics Dish Drying Rack, Black Stainless",
+    "pinName": "Dish Drying Rack",
+    "category": "organization",
+    "emoji": "🍽️",
+    "asin": "B0F13KQXF8",
+    "blurb": "A black stainless dish drying rack to keep clean dishes organized by the sink."
+  },
+  {
+    "id": "cotton-kitchen-towels",
+    "name": "Infinitee Xclusives Cotton Kitchen Towels, 6-Pack",
+    "pinName": "Cotton Kitchen Towels",
+    "category": "gadgets",
+    "emoji": "🧺",
+    "asin": "B0982ZVLJF",
+    "blurb": "Six cotton dish towels, 15 x 25 inches, for drying dishes and hands."
+  },
+  {
+    "id": "electric-salt-pepper-grinder",
+    "name": "Electric Salt and Pepper Grinder Set",
+    "pinName": "Electric Salt & Pepper Grinders",
+    "category": "gadgets",
+    "emoji": "🧂",
+    "asin": "B0DJSQQ1ZW",
+    "blurb": "A pair of electric salt and pepper grinders for one-handed seasoning while you cook."
+  },
+  {
+    "id": "knife-block-set",
+    "name": "Astercook 15-Piece Knife Set with Block",
+    "pinName": "Knife Set with Block",
+    "category": "cookware",
+    "emoji": "🔪",
+    "asin": "B0C1YBPJ43",
+    "blurb": "A 15-piece kitchen knife set that stores neatly in its own block."
   }
 ]

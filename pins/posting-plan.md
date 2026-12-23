@@ -1,4 +1,4 @@
-# Posting plan: 139 pins, 5 a day, starting 2026-12-24
+# Posting plan: 148 pins, 5 a day, starting 2026-12-24
 
 Images are in the `site/public/` folder. For each pin: upload the image, paste the title, description and link, and choose the board.
 
@@ -891,3 +891,61 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Title: Stainless Measuring Cups & Spoons
 - Description: Nesting metal cups and spoons with engraved markings and a leveler. They won't stain or crack. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
 - Link: https://www.amazon.com/dp/B0CBW78J4Q?tag=quekaey-site-20
+
+**21:00** · Board: **Cookware & Cast Iron**
+- Image: `pins/products/bamboo-cutting-board-set.png`
+- Title: Bamboo Cutting Boards
+- Description: Bamboo cutting boards with deep juice grooves and side handles, for chopping and serving. #castiron #cookware #homecooking #affiliate #ad
+- Link: https://www.amazon.com/dp/B0D2P1HSCV?tag=quekaey-site-20
+
+## Day 29 (2027-01-21)
+
+**08:00** · Board: **Cookware & Cast Iron**
+- Image: `pins/products/teak-utensil-set.png`
+- Title: Teak Utensil Set
+- Description: Eight teak wooden spoons and spatulas for cooking, with a holder to keep them on the counter. #castiron #cookware #homecooking #affiliate #ad
+- Link: https://www.amazon.com/dp/B082VTKNMJ?tag=quekaey-site-20
+
+**11:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/measuring-cups-spoons-set.png`
+- Title: Measuring Cups & Spoons
+- Description: Stainless steel measuring cups and spoons for everyday cooking and baking. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B091JXDLDX?tag=quekaey-site-20
+
+**15:00** · Board: **Cookware & Cast Iron**
+- Image: `pins/products/stainless-colander.png`
+- Title: Stainless Colander
+- Description: A 5-quart stainless steel colander for pasta, rice and rinsing produce. #castiron #cookware #homecooking #affiliate #ad
+- Link: https://www.amazon.com/dp/B00O97D0DO?tag=quekaey-site-20
+
+**18:00** · Board: **Cookware & Cast Iron**
+- Image: `pins/products/ceramic-nonstick-pan.png`
+- Title: Ceramic Nonstick Pan
+- Description: A 9.5-inch ceramic nonstick skillet for eggs, omelets and everyday cooking. #castiron #cookware #homecooking #affiliate #ad
+- Link: https://www.amazon.com/dp/B0BZGVCW1Z?tag=quekaey-site-20
+
+**21:00** · Board: **Kitchen Organization Ideas**
+- Image: `pins/products/dish-drying-rack.png`
+- Title: Dish Drying Rack
+- Description: A black stainless dish drying rack to keep clean dishes organized by the sink. #kitchenorganization #organizedhome #pantryorganization #affiliate #ad
+- Link: https://www.amazon.com/dp/B0F13KQXF8?tag=quekaey-site-20
+
+## Day 30 (2027-01-22)
+
+**08:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/cotton-kitchen-towels.png`
+- Title: Cotton Kitchen Towels
+- Description: Six cotton dish towels, 15 x 25 inches, for drying dishes and hands. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B0982ZVLJF?tag=quekaey-site-20
+
+**11:00** · Board: **Kitchen Gadgets You Need**
+- Image: `pins/products/electric-salt-pepper-grinder.png`
+- Title: Electric Salt & Pepper Grinders
+- Description: A pair of electric salt and pepper grinders for one-handed seasoning while you cook. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
+- Link: https://www.amazon.com/dp/B0DJSQQ1ZW?tag=quekaey-site-20
+
+**15:00** · Board: **Cookware & Cast Iron**
+- Image: `pins/products/knife-block-set.png`
+- Title: Knife Set with Block
+- Description: A 15-piece kitchen knife set that stores neatly in its own block. #castiron #cookware #homecooking #affiliate #ad
+- Link: https://www.amazon.com/dp/B0C1YBPJ43?tag=quekaey-site-20
