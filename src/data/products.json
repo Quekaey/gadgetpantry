@@ -199,22 +199,24 @@
   },
   {
     "id": "cast-iron-skillet",
-    "name": "Pre-Seasoned Cast Iron Skillet",
+    "name": "Lodge 12-Inch Pre-Seasoned Cast Iron Skillet with Silicone Handle Holder",
     "category": "cookware",
     "emoji": "🍳",
     "blurb": "Lasts a lifetime and only gets better with use. A classic gift.",
-    "search": "pre seasoned cast iron skillet 12 inch",
     "badge": "Best seller",
-    "image": "/photos/products/cast-iron-skillet.jpg"
+    "image": "/photos/products/cast-iron-skillet.jpg",
+    "pinName": "Cast Iron Skillet",
+    "asin": "B00G2XGC88"
   },
   {
     "id": "dutch-oven",
-    "name": "Enameled Cast Iron Dutch Oven",
+    "name": "Amazon Basics Enameled Cast Iron Dutch Oven, 6 Quart",
     "category": "cookware",
     "emoji": "🍲",
     "blurb": "Soups, stews, braises and no-knead bread in one beautiful pot.",
-    "search": "enameled cast iron dutch oven",
-    "image": "/photos/products/dutch-oven.jpg"
+    "image": "/photos/products/dutch-oven.jpg",
+    "pinName": "Enameled Dutch Oven",
+    "asin": "B073Q9K2H3"
   },
   {
     "id": "knife-sharpener",
@@ -1093,5 +1095,72 @@
     "emoji": "🧽",
     "asin": "B0FWHWB9LQ",
     "blurb": "Stainless scrubbers for rust and stuck-on messes on cookware, grills, ovens and sinks."
+  },
+  {
+    "id": "tri-ply-stainless-frying-pan",
+    "name": "Tramontina Tri-Ply Clad Stainless Steel Frying Pan, 12 Inch",
+    "pinName": "Stainless Steel Frying Pan",
+    "category": "cookware",
+    "emoji": "🍳",
+    "asin": "B00JAP44MQ",
+    "image": "/photos/products/tri-ply-stainless-frying-pan.jpg",
+    "blurb": "A 12-inch tri-ply stainless steel skillet for searing, sautéing and pan sauces."
+  },
+  {
+    "id": "carbon-steel-wok",
+    "name": "Carbon Steel Wok with Lid, 13 Inch, Flat Bottom",
+    "pinName": "Carbon Steel Wok",
+    "category": "cookware",
+    "emoji": "🥘",
+    "asin": "B0HJ83BM5R",
+    "image": "/photos/products/carbon-steel-wok.jpg",
+    "blurb": "A 13-inch flat-bottom carbon steel wok with lid for stir-fries, fried rice and noodles."
+  },
+  {
+    "id": "cast-iron-grill-pan",
+    "name": "Pre-Seasoned Cast Iron Square Grill Pan, 12 Inch",
+    "pinName": "Cast Iron Grill Pan",
+    "category": "cookware",
+    "emoji": "🥩",
+    "asin": "B07KX5NCHY",
+    "image": "/photos/products/cast-iron-grill-pan.jpg",
+    "blurb": "A ridged 12-inch cast iron pan for grill marks on steak, chicken and veggies indoors."
+  },
+  {
+    "id": "tri-ply-saucepan",
+    "name": "Tramontina Tri-Ply Clad Stainless Steel Covered Saucepan, 2 Quart",
+    "pinName": "Stainless Steel Saucepan",
+    "category": "cookware",
+    "emoji": "🍲",
+    "asin": "B00JAQ4DNU",
+    "blurb": "A 2-quart stainless steel saucepan with lid for sauces, grains and reheating."
+  },
+  {
+    "id": "ceramic-baking-sheet-set",
+    "name": "Ceramic Nonstick Baking Sheet Set of 3, Dark Gray",
+    "pinName": "Nonstick Baking Sheet Set",
+    "category": "bakeware",
+    "emoji": "🍪",
+    "asin": "B09H4KM229",
+    "image": "/photos/products/ceramic-baking-sheet-set.jpg",
+    "blurb": "Three ceramic nonstick sheet pans for cookies, roasted veggies and sheet-pan dinners."
+  },
+  {
+    "id": "cast-iron-care-kit",
+    "name": "Durabasics 7-Piece Cast Iron Care Kit",
+    "pinName": "Cast Iron Care Kit",
+    "category": "gadgets",
+    "emoji": "🧽",
+    "asin": "B0GW1DNPW9",
+    "blurb": "A 7-piece kit for cleaning and caring for your cast iron pans."
+  },
+  {
+    "id": "cast-iron-handle-covers",
+    "name": "Silicone Cast Iron Handle Covers, 8 Piece",
+    "pinName": "Silicone Handle Covers",
+    "category": "gadgets",
+    "emoji": "🧤",
+    "asin": "B08V1MTQG9",
+    "blurb": "An 8-piece set of silicone hot handle covers for cast iron pans."
   }
 ]
