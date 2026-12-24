@@ -61,7 +61,7 @@ These pins link to your own site, not to Amazon, so they don't need #affiliate.
 - **Board:** Cookware & Cast Iron
 - **Title:** Cookware & Cast Iron
 - **Description:** The best cookware for home cooks: cast iron skillets, Dutch ovens, non-stick pans and cookware sets. Durable pots and pans worth buying, with cooking and care tips.
-- **Link:** https://gadgetpantry.vercel.app/category/cookware/
+- **Link:** https://gadgetpantry.vercel.app/posts/cookware-and-cast-iron-essentials/
 - **Tagged topics:** Cookware, Cast Iron, Cast Iron Skillet, Dutch Oven, Pots and Pans, Kitchen Essentials
 - **Alt text:** Dark brown board cover with the words "Pots & Pans", "Cookware & Cast Iron" and "The Gadget Pantry".
 
