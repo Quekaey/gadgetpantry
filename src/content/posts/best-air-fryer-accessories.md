@@ -1,6 +1,8 @@
 ---
 title: "Best Air Fryer Accessories to Get More From Your Air Fryer"
 description: "Liners, racks, pans and tools that make your air fryer easier to clean and able to cook more."
+seoTitle: "Best Air Fryer Accessories: 10 Must-Haves Worth Buying"
+seoDescription: "The best air fryer accessories and must-haves: silicone liners, parchment paper, a rack, a cake pan, tongs, an oil sprayer and more for easier cooking and cleanup."
 category: small-appliances
 date: 2026-12-16
 pinTitle: "Best Air Fryer Accessories"

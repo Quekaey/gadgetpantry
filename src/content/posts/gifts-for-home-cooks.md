@@ -1,6 +1,8 @@
 ---
 title: "Gifts for Home Cooks They'll Actually Use (Every Budget)"
 description: "Thoughtful gift ideas for people who love to cook, from cast iron classics to fun weekend projects."
+seoTitle: "Kitchen Gift Ideas for Home Cooks: 10 Gifts They Will Use"
+seoDescription: "Kitchen gift ideas for someone who cooks a lot: a cast iron skillet, a Dutch oven, a pasta maker, a knife sharpener, an immersion blender and more gifts for home cooks."
 category: gifts
 date: 2026-12-15
 pinTitle: "Gift Ideas for Home Cooks"

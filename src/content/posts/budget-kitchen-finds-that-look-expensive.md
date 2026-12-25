@@ -1,6 +1,8 @@
 ---
 title: "12 Budget Kitchen Finds That Look Expensive (But Aren't)"
 description: "Budget-friendly coffee bar and pantry finds that look high-end: glass mugs, a steel coffee canister, syrup pumps, a mug tree, pantry labels, clear bins and more."
+seoTitle: "Cheap Kitchen Finds That Look Expensive: 12 Budget Picks"
+seoDescription: "What makes a kitchen look expensive? 12 budget-friendly coffee bar and pantry finds: glass mugs, a steel coffee canister, syrup pumps, clear bins, pantry labels and more."
 category: organization
 date: 2026-12-21
 pinTitle: "Budget Kitchen Finds That Look Expensive"

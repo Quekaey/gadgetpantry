@@ -1,6 +1,8 @@
 ---
 title: "How to Organize Your Pantry in One Weekend (Step by Step)"
 description: "A simple step-by-step plan to organize your pantry and spices: empty, sort, decant, label and use every corner, plus the organizers that make it easy."
+seoTitle: "How to Organize Your Pantry Shelves in 5 Easy Steps"
+seoDescription: "How to organize your pantry shelves step by step: group like with like, use clear containers, label everything, use the door and the corners, plus how to organize spices."
 category: organization
 date: 2026-12-21
 pinTitle: "How to Organize Your Pantry"

@@ -1,6 +1,8 @@
 ---
 title: "10 Clever Kitchen Gadgets Under $25 You'll Actually Use"
 description: "Affordable kitchen gadgets that save time on everyday cooking: a veggie chopper, herb scissors, an instant-read thermometer, an oil sprayer and more."
+seoTitle: "Kitchen Gadgets Under $25: 10 Useful Tools You'll Use"
+seoDescription: "Useful kitchen gadgets under $25 that make cooking easier: a vegetable chopper, herb scissors, an instant-read thermometer, an oil sprayer, a garlic press and more."
 category: gadgets
 date: 2026-12-18
 pinTitle: "10 Kitchen Gadgets Under $25"

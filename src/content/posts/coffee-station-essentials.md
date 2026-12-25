@@ -1,6 +1,8 @@
 ---
 title: "10 Coffee Station Essentials for the Perfect Home Coffee Bar"
 description: "Build a cozy, organized coffee bar at home: organizers, a milk frother, syrup pumps, a burr grinder, glass mugs and more."
+seoTitle: "Coffee Station Ideas: 10 Coffee Bar Essentials for Home"
+seoDescription: "Coffee station ideas for home and the kitchen counter: a coffee organizer, a milk frother, syrup pumps, a burr grinder, glass mugs and more coffee bar essentials."
 category: coffee
 date: 2026-12-17
 pinTitle: "Coffee Station Essentials"

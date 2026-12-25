@@ -1,6 +1,8 @@
 ---
 title: "9 Kitchen Organization Ideas That Actually Make a Difference"
 description: "Simple organizers for a tidy kitchen: clear pantry bins, a lazy Susan, a can rack, pantry labels, an over-the-door rack, drawer and cabinet organizers and more."
+seoTitle: "Kitchen Organization Ideas: 9 Organizers That Really Work"
+seoDescription: "Kitchen organization ideas and pantry organization ideas that work: clear bins, a lazy Susan, a can rack, labels, an over-the-door rack and drawer organizers."
 category: organization
 date: 2026-12-18
 pinTitle: "Kitchen Organization Ideas"

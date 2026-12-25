@@ -2,9 +2,11 @@
 import '../styles/global.css';
 import Analytics from '@vercel/analytics/astro';
 import { SITE, CATEGORIES, DISCLOSURE } from '../config';
-interface Props { title?: string; description?: string; image?: string; article?: { published: Date; section?: string } }
-const { title, description = SITE.description, image, article } = Astro.props;
-const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} - ${SITE.tagline}`;
+interface Props { title?: string; description?: string; seoTitle?: string; seoDescription?: string; image?: string; article?: { published: Date; section?: string } }
+const { title, description = SITE.description, seoTitle, seoDescription, image, article } = Astro.props;
+// seoTitle/seoDescription are for Google only. og:title / og:description (Pinterest Rich Pins) keep title/description,
+// so existing pins never change when a guide gets a keyword-rich Google title.
+const fullTitle = seoTitle ?? (title ? `${title} | ${SITE.name}` : `${SITE.name} - ${SITE.tagline}`);
 const canonical = new URL(Astro.url.pathname, Astro.site ?? SITE.url).href;
 const ogImage = image ? new URL(image, Astro.site ?? SITE.url).href : undefined;
 const year = new Date().getFullYear();
@@ -23,7 +25,7 @@ const navLinks = [
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{fullTitle}</title>
-  <meta name="description" content={description} />
+  <meta name="description" content={seoDescription ?? description} />
   <link rel="canonical" href={canonical} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="sitemap" href="/sitemap-index.xml" />

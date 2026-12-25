@@ -1,6 +1,8 @@
 ---
 title: "10 Valentine's Gifts for People Who Love to Cook, Bake or Make Coffee"
 description: "Thoughtful Valentine's Day gift ideas for the cook, baker or coffee lover in your life: a milk frother, glass mugs, a pasta maker, a Dutch oven, a cake turntable and more."
+seoTitle: "Valentine's Gifts for Cooks, Bakers and Coffee Lovers"
+seoDescription: "Valentine's gifts for cooks, bakers and coffee lovers, for him or for her: a milk frother, glass mugs, a pasta maker, a Dutch oven, a cake turntable and more."
 category: gifts
 date: 2026-12-22
 pinTitle: "Valentine's Gifts for Cooks & Bakers"

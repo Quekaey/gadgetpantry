@@ -1,6 +1,8 @@
 ---
 title: "10 Kitchen Must-Haves for Your First Home"
 description: "A starter checklist for a new kitchen: cutting boards, wooden utensils, measuring cups, a colander, a nonstick pan, a knife set, glass containers, a dish rack, towels and grinders."
+seoTitle: "First Apartment Kitchen Essentials: 10 Must-Haves Checklist"
+seoDescription: "Kitchen must haves for your first home or first apartment: a 10-item checklist, from cutting boards and utensils to a knife set, a nonstick pan and a dish rack."
 category: cookware
 date: 2026-12-23
 pinTitle: "Kitchen Must-Haves for Your First Home"

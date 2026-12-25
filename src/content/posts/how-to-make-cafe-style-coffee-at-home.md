@@ -1,6 +1,8 @@
 ---
 title: "How to Make Café-Style Coffee at Home (6 Easy Steps)"
 description: "Make coffee-shop quality coffee at home: fresh beans, the right grind, the right ratio and temperature, frothed milk and a pump of syrup, plus the tools that help."
+seoTitle: "How to Make Coffee at Home Like a Barista (6 Easy Steps)"
+seoDescription: "How to make coffee at home taste better, like your favorite café: whole beans, the right grind size, the right coffee-to-water ratio, frothed milk and a pump of syrup."
 category: coffee
 date: 2026-12-21
 pinTitle: "How to Make Café-Style Coffee at Home"

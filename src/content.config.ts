@@ -25,6 +25,8 @@ const posts = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    seoTitle: z.string().optional(),       // Google-only <title> (keyword-rich). Pinterest/og:title keeps `title`
+    seoDescription: z.string().optional(), // Google-only meta description. og:description keeps `description`
     category: z.enum(categories),
     date: z.coerce.date(),
     products: z.array(z.string()),    // product ids from products.json, in display order

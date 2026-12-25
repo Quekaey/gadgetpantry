@@ -1,6 +1,8 @@
 ---
 title: "10 Cookware Essentials Every Kitchen Needs: Cast Iron, Stainless & More"
 description: "The cookware worth owning: a cast iron skillet, an enameled Dutch oven, a stainless frying pan, a carbon steel wok, a cast iron grill pan, sheet pans and the tools to care for them."
+seoTitle: "Cast Iron Skillet, Dutch Oven & More: 10 Cookware Essentials"
+seoDescription: "The cookware essentials every kitchen needs: a cast iron skillet, an enameled Dutch oven, a stainless frying pan, a wok and a grill pan, plus how to care for cast iron."
 category: cookware
 date: 2026-12-24
 pinTitle: "Cookware Essentials Every Kitchen Needs"

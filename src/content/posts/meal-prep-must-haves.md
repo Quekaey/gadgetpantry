@@ -1,6 +1,8 @@
 ---
 title: "12 Meal Prep Must-Haves for an Easier Week"
 description: "The meal prep tools that make Sunday prep faster: glass meal prep containers, mason jars, silicone bags, a salad spinner, a vegetable chopper, a kitchen scale and more."
+seoTitle: "Meal Prep for Beginners: 12 Tools for Easy Weekly Meal Prep"
+seoDescription: "Everything you need to start meal prep for the week: glass meal prep containers, mason jars, silicone bags, a vegetable chopper and a free meal planner."
 category: gadgets
 date: 2026-12-25
 pinTitle: "Meal Prep Must-Haves for an Easier Week"
