@@ -66,6 +66,14 @@ h2 { font-family: Georgia, serif; font-size: 14pt; margin: 10pt 0 5pt; color: va
 .plan td.day { font-family: Georgia, serif; font-weight: 700; color: var(--c); font-size: 11pt; vertical-align: middle; background: #f8f3ea; }
 .lines div { border-bottom: 1px solid #e3d9c8; height: 18pt; }
 .groc { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0 10pt; }
+.bingo { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6pt; margin-top: 4pt; }
+.bingo .hd { font-family: Georgia, serif; font-weight: 700; font-size: 26pt; color: var(--c); text-align: center; line-height: 1; padding-bottom: 2pt; }
+.bingo .sq { height: 1.38in; border: 1.6px solid var(--c); border-radius: 10pt; display: flex; align-items: center; justify-content: center; text-align: center; padding: 6pt 7pt; font-size: 11pt; line-height: 1.25; font-weight: 600; color: #2b2620; position: relative; }
+.bingo .sq::after { content: "date: ______"; position: absolute; bottom: 5pt; left: 0; right: 0; font-size: 6.5pt; font-weight: 400; color: #b0a594; letter-spacing: .03em; }
+.bingo .free { background: var(--c); color: #fbf7f0; flex-direction: column; }
+.bingo .free::after { content: none; }
+.bingo .free b { font-family: Georgia, serif; font-size: 25pt; line-height: 1; }
+.bingo .free span { font-size: 8.5pt; letter-spacing: .14em; text-transform: uppercase; margin-top: 4pt; }
 .groc h3 { font-size: 8.5pt; letter-spacing: .08em; text-transform: uppercase; color: var(--c); margin: 0 0 2pt; }
 `;
 
@@ -124,6 +132,15 @@ function body(f) {
         <div class="box"><h2>Grocery list</h2><div class="groc">${p.grocery.map((g) => `<div><h3>${esc(g)}</h3>${lines(7)}</div>`).join('')}</div></div>
         <div class="box"><h2>Prep ahead</h2><ul>${'<li>&nbsp;</li>'.repeat(p.prepLines)}</ul></div>
       </div>`);
+  }
+  if (f.bingo) {
+    const g = f.bingo.goals;
+    const cells = [...g.slice(0, 12).map((t) => `<div class="sq">${esc(t)}</div>`),
+      `<div class="sq free"><b>${esc(f.bingo.free[0])}</b><span>${esc(f.bingo.free[1])}</span></div>`,
+      ...g.slice(12).map((t) => `<div class="sq">${esc(t)}</div>`)].join("");
+    return page(`${head(f, "Cross off a square every time you do it. Get a full line by spring, the whole card by December.")}
+      <div class="bingo">${"BINGO".split("").map((l) => `<div class="hd">${l}</div>`).join("")}${cells}</div>
+      <div class="tips" style="margin-top:14pt">${f.tips.map((t) => `<p>• ${esc(t)}</p>`).join("")}</div>`);
   }
   throw new Error(`no layout for ${f.slug}`);
 }

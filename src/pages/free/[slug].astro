@@ -101,6 +101,14 @@ const numCols = (t: any, from = 1) => (i: number) => (i >= from ? 'num' : undefi
       </section>
     )}
 
+    {f.bingo && (
+      <section class="free-content">
+        <h2>The 24 goals on the card</h2>
+        <p class="label-list">{f.bingo.goals.join(' · ')}</p>
+        <p>The middle square is free. Want more ideas? Browse the <a href="/posts/">kitchen guides</a> for one that matches your goal.</p>
+      </section>
+    )}
+
     {f.labels && (
       <section class="free-content">
         <h2>What's in the set</h2>

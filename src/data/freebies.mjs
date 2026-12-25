@@ -272,6 +272,34 @@ export const FREEBIES = [
       prepLines: 7,
     },
   },
+  {
+    slug: '2027-kitchen-goals-bingo',
+    card: '24 fun kitchen goals to tick off in 2027',
+    title: '2027 Kitchen Goals Bingo (Free Printable)',
+    short: '2027 Kitchen Goals Bingo',
+    pinTitle: ['2027 Kitchen', 'Goals Bingo'],
+    description: 'Free printable 2027 kitchen goals bingo card: 24 fun cooking, baking, meal prep and organizing goals to cross off this year. A vision board you can actually play.',
+    intro: 'A New Year vision board you can actually play. The card has 24 small kitchen goals for 2027, like meal prepping on a Sunday, baking bread from scratch and organizing the pantry. Cross one off each time you do it and try to get a full line by spring, or the whole card by December.',
+    tips: [
+      'Stick it on the fridge or inside a cabinet door so you see it every day.',
+      'Cross off a square (and write the date) every time you do one.',
+      'Aim for one line by spring and the whole card by the end of 2027.',
+      'Print two and play with your partner, roommate or kids.',
+    ],
+    board: '2027 Vision Board',
+    color: '#a2522f',
+    products: ['zulay-milk-frother', 'glass-meal-prep-containers', 'clear-storage-bins', 'cast-iron-skillet', 'cookie-scoop-set'],
+    bingo: {
+      free: ['2027', 'My kitchen year'],
+      goals: [
+        'Make a latte at home', 'Meal prep on a Sunday', 'Organize the pantry', 'Bake bread from scratch', 'Try a brand-new recipe',
+        'Pack lunch for a whole week', 'Cook a meal in cast iron', 'Clear off the counters', 'Plan a week of meals', 'Host a dinner at home',
+        'Bake cookies from scratch', 'Clean out the fridge', 'Make soup from scratch', 'Label the pantry jars',
+        'Cook a new cuisine', 'Declutter the gadget drawer', 'Bake a birthday cake', 'Eat out less for a month', 'Grow fresh herbs',
+        'Try a meatless week', 'Make pizza from scratch', 'Deep clean the oven', 'Master one signature dish', 'Shop with a grocery list',
+      ],
+    },
+  },
 ];
 
 export const freebie = (slug) => FREEBIES.find((f) => f.slug === slug);
