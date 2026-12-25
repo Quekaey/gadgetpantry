@@ -90,6 +90,17 @@ const numCols = (t: any, from = 1) => (i: number) => (i >= from ? 'num' : undefi
       </section>
     )}
 
+    {f.planner && (
+      <section class="free-content">
+        <h2>What's on the page</h2>
+        <ul>
+          <li>A 7-day grid with space for {f.planner.meals.join(', ').toLowerCase()} each day ({f.planner.days[0]} to {f.planner.days[6]}).</li>
+          <li>A grocery list sorted into {f.planner.grocery.join(', ').toLowerCase()}.</li>
+          <li>A prep-ahead checklist for what to wash, chop and cook before the week starts.</li>
+        </ul>
+      </section>
+    )}
+
     {f.labels && (
       <section class="free-content">
         <h2>What's in the set</h2>

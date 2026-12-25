@@ -16,7 +16,16 @@ const products = await getEntries(post.data.products.map((id: string) => ({ coll
 const missing = post.data.products.filter((_: string, i: number) => !products[i]);
 if (missing.length) throw new Error(`Post "${post.id}" lists unknown product ids: ${missing.join(', ')}`);
 const cat = CATEGORIES.find((c) => c.slug === post.data.category)!;
-const related = all.filter((p: any) => p.id !== post.id).slice(0, 4);
+// Related guides: same topic and category first, then shared products, then newest.
+const TOPICS = ['coffee', 'bak', 'pantry', 'organiz', 'clean', 'cast iron', 'cookware', 'meal', 'valentine', 'gift', 'air fryer', 'first home', 'budget', 'expensive'];
+const topicsOf = (p: any) => TOPICS.filter((k) => `${p.data.title} ${p.id.replace(/-/g, ' ')}`.toLowerCase().includes(k));
+const mine = topicsOf(post);
+const score = (p: any) => (p.data.category === post.data.category ? 3 : 0)
+  + 4 * topicsOf(p).filter((k) => mine.includes(k)).length
+  + p.data.products.filter((id: string) => post.data.products.includes(id)).length;
+const related = all.filter((p: any) => p.id !== post.id)
+  .sort((a: any, b: any) => score(b) - score(a) || b.data.date.valueOf() - a.data.date.valueOf())
+  .slice(0, 4);
 const pin = `/pins/${post.id}.png`;
 const siteUrl = Astro.site ?? 'https://gadgetpantry.vercel.app';
 const saveUrl = `https://www.pinterest.com/pin/create/link/?url=${encodeURIComponent(new URL(`/posts/${post.id}/`, siteUrl).href)}&media=${encodeURIComponent(new URL(pin, siteUrl).href)}&description=${encodeURIComponent(post.data.title)}`;

@@ -248,6 +248,30 @@ export const FREEBIES = [
     },
     note: 'Safe minimum temperatures follow USDA food safety guidelines.',
   },
+  {
+    slug: 'weekly-meal-planner',
+    card: 'A 7-day grid, grocery list and prep list',
+    title: 'Weekly Meal Planner (Free Printable)',
+    short: 'Weekly Meal Planner',
+    pinTitle: ['Weekly', 'Meal Planner'],
+    description: 'Free printable weekly meal planner with a 7-day grid for breakfast, lunch, dinner and snacks, plus a grocery list and a prep-ahead list on one page.',
+    intro: 'Plan the week on one page: breakfast, lunch, dinner and snacks for all 7 days, a grocery list sorted by section, and a short list of things to prep ahead. Fill it in before you shop, and the week mostly runs itself.',
+    tips: [
+      'Fill in the planner before you write the grocery list, so you only buy what you need.',
+      'Plan leftovers on purpose: cook once, and write it in for lunch the next day.',
+      'Prep the ingredients you use most, such as rice, chopped veggies and a protein.',
+      'Slip the page into a plastic sleeve and use a dry-erase marker to reuse it every week.',
+    ],
+    board: 'Kitchen Gadgets You Need',
+    color: '#4f6b45',
+    products: ['glass-meal-prep-containers', 'wide-mouth-mason-jars', 'silicone-food-bags', 'vegetable-chopper', 'salad-spinner'],
+    planner: {
+      days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      meals: ['Breakfast', 'Lunch', 'Dinner', 'Snacks'],
+      grocery: ['Produce', 'Protein', 'Dairy', 'Pantry', 'Other'],
+      prepLines: 7,
+    },
+  },
 ];
 
 export const freebie = (slug) => FREEBIES.find((f) => f.slug === slug);

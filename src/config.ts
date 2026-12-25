@@ -28,9 +28,9 @@ export const CATEGORIES = [
 // Homepage "Trending on Pinterest" guides, in order. Update these from the Pinterest analytics (top pins).
 export const POPULAR = [
   'coffee-station-essentials',
+  'meal-prep-must-haves',
+  'kitchen-cleaning-gadgets-worth-having',
   'kitchen-organization-ideas',
-  'baking-tools-every-home-baker-needs',
-  'holiday-baking-tools',
 ];
 
 export type CategorySlug = (typeof CATEGORIES)[number]['slug'];

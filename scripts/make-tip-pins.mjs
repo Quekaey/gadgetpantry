@@ -51,7 +51,7 @@ for (const pin of cfg.pins) {
     parts.push(`<line x1="80" x2="920" y1="${y - L.gap / 2 - 4}" y2="${y - L.gap / 2 - 4}" stroke="${LINE}" stroke-width="2"/>`);
     r.label.forEach((l, j) => {
       y += L.lLh;
-      if (j === 0) parts.push(`<text x="80" y="${y - 6}" font-family="Arial, sans-serif" font-size="${L.lab}" fill="${ACCENT}">&#9829;</text>`);
+      if (j === 0) parts.push(`<text x="80" y="${y - 6}" font-family="Arial, sans-serif" font-size="${L.lab}" fill="${ACCENT}">${pin.bullet ?? cfg.bullet ?? '&#9829;'}</text>`);
       parts.push(`<text x="${80 + L.lab * 1.15}" y="${y - 6}" font-family="Arial, sans-serif" font-weight="700" font-size="${L.lab}" fill="${INK}">${esc(l)}</text>`);
     });
     r.text.forEach((l) => { y += L.xLh; parts.push(`<text x="${80 + L.lab * 1.15}" y="${y - 8}" font-family="Arial, sans-serif" font-size="${L.txt}" fill="${BODY}">${esc(l)}</text>`); });

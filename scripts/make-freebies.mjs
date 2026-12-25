@@ -59,6 +59,14 @@ h2 { font-family: Georgia, serif; font-size: 14pt; margin: 10pt 0 5pt; color: va
 .tips p { margin: 0; }
 .af td { padding: 2.2pt 8pt; }
 .page.fit .foot { bottom: .22in; }
+.plan { table-layout: fixed; }
+.plan th { text-align: center; }
+.plan th:first-child { width: 1.05in; }
+.plan td { height: .7in; border: 1px solid #e3d9c8; vertical-align: top; }
+.plan td.day { font-family: Georgia, serif; font-weight: 700; color: var(--c); font-size: 11pt; vertical-align: middle; background: #f8f3ea; }
+.lines div { border-bottom: 1px solid #e3d9c8; height: 18pt; }
+.groc { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0 10pt; }
+.groc h3 { font-size: 8.5pt; letter-spacing: .08em; text-transform: uppercase; color: var(--c); margin: 0 0 2pt; }
 `;
 
 const FOOT = 'Free printable from The Gadget Pantry · gadgetpantry.vercel.app · For personal use only';
@@ -105,6 +113,17 @@ function body(f) {
       ${table(f.safe)}<p class="note">${esc(f.safe.note)}</p>
       <h2>Steak doneness</h2>${table(f.doneness)}<p class="note">${esc(f.doneness.note)}</p>
       <h2>How to check</h2><div class="tips" style="margin-top:4pt;font-size:9.5pt">${f.tips.map((t) => `<p>• ${esc(t)}</p>`).join('')}</div>`);
+  }
+  if (f.slug === 'weekly-meal-planner') {
+    const p = f.planner;
+    const lines = (n) => `<div class="lines">${'<div></div>'.repeat(n)}</div>`;
+    return page(`${head(f, 'Week of: ____________________')}
+      <table class="plan"><tr><th></th>${p.meals.map((m) => `<th>${esc(m)}</th>`).join('')}</tr>
+      ${p.days.map((d) => `<tr><td class="day">${esc(d)}</td>${p.meals.map(() => '<td></td>').join('')}</tr>`).join('')}</table>
+      <div class="cols" style="grid-template-columns:2.6fr 1fr;gap:0 18pt;margin-top:10pt">
+        <div class="box"><h2>Grocery list</h2><div class="groc">${p.grocery.map((g) => `<div><h3>${esc(g)}</h3>${lines(7)}</div>`).join('')}</div></div>
+        <div class="box"><h2>Prep ahead</h2><ul>${'<li>&nbsp;</li>'.repeat(p.prepLines)}</ul></div>
+      </div>`);
   }
   throw new Error(`no layout for ${f.slug}`);
 }
