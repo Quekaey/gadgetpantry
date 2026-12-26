@@ -1,8 +1,8 @@
-# Posting plan: 188 pins, 5 a day, starting 2026-12-26
+# Posting plan: 204 pins, 5 a day, starting 2026-12-27
 
 Images are in the `site/public/` folder. For each pin: upload the image, paste the title, description and link, and choose the board.
 
-## Day 1 (2026-12-26)
+## Day 1 (2026-12-27)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/meal-prep-must-haves.png`
@@ -34,12 +34,12 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: The holiday baking tools worth having: Christmas cookie cutters, a cake decorating turntable, offset icing spatulas, a 12-cup muffin pan and nonstick loaf pans, plus easy holiday baking tips. Tap to see all 5 picks. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/holiday-baking-tools/
 
-## Day 2 (2026-12-27)
+## Day 2 (2026-12-28)
 
 **08:00** · Board: **Gifts for Home Cooks**
 - Image: `pins/valentines-gifts-for-people-who-love-to-cook.png`
-- Title: 10 Valentine's Gifts for People Who Love to Cook, Bake or Make Coffee
-- Description: Thoughtful Valentine's Day gift ideas for the cook, baker or coffee lover in your life: a milk frother, glass mugs, a pasta maker, a Dutch oven, a cake turntable and more. Tap to see all 10 picks. #giftsforcooks #giftideas #foodiegifts #affiliate
+- Title: 20 Valentine's Gifts for People Who Love to Cook, Bake or Make Coffee
+- Description: Thoughtful Valentine's Day gift ideas for the cook, baker or coffee lover in your life: a milk frother, glass mugs, a pasta maker, a Dutch oven, a cake turntable and more. Tap to see all 20 picks. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/
 
 **11:00** · Board: **Kitchen Organization Ideas**
@@ -66,7 +66,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: The baking basics that make the biggest difference: a whisk set, a French rolling pin, cookie scoops, cooling racks, a piping kit and glass mixing bowls. Tap to see all 6 picks. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/baking-tools-every-home-baker-needs/
 
-## Day 3 (2026-12-28)
+## Day 3 (2026-12-29)
 
 **08:00** · Board: **Kitchen Finds Under $25**
 - Image: `pins/kitchen-gadgets-under-25.png`
@@ -98,7 +98,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Thoughtful gift ideas for people who love to cook, from cast iron classics to fun weekend projects. Tap to see all 10 picks. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/
 
-## Day 4 (2026-12-29)
+## Day 4 (2026-12-30)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/glass-meal-prep-containers.png`
@@ -130,12 +130,12 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: 18 stainless steel cutters in 6 holiday shapes: gingerbread man, snowflake, tree, heart, star and angel, each in 3 sizes. One of 5 picks in our "Tools That Make Holiday Baking Easier" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/holiday-baking-tools/#christmas-cookie-cutters
 
-## Day 5 (2026-12-30)
+## Day 5 (2026-12-31)
 
 **08:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/zulay-milk-frother.png`
 - Title: Handheld Milk Frother | Valentine's Gifts for Cooks & Bakers
-- Description: Whips milk into café-style foam in seconds for lattes and cappuccinos. Also great for matcha and protein shakes. One of 10 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #coffeestation #coffeebar #coffeelover #affiliate
+- Description: Whips milk into café-style foam in seconds for lattes and cappuccinos. Also great for matcha and protein shakes. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#zulay-milk-frother
 
 **11:00** · Board: **Coffee Station Ideas**
@@ -162,7 +162,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Three sizes of stainless steel balloon whisks for eggs, batter, cream and sauces. Dishwasher safe. One of 6 picks in our "Baking Tools Every Home Baker Needs" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/baking-tools-every-home-baker-needs/#whisk-set
 
-## Day 6 (2026-12-31)
+## Day 6 (2027-01-01)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/vegetable-chopper.png`
@@ -194,7 +194,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Lasts a lifetime and only gets better with use. A classic gift. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #castiron #cookware #homecooking #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#cast-iron-skillet
 
-## Day 7 (2027-01-01)
+## Day 7 (2027-01-02)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/wide-mouth-mason-jars.png`
@@ -226,12 +226,12 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: A 12-inch aluminum turntable that spins smoothly on a non-slip base, so you can frost and decorate cakes evenly. One of 5 picks in our "Tools That Make Holiday Baking Easier" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/holiday-baking-tools/#cake-turntable
 
-## Day 8 (2027-01-02)
+## Day 8 (2027-01-03)
 
 **08:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/glass-coffee-mugs.png`
 - Title: Glass Coffee Mugs | Valentine's Gifts for Cooks & Bakers
-- Description: Clear glass mugs show off layered lattes and iced coffee, and look beautiful on an open shelf or mug rack. One of 10 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #coffeestation #coffeebar #coffeelover #affiliate
+- Description: Clear glass mugs show off layered lattes and iced coffee, and look beautiful on an open shelf or mug rack. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#glass-coffee-mugs
 
 **11:00** · Board: **Coffee Station Ideas**
@@ -258,7 +258,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Three nesting clear glass bowls for mixing, prepping and storing. Oven, microwave, dishwasher and freezer safe. One of 6 picks in our "Baking Tools Every Home Baker Needs" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/baking-tools-every-home-baker-needs/#glass-mixing-bowls
 
-## Day 9 (2027-01-03)
+## Day 9 (2027-01-04)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/herb-scissors.png`
@@ -290,7 +290,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Soups, stews, braises and no-knead bread in one beautiful pot. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #castiron #cookware #homecooking #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#dutch-oven
 
-## Day 10 (2027-01-04)
+## Day 10 (2027-01-05)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/silicone-food-bags.png`
@@ -322,12 +322,12 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Two stainless steel angled spatulas with black handles for smooth frosting on cakes, cupcakes and brownies. One of 5 picks in our "Tools That Make Holiday Baking Easier" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/holiday-baking-tools/#offset-icing-spatulas
 
-## Day 11 (2027-01-05)
+## Day 11 (2027-01-06)
 
 **08:00** · Board: **Coffee Station Ideas**
 - Image: `pins/products/bodum-pour-over.png`
 - Title: Pour Over Coffee Maker | Valentine's Gifts for Cooks & Bakers
-- Description: Borosilicate glass with a reusable stainless steel filter, so there are no paper filters to buy. Smooth, rich pour-over coffee at home. One of 10 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #coffeestation #coffeebar #coffeelover #affiliate
+- Description: Borosilicate glass with a reusable stainless steel filter, so there are no paper filters to buy. Smooth, rich pour-over coffee at home. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#bodum-pour-over
 
 **11:00** · Board: **Coffee Station Ideas**
@@ -354,7 +354,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Three squeeze-release stainless steel scoops so every cookie is the same size. Also great for meatballs and melon. One of 6 picks in our "Baking Tools Every Home Baker Needs" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/baking-tools-every-home-baker-needs/#cookie-scoop-set
 
-## Day 12 (2027-01-06)
+## Day 12 (2027-01-07)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/instant-read-thermometer.png`
@@ -386,7 +386,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Fresh homemade pasta - a fun weekend project for couples and families. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#pasta-maker
 
-## Day 13 (2027-01-07)
+## Day 13 (2027-01-08)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/vegetable-chopper.png`
@@ -418,12 +418,12 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: A nonstick steel muffin pan for 12 muffins or cupcakes, with extended handles and a warp-resistant build. One of 5 picks in our "Tools That Make Holiday Baking Easier" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/holiday-baking-tools/#wilton-muffin-pan
 
-## Day 14 (2027-01-08)
+## Day 14 (2027-01-09)
 
 **08:00** · Board: **Gifts for Home Cooks**
 - Image: `pins/products/pasta-maker.png`
 - Title: Manual Pasta Maker Machine | Valentine's Gifts for Cooks & Bakers
-- Description: Fresh homemade pasta - a fun weekend project for couples and families. One of 10 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
+- Description: Fresh homemade pasta - a fun weekend project for couples and families. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#pasta-maker
 
 **11:00** · Board: **Coffee Station Ideas**
@@ -450,7 +450,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: A long handle-free wooden pin for pie crust, cookies, pizza and pasta dough. One of 6 picks in our "Baking Tools Every Home Baker Needs" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/baking-tools-every-home-baker-needs/#french-rolling-pin
 
-## Day 15 (2027-01-09)
+## Day 15 (2027-01-10)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/oil-sprayer.png`
@@ -482,7 +482,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Brings dull knives back to sharp in a few pulls. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#knife-sharpener
 
-## Day 16 (2027-01-10)
+## Day 16 (2027-01-11)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/salad-spinner.png`
@@ -514,12 +514,12 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Two heavy-duty steel loaf pans with a nonstick coating for bread, banana bread, meatloaf and more. One of 5 picks in our "Tools That Make Holiday Baking Easier" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/holiday-baking-tools/#nonstick-loaf-pans
 
-## Day 17 (2027-01-11)
+## Day 17 (2027-01-12)
 
 **08:00** · Board: **Cookware & Cast Iron**
 - Image: `pins/products/dutch-oven.png`
 - Title: Enameled Dutch Oven | Valentine's Gifts for Cooks & Bakers
-- Description: Soups, stews, braises and no-knead bread in one beautiful pot. One of 10 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #castiron #cookware #homecooking #affiliate
+- Description: Soups, stews, braises and no-knead bread in one beautiful pot. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #castiron #cookware #homecooking #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#dutch-oven
 
 **11:00** · Board: **Coffee Station Ideas**
@@ -546,7 +546,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Heavy-duty stainless wire racks for cooling cookies and roasting. Oven and dishwasher safe, and they fit a jelly roll pan. One of 6 picks in our "Baking Tools Every Home Baker Needs" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/baking-tools-every-home-baker-needs/#cooling-racks
 
-## Day 18 (2027-01-12)
+## Day 18 (2027-01-13)
 
 **08:00** · Board: **Kitchen Organization Ideas**
 - Image: `pins/products/silicone-stretch-lids.png`
@@ -578,7 +578,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Blend soups right in the pot and whip up smoothies in a cup. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #airfryer #kitchenappliances #kitchenmusthaves #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#immersion-blender
 
-## Day 19 (2027-01-13)
+## Day 19 (2027-01-14)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/digital-scale.png`
@@ -610,12 +610,12 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Save this checklist! The holiday baking tools worth having: Christmas cookie cutters, a cake decorating turntable, offset icing spatulas, a 12-cup muffin pan and nonstick loaf pans, plus easy holiday baking tips. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/holiday-baking-tools/
 
-## Day 20 (2027-01-14)
+## Day 20 (2027-01-15)
 
 **08:00** · Board: **Cookware & Cast Iron**
 - Image: `pins/products/cast-iron-skillet.png`
 - Title: Cast Iron Skillet | Valentine's Gifts for Cooks & Bakers
-- Description: Lasts a lifetime and only gets better with use. A classic gift. One of 10 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #castiron #cookware #homecooking #affiliate
+- Description: Lasts a lifetime and only gets better with use. A classic gift. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #castiron #cookware #homecooking #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#cast-iron-skillet
 
 **11:00** · Board: **Coffee Station Ideas**
@@ -642,7 +642,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Reusable piping bags, metal tips, couplers and scrapers for frosting cupcakes, cakes and cookies. One of 6 picks in our "Baking Tools Every Home Baker Needs" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/baking-tools-every-home-baker-needs/#piping-bags-tips
 
-## Day 21 (2027-01-15)
+## Day 21 (2027-01-16)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/clip-strainer.png`
@@ -674,7 +674,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Durable, adjustable and handsome enough to gift. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#apron
 
-## Day 22 (2027-01-16)
+## Day 22 (2027-01-17)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/stainless-measuring-cups.png`
@@ -703,10 +703,10 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 **21:00** · Board: **Gifts for Home Cooks**
 - Image: `pins/products/apron.png`
 - Title: Canvas Chef Apron with Pockets | Valentine's Gifts for Cooks & Bakers
-- Description: Durable, adjustable and handsome enough to gift. One of 10 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
+- Description: Durable, adjustable and handsome enough to gift. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#apron
 
-## Day 23 (2027-01-17)
+## Day 23 (2027-01-18)
 
 **08:00** · Board: **Kitchen Organization Ideas**
 - Image: `pins/products/pantry-labels.png`
@@ -738,7 +738,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Dual-sided stainless steel spoons that fit into spice jars and snap together magnetically. A leveler is included and they are dishwasher safe. One of 10 picks in our "10 Kitchen Gadgets Under $25" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/kitchen-gadgets-under-25/#magnetic-measuring-spoons
 
-## Day 24 (2027-01-18)
+## Day 24 (2027-01-19)
 
 **08:00** · Board: **Kitchen Organization Ideas**
 - Image: `pins/products/expandable-silverware-tray.png`
@@ -770,7 +770,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: A razor-sharp stainless rasp for citrus zest, Parmesan, garlic, ginger and chocolate. One of 12 picks in our "Meal Prep Must-Haves for an Easier Week" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/meal-prep-must-haves/#microplane-zester
 
-## Day 25 (2027-01-19)
+## Day 25 (2027-01-20)
 
 **08:00** · Board: **Cookware & Cast Iron**
 - Image: `pins/products/tri-ply-saucepan.png`
@@ -793,7 +793,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 **18:00** · Board: **Baking Tools & Bakeware**
 - Image: `pins/products/piping-bags-tips.png`
 - Title: Piping Bags and Tips Set | Valentine's Gifts for Cooks & Bakers
-- Description: Reusable piping bags, metal tips, couplers and scrapers for frosting cupcakes, cakes and cookies. One of 10 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #bakingtools #baking #bakingessentials #affiliate
+- Description: Reusable piping bags, metal tips, couplers and scrapers for frosting cupcakes, cakes and cookies. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#piping-bags-tips
 
 **21:00** · Board: **Kitchen Organization Ideas**
@@ -802,7 +802,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Six clear BPA-free bins with cut-out handles for the pantry, fridge, freezer or under the sink. You can see everything at a glance. One of 12 picks in our "Budget Kitchen Finds That Look Expensive" guide. #kitchenorganization #organizedhome #pantryorganization #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/budget-kitchen-finds-that-look-expensive/#clear-storage-bins
 
-## Day 26 (2027-01-20)
+## Day 26 (2027-01-21)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/utensil-rest.png`
@@ -834,7 +834,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Grind spices, pesto and guacamole the traditional way. One of 10 picks in our "Gift Ideas for Home Cooks" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/gifts-for-home-cooks/#mortar-pestle
 
-## Day 27 (2027-01-21)
+## Day 27 (2027-01-22)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/kitchen-shears.png`
@@ -863,10 +863,10 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 **21:00** · Board: **Baking Tools & Bakeware**
 - Image: `pins/products/cake-turntable.png`
 - Title: Cake Decorating Turntable | Valentine's Gifts for Cooks & Bakers
-- Description: A 12-inch aluminum turntable that spins smoothly on a non-slip base, so you can frost and decorate cakes evenly. One of 10 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #bakingtools #baking #bakingessentials #affiliate
+- Description: A 12-inch aluminum turntable that spins smoothly on a non-slip base, so you can frost and decorate cakes evenly. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#cake-turntable
 
-## Day 28 (2027-01-22)
+## Day 28 (2027-01-23)
 
 **08:00** · Board: **Kitchen Organization Ideas**
 - Image: `pins/products/lazy-susan-2-tier.png`
@@ -898,7 +898,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Hundreds of quick recipes to get more from your air fryer. One of 10 picks in our "Best Air Fryer Accessories" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/best-air-fryer-accessories/#air-fryer-cookbook
 
-## Day 29 (2027-01-23)
+## Day 29 (2027-01-24)
 
 **08:00** · Board: **Cookware & Cast Iron**
 - Image: `pins/products/cutting-board.png`
@@ -930,12 +930,12 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: A pair of electric salt and pepper grinders for one-handed seasoning while you cook. One of 10 picks in our "Kitchen Must-Haves for Your First Home" guide. #kitchengadgets #kitchentools #kitchenhacks #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/kitchen-must-haves-for-your-first-home/#electric-salt-pepper-grinder
 
-## Day 30 (2027-01-24)
+## Day 30 (2027-01-25)
 
 **08:00** · Board: **Baking Tools & Bakeware**
 - Image: `pins/products/cookie-scoop-set.png`
 - Title: Cookie Scoop Set | Valentine's Gifts for Cooks & Bakers
-- Description: Three squeeze-release stainless steel scoops so every cookie is the same size. Also great for meatballs and melon. One of 10 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #bakingtools #baking #bakingessentials #affiliate
+- Description: Three squeeze-release stainless steel scoops so every cookie is the same size. Also great for meatballs and melon. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #bakingtools #baking #bakingessentials #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#cookie-scoop-set
 
 **11:00** · Board: **Kitchen Organization Ideas**
@@ -962,7 +962,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: A small 5×5" wooden plaque with a stand. The finishing touch that makes a coffee corner feel cozy and intentional. One of 10 picks in our "Coffee Station Essentials" guide. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/#coffee-bar-sign
 
-## Day 31 (2027-01-25)
+## Day 31 (2027-01-26)
 
 **08:00** · Board: **Air Fryer Accessories & Tips**
 - Image: `pins/products/air-fryer.png`
@@ -994,7 +994,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: A rustproof sink organizer that holds your sponge, brush and soap, with a self-draining tray. One of 12 picks in our "Kitchen Cleaning Gadgets Worth Having" guide. #kitchenorganization #organizedhome #pantryorganization #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/kitchen-cleaning-gadgets-worth-having/#sink-caddy
 
-## Day 32 (2027-01-26)
+## Day 32 (2027-01-27)
 
 **08:00** · Board: **Kitchen Must-Haves for New Homes**
 - Image: `pins/kitchen-must-haves-for-your-first-home-list.png`
@@ -1002,11 +1002,11 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Save this checklist! A starter checklist for a new kitchen: cutting boards, wooden utensils, measuring cups, a colander, a nonstick pan, a knife set, glass containers, a dish rack, towels and grinders. #castiron #cookware #homecooking #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/kitchen-must-haves-for-your-first-home/
 
-**11:00** · Board: **Gifts for Home Cooks**
-- Image: `pins/valentines-gifts-for-people-who-love-to-cook-list.png`
-- Title: Valentine's Gifts for Cooks & Bakers (Checklist)
-- Description: Save this checklist! Thoughtful Valentine's Day gift ideas for the cook, baker or coffee lover in your life: a milk frother, glass mugs, a pasta maker, a Dutch oven, a cake turntable and more. #giftsforcooks #giftideas #foodiegifts #affiliate
-- Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/
+**11:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/heart-cookie-cutter-set.png`
+- Title: Heart Cookie Cutter Set | Valentine's Gifts for Cooks & Bakers
+- Description: 5 stainless steel heart cookie cutters in nested sizes for Valentine's cookies, sandwiches and pancakes. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #bakingtools #baking #bakingessentials #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#heart-cookie-cutter-set
 
 **15:00** · Board: **Kitchen Organization Ideas**
 - Image: `pins/products/can-organizer-rack.png`
@@ -1026,7 +1026,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Save this checklist! Build a cozy, organized coffee bar at home: organizers, a milk frother, syrup pumps, a burr grinder, glass mugs and more. #coffeestation #coffeebar #coffeelover #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/coffee-station-essentials/
 
-## Day 33 (2027-01-27)
+## Day 33 (2027-01-28)
 
 **08:00** · Board: **Air Fryer Accessories & Tips**
 - Image: `pins/best-air-fryer-accessories-list.png`
@@ -1052,31 +1052,95 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: A waterproof cordless power scrubber with multiple brush heads and an extendable handle for sinks, tubs, tile and glass. One of 12 picks in our "Kitchen Cleaning Gadgets Worth Having" guide. #airfryer #kitchenappliances #kitchenmusthaves #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/kitchen-cleaning-gadgets-worth-having/#electric-spin-scrubber
 
-**21:00** · Board: **Kitchen Organization Ideas**
+**21:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/heart-ramekins.png`
+- Title: Pink Heart Ramekins | Valentine's Gifts for Cooks & Bakers
+- Description: Four pink heart-shaped ceramic ramekins for mini desserts, dips and lava cakes. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #bakingtools #baking #bakingessentials #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#heart-ramekins
+
+## Day 34 (2027-01-29)
+
+**08:00** · Board: **Kitchen Organization Ideas**
 - Image: `pins/products/over-door-pantry-rack.png`
 - Title: Over-the-Door Pantry Organizer | Budget Kitchen Finds That Look Expensive
 - Description: Nine adjustable metal shelves that hang on the back of a door, for spices, jars, snacks and cans. One of 12 picks in our "Budget Kitchen Finds That Look Expensive" guide. #kitchenorganization #organizedhome #pantryorganization #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/budget-kitchen-finds-that-look-expensive/#over-door-pantry-rack
 
-## Day 34 (2027-01-28)
-
-**08:00** · Board: **Kitchen Gadgets You Need**
+**11:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/meal-prep-must-haves-list.png`
 - Title: Meal Prep Must-Haves for an Easier Week (Checklist)
 - Description: Save this checklist! The meal prep tools that make Sunday prep faster: glass meal prep containers, mason jars, silicone bags, a salad spinner, a vegetable chopper, a kitchen scale and more. #kitchengadgets #kitchentools #kitchenhacks #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/meal-prep-must-haves/
 
-**11:00** · Board: **Kitchen Cleaning Gadgets**
+**15:00** · Board: **Kitchen Cleaning Gadgets**
 - Image: `pins/kitchen-cleaning-gadgets-worth-having-list.png`
 - Title: Kitchen Cleaning Gadgets Worth Having (Checklist)
 - Description: Save this checklist! Kitchen cleaning gadgets that save time and scrubbing: a soap dispensing dish brush, microfiber cloths, a drain strainer, a handheld vacuum, a microwave steam cleaner, a stovetop scraper and more. #kitchengadgets #kitchentools #kitchenhacks #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/kitchen-cleaning-gadgets-worth-having/
 
-**15:00** · Board: **Kitchen Organization Ideas**
+**18:00** · Board: **Small Kitchen Appliances**
+- Image: `pins/products/heart-mini-waffle-maker.png`
+- Title: Heart Mini Waffle Maker | Valentine's Gifts for Cooks & Bakers
+- Description: A red mini waffle maker that makes 4-inch heart-shaped waffles. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #airfryer #kitchenappliances #kitchenmusthaves #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#heart-mini-waffle-maker
+
+**21:00** · Board: **Kitchen Organization Ideas**
 - Image: `pins/budget-kitchen-finds-that-look-expensive-list.png`
 - Title: Budget Kitchen Finds That Look Expensive (Checklist)
 - Description: Save this checklist! Budget-friendly coffee bar and pantry finds that look high-end: glass mugs, a steel coffee canister, syrup pumps, a mug tree, pantry labels, clear bins and more. #kitchenorganization #organizedhome #pantryorganization #affiliate
 - Link: https://gadgetpantry.vercel.app/posts/budget-kitchen-finds-that-look-expensive/
+
+## Day 35 (2027-01-30)
+
+**08:00** · Board: **Cookware & Cast Iron**
+- Image: `pins/products/heart-cast-iron-skillet.png`
+- Title: Heart Cast Iron Skillet | Valentine's Gifts for Cooks & Bakers
+- Description: A pre-seasoned 10-inch heart-shaped cast iron skillet for Valentine's breakfasts and skillet desserts. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #castiron #cookware #homecooking #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#heart-cast-iron-skillet
+
+**11:00** · Board: **Coffee Station Ideas**
+- Image: `pins/products/espresso-cups-set.png`
+- Title: Espresso Cups Set | Valentine's Gifts for Cooks & Bakers
+- Description: Four matte black 3-ounce stackable espresso cups with saucers, spoons and a metal stand. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #coffeestation #coffeebar #coffeelover #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#espresso-cups-set
+
+**15:00** · Board: **Gifts for Home Cooks**
+- Image: `pins/products/heart-handle-mugs.png`
+- Title: Heart Handle Mugs | Valentine's Gifts for Cooks & Bakers
+- Description: Two 14.5-ounce ceramic mugs with red heart-shaped handles, a sweet Valentine's gift. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#heart-handle-mugs
+
+**18:00** · Board: **Gifts for Home Cooks**
+- Image: `pins/products/champagne-flutes.png`
+- Title: Crystal Champagne Flutes | Valentine's Gifts for Cooks & Bakers
+- Description: Four elegant 6.7-ounce crystal champagne flutes for toasts, mimosas and celebrations. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#champagne-flutes
+
+**21:00** · Board: **Gifts for Home Cooks**
+- Image: `pins/products/charcuterie-board-set.png`
+- Title: Charcuterie Board Set | Valentine's Gifts for Cooks & Bakers
+- Description: A large acacia wood charcuterie board set with magnetic heart, circle and square pieces, 4 knives and 3 dishes. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#charcuterie-board-set
+
+## Day 36 (2027-01-31)
+
+**08:00** · Board: **Gifts for Home Cooks**
+- Image: `pins/products/couples-apron-set.png`
+- Title: Couples Apron Set | Valentine's Gifts for Cooks & Bakers
+- Description: Matching King and Queen kitchen aprons with deep pockets, for couples who cook together. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #giftsforcooks #giftideas #foodiegifts #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#couples-apron-set
+
+**11:00** · Board: **Cookware & Cast Iron**
+- Image: `pins/products/brisket-carving-knife-set.png`
+- Title: Carving Knife Set | Valentine's Gifts for Cooks & Bakers
+- Description: A German steel slicing and boning knife set for brisket, roasts and holiday carving. One of 20 picks in our "Valentine's Gifts for Cooks & Bakers" guide. #castiron #cookware #homecooking #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/#brisket-carving-knife-set
+
+**15:00** · Board: **Gifts for Home Cooks**
+- Image: `pins/valentines-gifts-for-people-who-love-to-cook-list.png`
+- Title: Valentine's Gifts for Cooks & Bakers (Checklist)
+- Description: Save this checklist! Thoughtful Valentine's Day gift ideas for the cook, baker or coffee lover in your life: a milk frother, glass mugs, a pasta maker, a Dutch oven, a cake turntable and more. #giftsforcooks #giftideas #foodiegifts #affiliate
+- Link: https://gadgetpantry.vercel.app/posts/valentines-gifts-for-people-who-love-to-cook/
 
 **18:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/mandoline-slicer.png`
@@ -1090,7 +1154,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Mounts under a cabinet and opens stubborn lids with one hand. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
 - Link: https://www.amazon.com/s?k=under%20cabinet%20jar%20opener&tag=quekaey-site-20
 
-## Day 35 (2027-01-29)
+## Day 37 (2027-02-01)
 
 **08:00** · Board: **Baking Tools & Bakeware**
 - Image: `pins/products/bench-scraper.png`
@@ -1122,7 +1186,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: A round rattan proofing basket with a linen liner for shaping sourdough and artisan loaves. #bakingtools #baking #bakingessentials #affiliate #ad
 - Link: https://www.amazon.com/dp/B0BKLSPBVK?tag=quekaey-site-20
 
-## Day 36 (2027-01-30)
+## Day 38 (2027-02-02)
 
 **08:00** · Board: **Baking Tools & Bakeware**
 - Image: `pins/products/flour-sifter.png`
@@ -1154,7 +1218,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: Three nonstick carbon steel round pans with handles, plus 100 parchment rounds for easy layer cakes. #bakingtools #baking #bakingessentials #affiliate #ad
 - Link: https://www.amazon.com/dp/B0DTHZKGF7?tag=quekaey-site-20
 
-## Day 37 (2027-01-31)
+## Day 39 (2027-02-03)
 
 **08:00** · Board: **Baking Tools & Bakeware**
 - Image: `pins/products/red-silicone-spatulas.png`
@@ -1186,7 +1250,7 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Description: An extra-large absorbent microfiber mat for drying dishes and pans on the counter. Machine washable. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
 - Link: https://www.amazon.com/dp/B07N9JTJ6K?tag=quekaey-site-20
 
-## Day 38 (2027-02-01)
+## Day 40 (2027-02-04)
 
 **08:00** · Board: **Kitchen Gadgets You Need**
 - Image: `pins/products/chainmail-scrubber.png`
@@ -1205,3 +1269,41 @@ Images are in the `site/public/` folder. For each pin: upload the image, paste t
 - Title: Steel Scrubber Pads
 - Description: Stainless scrubbers for rust and stuck-on messes on cookware, grills, ovens and sinks. #kitchengadgets #kitchentools #kitchenhacks #affiliate #ad
 - Link: https://www.amazon.com/dp/B0FWHWB9LQ?tag=quekaey-site-20
+
+**18:00** · Board: **Small Kitchen Appliances**
+- Image: `pins/products/pink-glass-electric-kettle.png`
+- Title: Glass Electric Kettle
+- Description: A 1.8-liter pink glass electric kettle with auto shut-off, an LED light and a 360° base. #airfryer #kitchenappliances #kitchenmusthaves #affiliate #ad
+- Link: https://www.amazon.com/dp/B0F4B22TQW?tag=quekaey-site-20
+
+**21:00** · Board: **Gifts for Home Cooks**
+- Image: `pins/products/cocktail-shaker-set.png`
+- Title: Cocktail Shaker Set
+- Description: A stainless steel bartender kit with a martini shaker, jigger, strainer, bar spoon, muddler and a bamboo stand. #giftsforcooks #giftideas #foodiegifts #affiliate #ad
+- Link: https://www.amazon.com/dp/B08BYJ8KSR?tag=quekaey-site-20
+
+## Day 41 (2027-02-05)
+
+**08:00** · Board: **Small Kitchen Appliances**
+- Image: `pins/products/electric-fondue-pot.png`
+- Title: Electric Fondue Pot
+- Description: An electric chocolate fondue pot with temperature control, a serving tray and 4 forks, for a cozy date night. #airfryer #kitchenappliances #kitchenmusthaves #affiliate #ad
+- Link: https://www.amazon.com/dp/B0B785V2NF?tag=quekaey-site-20
+
+**11:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/bakery-boxes-with-window.png`
+- Title: Bakery Boxes with Window
+- Description: Thirty 6x6x3-inch white bakery boxes with a clear window and stickers, for gifting cookies and treats. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/dp/B08GYG2T2C?tag=quekaey-site-20
+
+**15:00** · Board: **Small Kitchen Appliances**
+- Image: `pins/products/pink-hand-mixer.png`
+- Title: Hand Mixer
+- Description: A light pink 7-speed electric hand mixer with beaters, dough hooks and a whisk. #airfryer #kitchenappliances #kitchenmusthaves #affiliate #ad
+- Link: https://www.amazon.com/dp/B0FVFMFRKR?tag=quekaey-site-20
+
+**18:00** · Board: **Baking Tools & Bakeware**
+- Image: `pins/products/valentine-heart-sprinkles.png`
+- Title: Valentine's Sprinkles
+- Description: A 5-compartment pink, red and white sprinkle mix with hearts, jimmies and nonpareils for Valentine's baking. #bakingtools #baking #bakingessentials #affiliate #ad
+- Link: https://www.amazon.com/dp/B0DMT2VFHS?tag=quekaey-site-20

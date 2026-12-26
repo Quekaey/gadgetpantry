@@ -2,8 +2,8 @@
 import '../styles/global.css';
 import Analytics from '@vercel/analytics/astro';
 import { SITE, CATEGORIES, DISCLOSURE } from '../config';
-interface Props { title?: string; description?: string; seoTitle?: string; seoDescription?: string; image?: string; article?: { published: Date; section?: string } }
-const { title, description = SITE.description, seoTitle, seoDescription, image, article } = Astro.props;
+interface Props { title?: string; ogTitle?: string; description?: string; seoTitle?: string; seoDescription?: string; image?: string; article?: { published: Date; section?: string } }
+const { title, ogTitle, description = SITE.description, seoTitle, seoDescription, image, article } = Astro.props;
 // seoTitle/seoDescription are for Google only. og:title / og:description (Pinterest Rich Pins) keep title/description,
 // so existing pins never change when a guide gets a keyword-rich Google title.
 const fullTitle = seoTitle ?? (title ? `${title} | ${SITE.name}` : `${SITE.name} - ${SITE.tagline}`);
@@ -36,7 +36,7 @@ const navLinks = [
   {article && <meta property="article:author" content={SITE.name} />}
   {article?.section && <meta property="article:section" content={article.section} />}
   <meta property="og:site_name" content={SITE.name} />
-  <meta property="og:title" content={title ?? SITE.name} />
+  <meta property="og:title" content={ogTitle ?? title ?? SITE.name} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
   {ogImage && <meta property="og:image" content={ogImage} />}

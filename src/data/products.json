@@ -1162,5 +1162,154 @@
     "emoji": "🧤",
     "asin": "B08V1MTQG9",
     "blurb": "An 8-piece set of silicone hot handle covers for cast iron pans."
+  },
+  {
+    "id": "heart-cookie-cutter-set",
+    "name": "Heart Cookie Cutter Set, 5 Stainless Steel Cutters",
+    "pinName": "Heart Cookie Cutter Set",
+    "category": "bakeware",
+    "emoji": "🍪",
+    "asin": "B09N1CBKXM",
+    "image": "/photos/products/heart-cookie-cutter-set.jpg",
+    "blurb": "5 stainless steel heart cookie cutters in nested sizes for Valentine's cookies, sandwiches and pancakes."
+  },
+  {
+    "id": "pink-glass-electric-kettle",
+    "name": "Paris Hilton Pink Glass Electric Kettle, 1.8 Liter",
+    "pinName": "Glass Electric Kettle",
+    "category": "small-appliances",
+    "emoji": "🫖",
+    "asin": "B0F4B22TQW",
+    "blurb": "A 1.8-liter pink glass electric kettle with auto shut-off, an LED light and a 360° base."
+  },
+  {
+    "id": "espresso-cups-set",
+    "name": "Espresso Cups Set of 4 with Saucers, Spoons and Stand, Matte Black",
+    "pinName": "Espresso Cups Set",
+    "category": "coffee",
+    "emoji": "☕",
+    "asin": "B0D4LV5NCJ",
+    "image": "/photos/products/espresso-cups-set.jpg",
+    "blurb": "Four matte black 3-ounce stackable espresso cups with saucers, spoons and a metal stand."
+  },
+  {
+    "id": "heart-handle-mugs",
+    "name": "Heart Handle Mugs, Set of 2, 14.5 oz",
+    "pinName": "Heart Handle Mugs",
+    "category": "gifts",
+    "emoji": "❤️",
+    "asin": "B0FVDXDPB6",
+    "blurb": "Two 14.5-ounce ceramic mugs with red heart-shaped handles, a sweet Valentine's gift."
+  },
+  {
+    "id": "couples-apron-set",
+    "name": "King & Queen Matching Couples Apron Set",
+    "pinName": "Couples Apron Set",
+    "category": "gifts",
+    "emoji": "👩‍🍳",
+    "asin": "B0C9CQVDR6",
+    "blurb": "Matching King and Queen kitchen aprons with deep pockets, for couples who cook together."
+  },
+  {
+    "id": "cocktail-shaker-set",
+    "name": "Cocktail Shaker Bar Set with Stand",
+    "pinName": "Cocktail Shaker Set",
+    "category": "gifts",
+    "emoji": "🍸",
+    "asin": "B08BYJ8KSR",
+    "blurb": "A stainless steel bartender kit with a martini shaker, jigger, strainer, bar spoon, muddler and a bamboo stand."
+  },
+  {
+    "id": "champagne-flutes",
+    "name": "JoyJolt Layla Crystal Champagne Flutes, Set of 4",
+    "pinName": "Crystal Champagne Flutes",
+    "category": "gifts",
+    "emoji": "🥂",
+    "asin": "B078JLQJJR",
+    "image": "/photos/products/champagne-flutes.jpg",
+    "blurb": "Four elegant 6.7-ounce crystal champagne flutes for toasts, mimosas and celebrations."
+  },
+  {
+    "id": "brisket-carving-knife-set",
+    "name": "Cutluxe Carving Knife Set, Slicing & Boning Knife",
+    "pinName": "Carving Knife Set",
+    "category": "cookware",
+    "emoji": "🔪",
+    "asin": "B0CB6MR12S",
+    "blurb": "A German steel slicing and boning knife set for brisket, roasts and holiday carving."
+  },
+  {
+    "id": "charcuterie-board-set",
+    "name": "Elite Snacker Acacia Charcuterie Board Set with Knives",
+    "pinName": "Charcuterie Board Set",
+    "category": "gifts",
+    "emoji": "🧀",
+    "asin": "B0D88G63TV",
+    "blurb": "A large acacia wood charcuterie board set with magnetic heart, circle and square pieces, 4 knives and 3 dishes."
+  },
+  {
+    "id": "electric-fondue-pot",
+    "name": "Electric Chocolate Fondue Pot Set with Forks",
+    "pinName": "Electric Fondue Pot",
+    "category": "small-appliances",
+    "emoji": "🍫",
+    "asin": "B0B785V2NF",
+    "blurb": "An electric chocolate fondue pot with temperature control, a serving tray and 4 forks, for a cozy date night."
+  },
+  {
+    "id": "bakery-boxes-with-window",
+    "name": "White Bakery Boxes with Window, 30 Pack",
+    "pinName": "Bakery Boxes with Window",
+    "category": "bakeware",
+    "emoji": "📦",
+    "asin": "B08GYG2T2C",
+    "image": "/photos/products/bakery-boxes-with-window.jpg",
+    "blurb": "Thirty 6x6x3-inch white bakery boxes with a clear window and stickers, for gifting cookies and treats."
+  },
+  {
+    "id": "pink-hand-mixer",
+    "name": "Pink Electric Hand Mixer, 7 Speeds",
+    "pinName": "Hand Mixer",
+    "category": "small-appliances",
+    "emoji": "🎂",
+    "asin": "B0FVFMFRKR",
+    "blurb": "A light pink 7-speed electric hand mixer with beaters, dough hooks and a whisk."
+  },
+  {
+    "id": "valentine-heart-sprinkles",
+    "name": "Valentine's Heart Sprinkles Mix, Pink, Red and White",
+    "pinName": "Valentine's Sprinkles",
+    "category": "bakeware",
+    "emoji": "💗",
+    "asin": "B0DMT2VFHS",
+    "image": "/photos/products/valentine-heart-sprinkles.jpg",
+    "blurb": "A 5-compartment pink, red and white sprinkle mix with hearts, jimmies and nonpareils for Valentine's baking."
+  },
+  {
+    "id": "heart-ramekins",
+    "name": "Paris Hilton Pink Heart Ramekins, Set of 4",
+    "pinName": "Pink Heart Ramekins",
+    "category": "bakeware",
+    "emoji": "💕",
+    "asin": "B0C1WB1DH9",
+    "blurb": "Four pink heart-shaped ceramic ramekins for mini desserts, dips and lava cakes."
+  },
+  {
+    "id": "heart-cast-iron-skillet",
+    "name": "Paris Hilton Heart Cast Iron Skillet, 10 Inch",
+    "pinName": "Heart Cast Iron Skillet",
+    "category": "cookware",
+    "emoji": "🍳",
+    "asin": "B0FCNL37VS",
+    "blurb": "A pre-seasoned 10-inch heart-shaped cast iron skillet for Valentine's breakfasts and skillet desserts."
+  },
+  {
+    "id": "heart-mini-waffle-maker",
+    "name": "Dash Heart Mini Waffle Maker, Red",
+    "pinName": "Heart Mini Waffle Maker",
+    "category": "small-appliances",
+    "emoji": "🧇",
+    "asin": "B07MY24CML",
+    "blurb": "A red mini waffle maker that makes 4-inch heart-shaped waffles."
   }
 ]

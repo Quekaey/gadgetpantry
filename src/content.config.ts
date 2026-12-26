@@ -26,6 +26,7 @@ const posts = defineCollection({
     title: z.string(),
     description: z.string(),
     seoTitle: z.string().optional(),       // Google-only <title> (keyword-rich). Pinterest/og:title keeps `title`
+    ogTitle: z.string().optional(),        // keeps an older title for Pinterest Rich Pins when the page title changes
     seoDescription: z.string().optional(), // Google-only meta description. og:description keeps `description`
     category: z.enum(categories),
     date: z.coerce.date(),
