@@ -30,7 +30,7 @@ export const CATEGORIES = [
 export const POPULAR = [
   'coffee-station-essentials',
   'meal-prep-must-haves',
-  'kitchen-cleaning-gadgets-worth-having',
+  'kitchen-upgrades-on-a-budget',
   'kitchen-organization-ideas',
 ];
 
