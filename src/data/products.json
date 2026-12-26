@@ -1311,5 +1311,200 @@
     "emoji": "🧇",
     "asin": "B07MY24CML",
     "blurb": "A red mini waffle maker that makes 4-inch heart-shaped waffles."
+  },
+  {
+    "id": "under-cabinet-lights",
+    "name": "Wireless Motion Sensor Under Cabinet LED Lights, Rechargeable",
+    "pinName": "Wireless Under Cabinet Lights",
+    "category": "upgrades",
+    "emoji": "💡",
+    "asin": "B0FBRPPT5L",
+    "blurb": "Stick-on rechargeable LED light bars with a motion sensor, no wiring needed under cabinets or shelves."
+  },
+  {
+    "id": "matte-black-cabinet-pulls",
+    "name": "Ravinte Matte Black Cabinet Pulls, T-Bar Handles",
+    "pinName": "Matte Black Cabinet Pulls",
+    "category": "upgrades",
+    "emoji": "🚪",
+    "asin": "B07SPXKNXN",
+    "blurb": "Matte black T-bar pulls that refresh cabinet doors and drawers in an afternoon.",
+    "image": "/photos/products/matte-black-cabinet-pulls.jpg"
+  },
+  {
+    "id": "peel-and-stick-backsplash",
+    "name": "Art3d Peel and Stick Backsplash Tiles, Linear Marble Mosaic",
+    "pinName": "Peel and Stick Backsplash Tiles",
+    "category": "upgrades",
+    "emoji": "🧱",
+    "asin": "B0F7KL7PCT",
+    "blurb": "Peel-and-stick linear mosaic tiles in a beige, white and grey marble look, renter friendly."
+  },
+  {
+    "id": "touchless-soap-dispenser",
+    "name": "Secura Touchless Automatic Soap Dispenser, Chrome",
+    "pinName": "Touchless Soap Dispenser",
+    "category": "upgrades",
+    "emoji": "🧼",
+    "asin": "B078XDFDPY",
+    "blurb": "A chrome automatic soap dispenser with a motion sensor for the kitchen sink."
+  },
+  {
+    "id": "washable-runner-rug",
+    "name": "Washable Vintage Kitchen Runner Rug, Non-Slip",
+    "pinName": "Washable Kitchen Runner Rug",
+    "category": "upgrades",
+    "emoji": "🟫",
+    "asin": "B0CB38QLRG",
+    "blurb": "A beige vintage-style runner rug with a non-slip back that can go in the washer."
+  },
+  {
+    "id": "appliance-sliders",
+    "name": "Adhesive Appliance Sliders for Kitchen Countertops",
+    "pinName": "Appliance Sliders",
+    "category": "upgrades",
+    "emoji": "🛞",
+    "asin": "B0DKNPMD37",
+    "blurb": "Stick-on rolling sliders that let you move heavy countertop appliances in and out easily."
+  },
+  {
+    "id": "wall-pot-rack",
+    "name": "VyGrow Wall-Mounted Pot Rack with Hooks, 2-Tier",
+    "pinName": "Wall-Mounted Pot Rack",
+    "category": "upgrades",
+    "emoji": "🍳",
+    "asin": "B0CJLR2RRC",
+    "blurb": "A black 2-tier wall pot rack with hooks for hanging pans, pots and utensils."
+  },
+  {
+    "id": "weighted-paper-towel-holder",
+    "name": "Stainless Steel Weighted Paper Towel Holder, Countertop",
+    "pinName": "Paper Towel Holder",
+    "category": "upgrades",
+    "emoji": "🧻",
+    "asin": "B0C5HKYLKP",
+    "blurb": "A weighted stainless steel countertop paper towel holder that tears one-handed."
+  },
+  {
+    "id": "wood-floating-shelves",
+    "name": "BAYKA Rustic Wood Floating Shelves",
+    "pinName": "Wood Floating Shelves",
+    "category": "upgrades",
+    "emoji": "🪵",
+    "asin": "B0DZWXJ9VZ",
+    "blurb": "Rustic brown wood floating shelves for open kitchen storage and decor.",
+    "image": "/photos/products/wood-floating-shelves.jpg"
+  },
+  {
+    "id": "magnetic-knife-strip",
+    "name": "HOSHANHO Magnetic Knife Strip, Acacia Wood",
+    "pinName": "Magnetic Knife Strip",
+    "category": "upgrades",
+    "emoji": "🔪",
+    "asin": "B0921NX1WJ",
+    "blurb": "A dark acacia wood magnetic knife strip that frees up drawer and counter space.",
+    "image": "/photos/products/magnetic-knife-strip.jpg"
+  },
+  {
+    "id": "plug-in-pendant-lights",
+    "name": "Plug-In Pendant Lights, White Cone Shade",
+    "pinName": "Plug-In Pendant Lights",
+    "category": "upgrades",
+    "emoji": "💡",
+    "asin": "B0F5BQY1TP",
+    "blurb": "White cone pendant lights with a plug-in cord, no electrician needed."
+  },
+  {
+    "id": "glass-canisters-bamboo-lids",
+    "name": "Glass Canisters with Bamboo Lids, Set of 5",
+    "pinName": "Glass Canisters with Bamboo Lids",
+    "category": "upgrades",
+    "emoji": "🫙",
+    "asin": "B07WTRZWC3",
+    "blurb": "A set of 5 glass jars with bamboo lids for flour, sugar, pasta and snacks.",
+    "image": "/photos/products/glass-canisters-bamboo-lids.jpg"
+  },
+  {
+    "id": "two-tier-fruit-basket",
+    "name": "2-Tier Wire Fruit Basket, Black",
+    "pinName": "2-Tier Fruit Basket",
+    "category": "upgrades",
+    "emoji": "🍎",
+    "asin": "B0F3WVWFDZ",
+    "blurb": "A black 2-tier wire basket that keeps fruit and veggies off the counter."
+  },
+  {
+    "id": "travertine-tray",
+    "name": "Travertine Tray, Rectangle, Cream",
+    "pinName": "Travertine Tray",
+    "category": "upgrades",
+    "emoji": "🪨",
+    "asin": "B0C4KQF1V8",
+    "blurb": "A cream travertine stone tray for counter decor, soap by the sink or a candle.",
+    "image": "/photos/products/travertine-tray.jpg"
+  },
+  {
+    "id": "indoor-herb-garden",
+    "name": "Ahopegarden Indoor Herb Garden Kit with LED Grow Light",
+    "pinName": "Indoor Herb Garden Kit",
+    "category": "upgrades",
+    "emoji": "🌿",
+    "asin": "B0B6BB4TVC",
+    "blurb": "A hydroponic indoor herb garden with an LED grow light for fresh herbs on the counter."
+  },
+  {
+    "id": "cordless-table-lamps",
+    "name": "Cordless Rechargeable Table Lamps, Black",
+    "pinName": "Cordless Table Lamps",
+    "category": "upgrades",
+    "emoji": "🛋️",
+    "asin": "B0BR3R7GHN",
+    "blurb": "Black rechargeable cordless lamps that add warm light to a counter or coffee bar."
+  },
+  {
+    "id": "step-trash-can",
+    "name": "EKO Step Trash Can, Matte Black",
+    "pinName": "Step Trash Can",
+    "category": "upgrades",
+    "emoji": "🗑️",
+    "asin": "B0B7CCNT61",
+    "blurb": "A matte black kitchen step trash can with a lid and foot pedal."
+  },
+  {
+    "id": "ceramic-utensil-holder",
+    "name": "Nucookery Ceramic Utensil Holder, Sand",
+    "pinName": "Ceramic Utensil Holder",
+    "category": "upgrades",
+    "emoji": "🥄",
+    "asin": "B0CGJ1SRB3",
+    "blurb": "A sand-colored ceramic utensil crock that keeps spatulas and spoons by the stove.",
+    "image": "/photos/products/ceramic-utensil-holder.jpg"
+  },
+  {
+    "id": "tiered-serving-tray",
+    "name": "MALACASA 3-Tier Porcelain Serving Tray, White",
+    "pinName": "3-Tier Serving Tray",
+    "category": "upgrades",
+    "emoji": "🍰",
+    "asin": "B0D2V4XM3D",
+    "blurb": "A white porcelain 3-tier rectangular stand for fruit, desserts or counter display."
+  },
+  {
+    "id": "roll-up-dish-rack",
+    "name": "Roll-Up Dish Drying Rack, Over the Sink, Black",
+    "pinName": "Roll-Up Dish Drying Rack",
+    "category": "upgrades",
+    "emoji": "🍽️",
+    "asin": "B0BPXSBYWD",
+    "blurb": "A black roll-up rack that sits over the sink for drying dishes and rolls away after."
+  },
+  {
+    "id": "pull-down-kitchen-faucet",
+    "name": "FORIOUS Kitchen Faucet with Pull Down Sprayer, Brushed Nickel",
+    "pinName": "Pull-Down Kitchen Faucet",
+    "category": "upgrades",
+    "emoji": "🚰",
+    "asin": "B07Y4Y88Y6",
+    "blurb": "A brushed nickel kitchen faucet with a pull-down sprayer."
   }
 ]

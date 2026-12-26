@@ -23,6 +23,7 @@ export const CATEGORIES = [
   { slug: 'organization', image: '/photos/categories/organization.jpg', board: 'Kitchen Organization Ideas', name: 'Kitchen Organization', emoji: '🗄️', blurb: 'Storage and organizers for a tidy kitchen.' },
   { slug: 'coffee', image: '/photos/categories/coffee.jpg', board: 'Coffee Station Ideas', name: 'Coffee Station', emoji: '☕', blurb: 'Coffee bar essentials, from grinders and frothers to organizers and mugs.' },
   { slug: 'gifts', image: '/photos/categories/gifts.jpg', board: 'Gifts for Home Cooks', name: 'Gifts for Cooks', emoji: '🎁', blurb: 'Gift ideas the home cook in your life will actually use.' },
+  { slug: 'upgrades', image: '/photos/categories/upgrades.jpg', board: 'Kitchen Upgrades', name: 'Kitchen Upgrades', emoji: '✨', blurb: 'Budget, renter-friendly upgrades: lighting, hardware, shelves and counter decor.' },
 ] as const;
 
 // Homepage "Trending on Pinterest" guides, in order. Update these from the Pinterest analytics (top pins).

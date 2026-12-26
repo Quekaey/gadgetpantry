@@ -2,7 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob, file } from 'astro/loaders';
 import { z } from 'astro/zod';
 
-const categories = ['small-appliances', 'gadgets', 'cookware', 'bakeware', 'organization', 'coffee', 'gifts'] as const;
+const categories = ['small-appliances', 'gadgets', 'cookware', 'bakeware', 'organization', 'coffee', 'gifts', 'upgrades'] as const;
 
 const products = defineCollection({
   loader: file('src/data/products.json'),
