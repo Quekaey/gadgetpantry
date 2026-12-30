@@ -43,7 +43,7 @@ for (const pin of batch.pins) {
 
   const overlay = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500">
     <rect x="0" y="${panelTop}" width="1000" height="${1500 - panelTop}" rx="56" fill="#fbf7f0"/>
-    <text x="500" y="${ey}" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#c2502e" letter-spacing="6">${esc(batch.eyebrow)}</text>
+    <text x="500" y="${ey}" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#c2502e" letter-spacing="6">${esc(pin.eyebrow ?? batch.eyebrow)}</text>
     ${title}
     <text x="500" y="${hy}" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="40" fill="#6f665b">${esc(pin.hook)}</text>
     <rect x="310" y="${pillY}" width="380" height="70" rx="35" fill="#2b2620"/>
