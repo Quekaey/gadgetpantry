@@ -1565,7 +1565,8 @@
     "emoji": "🧲",
     "asin": "B0C3H9MJQV",
     "blurb": "Four black magnetic shelves that stick to the side of the fridge for spices and seasonings.",
-    "board": "Fridge Organization"
+    "board": "Fridge Organization",
+    "image": "/photos/products/magnetic-fridge-spice-rack.jpg"
   },
   {
     "id": "produce-saver-containers",
@@ -1575,7 +1576,8 @@
     "emoji": "🍓",
     "asin": "B0B27MDKXD",
     "blurb": "Five lidded produce containers with removable colander baskets to keep berries and veggies fresh longer.",
-    "board": "Fridge Organization"
+    "board": "Fridge Organization",
+    "image": "/photos/products/produce-saver-containers.jpg"
   },
   {
     "id": "berry-keeper-containers",
@@ -1585,7 +1587,8 @@
     "emoji": "🫐",
     "asin": "B0BY1PBQRD",
     "blurb": "Four smaller airtight containers with colander inserts for berries, grapes and cut fruit.",
-    "board": "Fridge Organization"
+    "board": "Fridge Organization",
+    "image": "/photos/products/berry-keeper-containers.jpg"
   },
   {
     "id": "herb-keeper",
@@ -1595,7 +1598,8 @@
     "emoji": "🌿",
     "asin": "B0D186KL7F",
     "blurb": "A tall herb keeper with a water reservoir that keeps parsley, cilantro and dill fresh in the fridge.",
-    "board": "Fridge Organization"
+    "board": "Fridge Organization",
+    "image": "/photos/products/herb-keeper.jpg"
   },
   {
     "id": "rolling-egg-holder",
@@ -1615,7 +1619,8 @@
     "emoji": "🍱",
     "asin": "B0GRTKQBCN",
     "blurb": "Ten airtight glass containers in 2 sizes with gray locking lids, for leftovers and meal prep.",
-    "board": "Fridge Organization"
+    "board": "Fridge Organization",
+    "image": "/photos/products/glass-food-storage-containers.jpg"
   },
   {
     "id": "fridge-drink-organizer",
@@ -1655,7 +1660,8 @@
     "emoji": "🫗",
     "asin": "B0DGCVK1JL",
     "blurb": "A 2-quart glass mason jar pitcher with a leak-proof pour spout lid for iced tea, cold brew and lemonade.",
-    "board": "Fridge Organization"
+    "board": "Fridge Organization",
+    "image": "/photos/products/mason-jar-pitcher.jpg"
   },
   {
     "id": "food-packet-organizer-bins",
@@ -1704,6 +1710,7 @@
     "category": "organization",
     "emoji": "🗂️",
     "asin": "B0B1M6ML2J",
-    "blurb": "A 25-piece set of clear drawer trays in 4 sizes for kitchen utensils, gadgets or a junk drawer."
+    "blurb": "A 25-piece set of clear drawer trays in 4 sizes for kitchen utensils, gadgets or a junk drawer.",
+    "image": "/photos/products/clear-drawer-organizer-set.jpg"
   }
 ]
