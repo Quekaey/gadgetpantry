@@ -1,4 +1,4 @@
-// "Why It's Worth It" text-only product pins (1000x1500): product name, 2 facts, Shop on Amazon button.
+// "Why It's Worth It" text-only product pins (1000x1500): product name, 2 facts, "Available on Amazon" label (not a fake button: on Pinterest only the Visit button is clickable).
 // Usage: node scripts/make-why-pins.mjs "../Ready to Post/19 Why It's Worth It/Fridge Organization"
 // Reads why.json in that folder: { "board": "...", "pins": [{ "file", "id", "facts": ["...", "..."], "title"? }] }
 // Facts must come from the product listing. No prices and no claims we can't back up.
@@ -61,8 +61,11 @@ for (const pin of cfg.pins) {
     <text x="500" y="${labelY}" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#c2502e" letter-spacing="7">WHY IT'S WORTH IT</text>
     ${title}
     ${cards}
-    <rect x="270" y="${pillY}" width="460" height="92" rx="46" fill="#2b2620"/>
-    <text x="500" y="${pillY + 60}" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="36" fill="#fbf7f0" letter-spacing="2">SHOP ON AMAZON  →</text>
+    <line x1="230" y1="${pillY + 8}" x2="470" y2="${pillY + 8}" stroke="#e2b9a6" stroke-width="3" stroke-linecap="round"/>
+    <line x1="530" y1="${pillY + 8}" x2="770" y2="${pillY + 8}" stroke="#e2b9a6" stroke-width="3" stroke-linecap="round"/>
+    <rect x="490" y="${pillY - 2}" width="20" height="20" transform="rotate(45 500 ${pillY + 8})" fill="#c2502e"/>
+    <text x="500" y="${pillY + 76}" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="42" fill="#c2502e" letter-spacing="6">AVAILABLE ON AMAZON</text>
+    <text x="500" y="${pillY + 134}" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="38" fill="#6f665b">Tap “Visit” to see photos and reviews</text>
     <rect y="1380" width="${W}" height="120" fill="#c2502e"/>
     <text x="500" y="1455" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="36" fill="#fff" letter-spacing="4">THE GADGET PANTRY</text>
   </svg>`;
