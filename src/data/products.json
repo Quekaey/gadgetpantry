@@ -407,6 +407,15 @@
     "image": "/photos/products/vegetable-chopper.jpg"
   },
   {
+    "id": "pepper-corer",
+    "name": "2 in 1 Bell Pepper Corer and Seed Remover",
+    "pinName": "Bell Pepper Corer",
+    "category": "gadgets",
+    "emoji": "🫑",
+    "asin": "B0DP8SZNHR",
+    "blurb": "A 2 in 1 tool that cuts and deseeds bell peppers, so there are no messy seeds on the cutting board."
+  },
+  {
     "id": "magnetic-measuring-spoons",
     "name": "Spring Chef Magnetic Measuring Spoons (Set of 8)",
     "category": "bakeware",
