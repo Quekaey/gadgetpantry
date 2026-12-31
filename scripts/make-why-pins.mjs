@@ -25,11 +25,11 @@ function wrap(text, max) {
 
 for (const pin of cfg.pins) {
   const p = byId[pin.id];
-  if (!p) throw new Error(`Unknown product id: ${pin.id}`);
+  if (!p && !pin.title) throw new Error(`Unknown product id: ${pin.id} (add a "title" for products not on the site)`);
   if (!pin.facts || pin.facts.length < 1 || pin.facts.length > 2) throw new Error(`${pin.id}: give 1 or 2 facts`);
   let size = 104, max = 15;
-  let lines = wrap(pin.title ?? p.pinName ?? p.name, max);
-  if (lines.length > 3) { size = 80; max = 19; lines = wrap(pin.title ?? p.pinName ?? p.name, max); }
+  let lines = wrap(pin.title ?? p?.pinName ?? p?.name, max);
+  if (lines.length > 3) { size = 80; max = 19; lines = wrap(pin.title ?? p?.pinName ?? p?.name, max); }
   const lh = size * 1.08;
 
   // Fact cards: each fact wraps to at most 2 lines.
