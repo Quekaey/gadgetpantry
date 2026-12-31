@@ -6,6 +6,7 @@
 // --music: a ROYALTY-FREE track you have the rights to (e.g. Pixabay Music). It is trimmed to the video, faded in/out and kept soft.
 // carousel.json: same format as make-tiktok-carousel.mjs (photos are relative to the json file).
 // Writes <folder>/video.mp4. Needs ffmpeg on PATH.
+// Optional: --json other.json reads that file instead and writes other.mp4. A slide can set "dur" (seconds) to override the default length.
 import sharp from 'sharp';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -13,12 +14,15 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
 const argv = process.argv.slice(2);
+const ji = argv.indexOf('--json');
+const jsonName = ji >= 0 ? argv.splice(ji, 2)[1] : 'carousel.json';
 const mi = argv.indexOf('--music');
 const music = mi >= 0 ? path.resolve(argv.splice(mi, 2)[1]) : null;
 if (music && !fs.existsSync(music)) throw new Error('Music file not found: ' + music);
 const dir = path.resolve(argv[0] ?? '.');
 const D = Number(argv[1] ?? 3);
-const cfg = JSON.parse(fs.readFileSync(path.join(dir, 'carousel.json'), 'utf8'));
+const cfg = JSON.parse(fs.readFileSync(path.join(dir, jsonName), 'utf8'));
+const outName = jsonName === 'carousel.json' ? 'video.mp4' : jsonName.replace(/\.json$/, '.mp4');
 const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'vpin-'));
 
 const W = 1080, H = 1920, PHOTO_H = 1180, PANEL_TOP = 1120, FPS = 30, T = 0.6;
@@ -70,7 +74,7 @@ const MOVES = [
 const TRANSITIONS = ['smoothleft', 'circleopen', 'slideup', 'smoothright', 'wipeleft', 'fadeblack', 'smoothup', 'circleclose'];
 
 const n = cfg.slides.length;
-const durs = cfg.slides.map((_, i) => (i === 0 ? D + 0.6 : i === n - 1 ? D + 1.4 : D));
+const durs = cfg.slides.map((s, i) => s.dur ?? (i === 0 ? D + 0.6 : i === n - 1 ? D + 1.4 : D));
 const total = durs.reduce((a, b) => a + b, 0) - T * (n - 1);
 const args = ['-y'];
 const f = [];
@@ -114,7 +118,7 @@ if (music) {
   audioMap = ['-map', '[aud]', '-c:a', 'aac', '-b:a', '160k'];
 }
 args.push('-filter_complex', f.join(';'), '-map', '[out]', ...audioMap, '-r', String(FPS), '-t', total.toFixed(2),
-  '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(dir, 'video.mp4'));
+  '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(dir, outName));
 execFileSync('ffmpeg', args, { stdio: ['ignore', 'ignore', 'pipe'] });
 fs.rmSync(TMP, { recursive: true, force: true });
-console.log(`made video.mp4: ${n} slides, about ${total.toFixed(1)}s`);
+console.log(`made ${outName}: ${n} slides, about ${total.toFixed(1)}s`);
