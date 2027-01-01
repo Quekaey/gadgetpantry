@@ -116,6 +116,14 @@ function body(f) {
       </div>
       <p class="note">${esc(f.note)} For flour, spoon into the cup and level off.</p>`);
   }
+  if (f.swaps) {
+    const rows = f.swaps.map((g) => `<tr class="group"><td colspan="2">${esc(g.name)}</td></tr>` +
+      g.rows.map(([a, b]) => `<tr><td style="width:2.25in;font-weight:600">${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')).join('');
+    return page(`${head(f, 'Out of something? Find it on the left and use the swap on the right.')}
+      <table style="font-size:10.2pt"><tr><th>Instead of</th><th>Use this</th></tr>${rows}</table>
+      <p class="note">${esc(f.note)}</p>
+      <div class="tips">${f.tips.slice(1).map((t) => `<p>• ${esc(t)}</p>`).join('')}</div>`);
+  }
   if (f.slug === 'meat-temperature-guide') {
     return page(`${head(f, 'Safe minimum internal temperatures (USDA guidelines).')}
       ${table(f.safe)}<p class="note">${esc(f.safe.note)}</p>

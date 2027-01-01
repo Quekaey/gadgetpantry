@@ -81,12 +81,13 @@
   },
   {
     "id": "bench-scraper",
-    "name": "Stainless Bench Scraper",
+    "name": "OXO Good Grips Stainless Steel Bench Scraper & Chopper",
     "category": "bakeware",
     "emoji": "🍞",
     "blurb": "Scoop chopped veg, divide dough and clean the counter with one tool.",
-    "search": "stainless steel bench scraper",
-    "image": "/photos/products/bench-scraper.jpg"
+    "image": "/photos/products/bench-scraper.jpg",
+    "pinName": "Bench Scraper",
+    "asin": "B00004OCNJ"
   },
   {
     "id": "digital-scale",
@@ -1162,6 +1163,178 @@
     "asin": "B09H4KM229",
     "image": "/photos/products/ceramic-baking-sheet-set.jpg",
     "blurb": "Three ceramic nonstick sheet pans for cookies, roasted veggies and sheet-pan dinners."
+  },
+  {
+    "id": "glass-measuring-cups-with-lids",
+    "name": "MCIRCO Glass Measuring Cups with Lids (1, 2 and 4 Cup)",
+    "pinName": "Glass Measuring Cups with Lids",
+    "category": "bakeware",
+    "emoji": "🥛",
+    "asin": "B0BS8ZTQFL",
+    "blurb": "Nesting glass liquid measuring cups in 1, 2 and 4 cup sizes, each with a handle and a lid.",
+    "board": "Baking Tools & Bakeware",
+    "image": "/photos/products/glass-measuring-cups-with-lids.jpg"
+  },
+  {
+    "id": "probe-thermometer-timer",
+    "name": "TempPro Digital Probe Thermometer with Timer",
+    "pinName": "Probe Thermometer with Timer",
+    "category": "gadgets",
+    "emoji": "🌡️",
+    "asin": "B017613C3C",
+    "blurb": "A large-display digital food thermometer with a stainless steel probe and a built-in clock timer, for the oven, smoker, grill and candy.",
+    "board": "Baking Tools & Bakeware"
+  },
+  {
+    "id": "magnetic-kitchen-timer",
+    "name": "TempPro TM02 Magnetic Dual Kitchen Timer",
+    "pinName": "Magnetic Kitchen Timer",
+    "category": "gadgets",
+    "emoji": "⏲️",
+    "asin": "B07MK1YZ2G",
+    "blurb": "A magnetic digital timer that runs two countdowns at once, with a backlit display and adjustable alarm volume.",
+    "board": "Baking Tools & Bakeware"
+  },
+  {
+    "id": "baking-pan-9x13",
+    "name": "USA Pan Nonstick 9 x 13 Inch Cake Pan",
+    "pinName": "9x13 Baking Pan",
+    "category": "bakeware",
+    "emoji": "🍰",
+    "asin": "B0029JOC6I",
+    "blurb": "A 9 x 13 inch nonstick rectangular pan for sheet cakes, brownies and bar cookies.",
+    "board": "Baking Tools & Bakeware",
+    "image": "/photos/products/baking-pan-9x13.jpg"
+  },
+  {
+    "id": "square-baking-pan-8x8",
+    "name": "USA Pan Nonstick 8 Inch Square Cake Pan",
+    "pinName": "8x8 Baking Pan",
+    "category": "bakeware",
+    "emoji": "🍫",
+    "asin": "B0029JMMRE",
+    "blurb": "An 8 inch square nonstick pan in aluminized steel for brownies, cornbread and small cakes.",
+    "board": "Baking Tools & Bakeware",
+    "image": "/photos/products/square-baking-pan-8x8.jpg"
+  },
+  {
+    "id": "glass-pie-dish",
+    "name": "Pyrex 9 Inch Glass Pie Plate",
+    "pinName": "Glass Pie Dish",
+    "category": "bakeware",
+    "emoji": "🥧",
+    "asin": "B007ZHHBG2",
+    "blurb": "A clear 9 inch glass pie plate for pies, quiches and tarts. You can see the bottom crust brown.",
+    "board": "Baking Tools & Bakeware",
+    "image": "/photos/products/glass-pie-dish.jpg"
+  },
+  {
+    "id": "springform-pan",
+    "name": "9 Inch Nonstick Springform Pan with Removable Bottom",
+    "pinName": "Springform Pan",
+    "category": "bakeware",
+    "emoji": "🍰",
+    "asin": "B01N349SON",
+    "blurb": "A 9 inch nonstick carbon steel springform pan with a removable bottom, for cheesecakes and tarts.",
+    "board": "Baking Tools & Bakeware",
+    "image": "/photos/products/springform-pan.jpg"
+  },
+  {
+    "id": "bundt-pan",
+    "name": "Wilton Gold Nonstick Fluted Tube Pan (9.49 in)",
+    "pinName": "Bundt Pan",
+    "category": "bakeware",
+    "emoji": "🍩",
+    "asin": "B004EBK7TK",
+    "blurb": "A gold nonstick steel fluted tube pan that gives a plain cake a pretty shape. Dishwasher safe.",
+    "board": "Baking Tools & Bakeware",
+    "image": "/photos/products/bundt-pan.jpg"
+  },
+  {
+    "id": "pastry-mat-with-measurements",
+    "name": "Silicone Pastry Mat with Measurements (28 x 20 in)",
+    "pinName": "Pastry Mat with Measurements",
+    "category": "bakeware",
+    "emoji": "📏",
+    "asin": "B0F1SLYH15",
+    "blurb": "An extra-large 28 x 20 inch nonslip silicone mat with measurements, for rolling pie crust, cookies and bread dough.",
+    "board": "Baking Tools & Bakeware",
+    "image": "/photos/products/pastry-mat-with-measurements.jpg"
+  },
+  {
+    "id": "parchment-paper-sheets",
+    "name": "SMARTAKE Parchment Paper Sheets, 12 x 16 in (200 Pieces)",
+    "pinName": "Parchment Paper Sheets",
+    "category": "bakeware",
+    "emoji": "📄",
+    "asin": "B07H79KX8W",
+    "blurb": "200 pre-cut unbleached 12 x 16 inch parchment sheets, oven safe up to 450°F. No rolling, no cutting.",
+    "board": "Baking Tools & Bakeware",
+    "image": "/photos/products/parchment-paper-sheets.jpg"
+  },
+  {
+    "id": "pastry-blender",
+    "name": "Spring Chef Dough Blender and Pastry Cutter",
+    "pinName": "Pastry Blender",
+    "category": "bakeware",
+    "emoji": "🥐",
+    "asin": "B01CX1RIMQ",
+    "blurb": "A hand pastry blender with stainless steel blades for cutting cold butter into flour for biscuits, scones and pie crust.",
+    "board": "Baking Tools & Bakeware"
+  },
+  {
+    "id": "pastry-cutter-set",
+    "name": "Pastry Cutter, Biscuit Cutter and Dough Scraper Set (5 Pieces)",
+    "pinName": "Pastry Cutter Set",
+    "category": "bakeware",
+    "emoji": "🍪",
+    "asin": "B08BZ7VMLP",
+    "blurb": "A 5-piece set for biscuits and pie: a pastry blender, dough scraper, biscuit cutter and pastry mat.",
+    "board": "Baking Tools & Bakeware"
+  },
+  {
+    "id": "cake-decorating-kit",
+    "name": "Piping Bags and Tips Cake Decorating Kit (124 Pieces)",
+    "pinName": "Cake Decorating Kit",
+    "category": "bakeware",
+    "emoji": "🧁",
+    "asin": "B0CGNZ7BGR",
+    "blurb": "A 124-piece kit with 100 piping bags, 16 piping tips, a reusable bag, 3 cake scrapers, couplers and bag ties.",
+    "board": "Baking Tools & Bakeware",
+    "image": "/photos/products/cake-decorating-kit.jpg"
+  },
+  {
+    "id": "cake-turntable-set",
+    "name": "Kootek 12 in Cake Turntable Set with Spatulas and Scrapers",
+    "pinName": "Cake Turntable Set",
+    "category": "bakeware",
+    "emoji": "🎂",
+    "asin": "B072X63HQQ",
+    "blurb": "A 12 inch aluminum rotating cake stand with 2 icing spatulas and 3 scrapers, for smooth frosting.",
+    "board": "Baking Tools & Bakeware",
+    "image": "/photos/products/cake-turntable-set.jpg"
+  },
+  {
+    "id": "disposable-piping-bags",
+    "name": "Disposable Piping Bags, 12 in (100 Count)",
+    "pinName": "Disposable Piping Bags",
+    "category": "bakeware",
+    "emoji": "🍦",
+    "asin": "B07QK2BH7Z",
+    "blurb": "100 thick, clear 12 inch piping bags for frosting cakes and decorating cookies. Toss them when you are done.",
+    "board": "Baking Tools & Bakeware",
+    "image": "/photos/products/disposable-piping-bags.jpg"
+  },
+  {
+    "id": "cake-leveler",
+    "name": "Wilton Adjustable Cake Leveler (12 x 6.25 in)",
+    "pinName": "Cake Leveler",
+    "category": "bakeware",
+    "emoji": "🍰",
+    "asin": "B007E8KCFY",
+    "blurb": "An adjustable wire cutter that slices off domed tops and splits cakes into even layers.",
+    "board": "Baking Tools & Bakeware",
+    "image": "/photos/products/cake-leveler.jpg"
   },
   {
     "id": "cast-iron-care-kit",

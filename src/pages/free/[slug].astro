@@ -64,6 +64,19 @@ const numCols = (t: any, from = 1) => (i: number) => (i >= from ? 'num' : undefi
       </section>
     )}
 
+    {f.swaps && (
+      <section class="free-content">
+        {f.swaps.map((g: any) => <>
+          <h2>{g.name}</h2>
+          <div class="chart-wrap"><table class="chart">
+            <thead><tr><th>Instead of</th><th>Use this</th></tr></thead>
+            <tbody>{g.rows.map((r: string[]) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+          </table></div>
+        </>)}
+        <p class="muted">{f.note}</p>
+      </section>
+    )}
+
     {f.weights && (
       <section class="free-content">
         {[['Cups to grams', f.weights, 1], ['Cups & spoons', f.volumes, 1], ['Oven temperatures', f.oven, 0]].map(([name, t, from]: any) => <>
