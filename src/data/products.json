@@ -182,12 +182,13 @@
   },
   {
     "id": "oven-mitts",
-    "name": "Silicone Oven Mitts",
+    "name": "Gorilla Grip Silicone Oven Mitts, Heat Resistant to 550°F",
     "category": "gifts",
     "emoji": "🧤",
-    "blurb": "Heat-resistant and grippy - safer than fabric mitts for hot baskets.",
-    "search": "silicone oven mitts heat resistant",
-    "image": "/photos/products/oven-mitts.jpg"
+    "blurb": "Black waterproof silicone mitts with a thick cotton lining, heat resistant to 550°F. Good for lifting hot Dutch ovens and trays.",
+    "image": "/photos/products/oven-mitts.jpg",
+    "pinName": "Silicone Oven Mitts",
+    "asin": "B07SVFKNVV"
   },
   {
     "id": "misto-brush",
@@ -1335,6 +1336,176 @@
     "blurb": "An adjustable wire cutter that slices off domed tops and splits cakes into even layers.",
     "board": "Baking Tools & Bakeware",
     "image": "/photos/products/cake-leveler.jpg"
+  },
+  {
+    "id": "sourdough-starter-jar",
+    "name": "Brod & Taylor Sourdough Starter Jar (32 oz)",
+    "pinName": "Sourdough Starter Jar",
+    "category": "bakeware",
+    "emoji": "🫙",
+    "asin": "B0DYGB5Z42",
+    "blurb": "A 32 oz glass jar with measurement markings, a height marker and a loose-fitting lid that stops pressure building up. Dishwasher safe.",
+    "board": "Bread & Sourdough Baking",
+    "image": "/photos/products/sourdough-starter-jar.jpg"
+  },
+  {
+    "id": "sourdough-starter-kit",
+    "name": "Complete Sourdough Starter Kit with 9 in Proofing Basket",
+    "pinName": "Sourdough Starter Kit",
+    "category": "bakeware",
+    "emoji": "🍞",
+    "asin": "B0D4VDZ92Q",
+    "blurb": "A 9 inch rattan proofing basket, glass starter jar, silicone sling, whisk and lame together in one kit.",
+    "board": "Bread & Sourdough Baking",
+    "image": "/photos/products/sourdough-starter-kit.jpg"
+  },
+  {
+    "id": "sourdough-kit-with-scraper",
+    "name": "Superbaking Sourdough Kit with 9 in Banneton and Scraper",
+    "pinName": "Sourdough Tools Kit",
+    "category": "bakeware",
+    "emoji": "🍞",
+    "asin": "B0FTMVFHZ3",
+    "blurb": "A 9 inch round banneton, silicone sling, glass starter jar, whisk, lame and dough scraper in one set.",
+    "board": "Bread & Sourdough Baking",
+    "image": "/photos/products/sourdough-kit-with-scraper.jpg"
+  },
+  {
+    "id": "dried-sourdough-starter",
+    "name": "San Francisco Sourdough Starter Culture, Dehydrated (Captain Sourpants)",
+    "pinName": "Dried Sourdough Starter",
+    "category": "bakeware",
+    "emoji": "🦠",
+    "asin": "B0CBW9FWYM",
+    "blurb": "A dehydrated San Francisco style starter culture with easy instructions, so you don't have to begin from scratch. For bread, pizza, pancakes and muffins.",
+    "board": "Bread & Sourdough Baking"
+  },
+  {
+    "id": "danish-dough-whisk",
+    "name": "Danish Dough Whisk, Stainless Steel with Wooden Handle",
+    "pinName": "Danish Dough Whisk",
+    "category": "bakeware",
+    "emoji": "🥣",
+    "asin": "B07CKKDBF1",
+    "blurb": "A stainless steel loop whisk with a wooden handle that mixes thick, sticky dough without clogging like a balloon whisk.",
+    "board": "Bread & Sourdough Baking"
+  },
+  {
+    "id": "oval-banneton-baskets",
+    "name": "Saint Germain Bakery Oval Banneton Baskets with Liners, 10 in (2 Pack)",
+    "pinName": "Oval Banneton Baskets",
+    "category": "bakeware",
+    "emoji": "🧺",
+    "asin": "B0DFXSL2G6",
+    "blurb": "Two 10 inch oval proofing baskets with liners, so you can shape two loaves at once.",
+    "board": "Bread & Sourdough Baking",
+    "image": "/photos/products/oval-banneton-baskets.jpg"
+  },
+  {
+    "id": "silicone-bowl-scraper",
+    "name": "KitchenAid Gourmet Bowl Scrapers (Set of 2)",
+    "pinName": "Bowl Scraper Set",
+    "category": "bakeware",
+    "emoji": "🥣",
+    "asin": "B07TJJTHXX",
+    "blurb": "One flexible silicone bowl scraper and one sturdy nylon pot scraper. The straight edge cuts dough. Dishwasher safe.",
+    "board": "Bread & Sourdough Baking"
+  },
+  {
+    "id": "bakers-couche",
+    "name": "Saint Germain Bakery Linen Baker's Couche, 35 x 26 in",
+    "pinName": "Baker's Couche",
+    "category": "bakeware",
+    "emoji": "🥖",
+    "asin": "B06XXXQVNZ",
+    "blurb": "An extra-large 35 x 26 inch flax linen proofing cloth from France that holds baguettes and long loaves in shape as they rise.",
+    "board": "Bread & Sourdough Baking",
+    "image": "/photos/products/bakers-couche.jpg"
+  },
+  {
+    "id": "dough-proofing-container",
+    "name": "Dough Proofing Container with Lid, 2 Quart",
+    "pinName": "Dough Proofing Container",
+    "category": "bakeware",
+    "emoji": "🥡",
+    "asin": "B0FNRF444J",
+    "blurb": "A round 2 quart see-through container with a red measuring scale and a lid, so you can tell when dough has doubled.",
+    "board": "Bread & Sourdough Baking"
+  },
+  {
+    "id": "bread-lame",
+    "name": "Magnetic Retractable Bread Lame with 5 Blades",
+    "pinName": "Bread Lame",
+    "category": "bakeware",
+    "emoji": "🔪",
+    "asin": "B0FVM7Q6XD",
+    "blurb": "A beige bread scoring tool with a blade that slides in and out, a magnet for storage and 5 razor blades.",
+    "board": "Bread & Sourdough Baking",
+    "image": "/photos/products/bread-lame.jpg"
+  },
+  {
+    "id": "sourdough-dutch-oven",
+    "name": "Krustic Enameled Cast Iron Bread Oven, Oval, 5.5 Quart",
+    "pinName": "Sourdough Dutch Oven",
+    "category": "cookware",
+    "emoji": "🍲",
+    "asin": "B0DMXN8TWS",
+    "blurb": "A blue 5.5 quart oval enameled cast iron Dutch oven sized for loaves, with a lid and a silicone mat.",
+    "board": "Bread & Sourdough Baking",
+    "image": "/photos/products/sourdough-dutch-oven.jpg"
+  },
+  {
+    "id": "pullman-loaf-pan",
+    "name": "KITESSENSU Pullman Loaf Pan with Lid, 1 lb",
+    "pinName": "Pullman Loaf Pan with Lid",
+    "category": "bakeware",
+    "emoji": "🍞",
+    "asin": "B08CZXD51M",
+    "blurb": "A gold nonstick carbon steel loaf pan with a lid for square, even slices of sandwich bread. Holds 1 lb of dough.",
+    "board": "Bread & Sourdough Baking",
+    "image": "/photos/products/pullman-loaf-pan.jpg"
+  },
+  {
+    "id": "serrated-bread-knife",
+    "name": "imarku Serrated Bread Knife, 10 Inch",
+    "pinName": "Serrated Bread Knife",
+    "category": "gadgets",
+    "emoji": "🔪",
+    "asin": "B0H9M5Q27X",
+    "blurb": "A 10 inch serrated stainless steel knife with an ergonomic handle for crusty bread, bagels and cake.",
+    "board": "Bread & Sourdough Baking",
+    "image": "/photos/products/serrated-bread-knife.jpg"
+  },
+  {
+    "id": "bread-slicer-guide",
+    "name": "Bambüsi Foldable Bamboo Bread Slicer with Knife and Crumb Tray",
+    "pinName": "Bamboo Bread Slicer",
+    "category": "gadgets",
+    "emoji": "🍞",
+    "asin": "B077TK2H2B",
+    "blurb": "A foldable bamboo slicing guide with 3 slice thicknesses, a crumb tray, a knife and a storage bag. Fits loaves up to 5.5 inches wide.",
+    "board": "Bread & Sourdough Baking"
+  },
+  {
+    "id": "wooden-bread-box",
+    "name": "Sunhoo 2-Layer Wooden Bread Box with Window",
+    "pinName": "Wooden Bread Box",
+    "category": "organization",
+    "emoji": "🍞",
+    "asin": "B0CGZPR3X9",
+    "blurb": "A brown farmhouse style wooden bread box with 2 layers and a clear window for the kitchen counter.",
+    "board": "Bread & Sourdough Baking"
+  },
+  {
+    "id": "beeswax-bread-bags",
+    "name": "Beeswax Linen Bread Bags, 17 x 12.6 in (2 Pack)",
+    "pinName": "Beeswax Bread Bags",
+    "category": "organization",
+    "emoji": "🥖",
+    "asin": "B0F1CQLJS5",
+    "blurb": "Two reusable beeswax-lined linen bags that help homemade bread stay fresh. Freezer friendly and easy to clean.",
+    "board": "Bread & Sourdough Baking",
+    "image": "/photos/products/beeswax-bread-bags.jpg"
   },
   {
     "id": "cast-iron-care-kit",
